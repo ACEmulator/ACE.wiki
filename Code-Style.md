@@ -5,9 +5,9 @@ Windows line endings should be used at all times and files should all have an em
 
 ###  Name Style
 
-| Entity | Style |
---- | --- | ---
-| Types and Namespaces | Pascal |
+Entity|Style
+---|---
+Types and Namespaces|Pascal
 Methods|Pascal
 Properties|Pascal
 Local variables|lowerCamel

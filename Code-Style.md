@@ -140,9 +140,10 @@ enum FooEnum
 
 ### Database Updates
 
-When making modifications to the database creating an update file is required, this should be placed in the respective update folder (auth/character/world) with the name format of YYYY_MM_DD_description.sql. A small description of the update should also be included in the respective ```updates.txt``` file.
+When making modifications to the database creating an update file is required, this should be placed in the respective update folder (auth/character/world) with the name format of YYYY-MM-DD-00-description.sql. Always start each new date with 00 and increment forward for scripts coming in on the same date. A small description of the update should also be included in the respective ```updates.txt``` file.
 
 ```
-2017_01_01_some_update.sql
-2017_01_02_foo_update.sql
+2017-01-01-00-some-update.sql
+2017-01-01-01-some-other-update.sql
+2017-01-02-00-foo-update.sql
 ```

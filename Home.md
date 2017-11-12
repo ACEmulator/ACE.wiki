@@ -13,7 +13,6 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 
 * Getting Started
 	* Creating and Hosting an ACE Server
-		* See: https://www.youtube.com/watch?v=FVkywHelBYE
 		* Local Servers
 		* Public Servers
 	* Authentication Methods

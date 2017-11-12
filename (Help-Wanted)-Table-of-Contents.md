@@ -41,13 +41,16 @@ Chapter 3: How to contribute to ACE
 	* Explain your skill set and ask if you can help.
 	* Offer to help on an existing item in the trello list.
 * Trello
-	* How do we use it?
+	* We're migrating away from this
 * Github
 	* Fork ACE to your organization
 	* Pull your fork to a local repo
 	* Edit your local repo
 	* Push your changes to your organization
 	* Submit a pull request to submit your changes to the main ACE organization.
+* Github Issues/Projects
+	* Submitting an issue
+	* Working on a project
 
 
 *********************************************

@@ -39,4 +39,9 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 	* Under development
 	* Tasks to be done
 
+* Resources
+        * Weenies
+        * Game Mechanics
+        * Notes
+
 ACE is currently under development and information on this wiki is suspect to change over time.

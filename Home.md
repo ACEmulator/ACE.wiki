@@ -45,5 +45,6 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 	* Notes
 * Content
 	* [Status of Content](https://docs.google.com/spreadsheets/d/18GXhnoO33eTEst5z17daaeSSp9fyFEt2HijZhovnpIY/edit#gid=1546374405)
+	* [Lifestoned](https://lifestoned.org/)
 
 ACE is currently under development and information on this wiki is suspect to change over time.

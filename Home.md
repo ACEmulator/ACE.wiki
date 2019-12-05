@@ -44,6 +44,8 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 	* Game Mechanics
 	* Notes
 	* [ACE Commands](https://github.com/ACEmulator/ACE/wiki/Ace-Commands)
+	* [Other](https://github.com/ACEmulator/ACE/wiki/Other-Resources)
+
 * Content
 	* [Status of Content](https://docs.google.com/spreadsheets/d/18GXhnoO33eTEst5z17daaeSSp9fyFEt2HijZhovnpIY/edit#gid=1546374405)
 	* [Lifestoned](https://lifestoned.org/)

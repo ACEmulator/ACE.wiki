@@ -41,7 +41,7 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 
 * Resources
 	* [Weenies](https://github.com/ACEmulator/ACE/wiki/Weenie-Resources)
-	* [Game Mechanics] (https://github.com/ACEmulator/ACE/wiki/Game-Mechanics)
+	* [Game Mechanics](https://github.com/ACEmulator/ACE/wiki/Game-Mechanics)
 	* Notes
 	* [ACE Commands](https://github.com/ACEmulator/ACE/wiki/Ace-Commands)
 	* [Other](https://github.com/ACEmulator/ACE/wiki/Other-Resources)

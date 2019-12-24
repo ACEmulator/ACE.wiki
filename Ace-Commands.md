@@ -210,3 +210,5 @@
 @whoami - Shows you your GUIDs.
 @world - Open or Close world to player access.
 ```
+
+https://cdn.discordapp.com/attachments/261242462972936192/651894670988804106/ACE_Commands.xlsx

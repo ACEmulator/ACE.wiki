@@ -37,15 +37,18 @@ ACE is very demanding on the database. This load increases with player count. Fo
    * Load all incremental SQL updates found in the [Database\Updates\World](https://github.com/ACEmulator/ACE/tree/master/Database/Updates/World) sub directory in the order of oldest to newest. Skip this step if there are no updates in this directory.
 
 ### Recommended Database Configuration
- * [inno_db_buffer_pool_size](https://dev.mysql.com/doc/refman/8.0/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size) This setting can have a significant impact on your database performance. The minimum size recommended for a public server that has "WorldDatabasePrecaching" set to true is 2G. As the server approaches 500+ active players, the recommended buffer pool size will grow to over 5G. You will need to manage the memory consumed by your database and the ACE server vs the total system memory available.
+ * [inno_db_buffer_pool_size](https://dev.mysql.com/doc/refman/8.0/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size) This setting can have a significant impact on your database performance. The minimum size recommended for a public server is 2G. As the server approaches 500+ active players, the recommended buffer pool size will grow to over 5G. You will need to manage the memory consumed by your database and the ACE server vs the total system memory available. The buffer pool size should not exceed more than half of your total system memory. Using about 25% of your system memory for the buffer pool is a likely safe number for a common ACE configuration, assuming your system is provisioned at or greater than the recommended system requirements described above.
    
    
 ## Installing and Running the Server
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 
-### Configuring the Server
-todo: config.js recommendations
+### Configuring the Server (Host)
+Host specific configuration is done via the Config.js file. This file is very well commented. Please read the comment for each property. Configuring the server properly can make a big impact on both server performance and performance troubleshooting.
+
+### Configuring the Server (Shard)
+Shard specific configurations are done in game, or on the console, using [ACE commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands).
 
 ### Connecting to the Server
 1. Create your first account as an admin at the ACE prompt: `accountcreate testaccount testpassword 5`

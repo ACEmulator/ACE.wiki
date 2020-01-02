@@ -46,3 +46,6 @@ ACE is very demanding on the database. This load increases with player count. Fo
 ### Connecting to the Server
 1. Create your first account as an admin at the ACE prompt: `accountcreate testaccount testpassword 5`
 2. Launch ACClient directly with this command: `acclient.exe -a testaccount -v testpassword -h 127.0.0.1:9000`
+
+## Resources
+ACE provides help for server operators. The [ACE Discord](https://discord.gg/C2WzhP9) can be a great resource with advice available from other server operators as well as developers.

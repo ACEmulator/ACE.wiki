@@ -8,11 +8,10 @@ ACE can be deployed in two different ways.
 Both scenarios share some common prerequisites.
 
 Create the following directories:
-* C:\ACE
-* C:\ACE\dats
-* C:\ACE\logs
+* C:\ACE\Dats
+* C:\ACE\Logs
 
-Copy the following files to the C:\ACE\dats folder:
+Copy the following files to the "C:\ACE\dats" folder:
 * client_cell_1.dat
 * client_local_English.dat
 * client_portal.dat
@@ -20,18 +19,43 @@ Copy the following files to the C:\ACE\dats folder:
    
    
 ## Method 1. Using Precompiled Binaries
+1. Download and install [.NET Core Runtime 3.1.0, Windows x64](https://dotnet.microsoft.com/download/dotnet-core/3.1) if you don't already have it.
+2. Create the following directories:
+    * C:\ACE\Server
+3. Extract and/or copy the ACE server binaries to "C:\ACE\Server"
+    * The file "C:\ACE\Server\ACE.Server.exe" should now be present
+
    
    
 ## Method 2. Building your own binaries locally
+1. Download and install [SDK 3.1.100, Windows x64](https://dotnet.microsoft.com/download/dotnet-core/3.1) if you don't already have it.
+2. Create the following directories:
+    * C:\ACE\Source
+3. Download your ACE source repository.
+    * The latest official master can be found [here](https://github.com/ACEmulator/ACE/archive/master.zip).
+    * Extract it
    
    
 ## Configuring the Server (Host)
-Host specific configuration is done via the Config.js file. This file is very well commented. Please read the comment for each property. Configuring the server properly can make a big impact on both server performance and performance troubleshooting.
+* Host specific configuration is done via the Config.js file.
+* Logging is configured via the log4net.config file.
+
+### Edit the "C:\ACE\Server\Config.js"
+* If you don't have an existing Config.js, you'll need to start fresh by copying over the "Config.js.example" to a new file named Config.js.
+* If your distribution does not contain a Config.js.example, you can obtain the latest one from [here](https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Server/Config.js.example).
+* This file is very well commented. Please read the comment for each property. Configuring the server properly can make a big impact on both server performance and performance troubleshooting.
+
+### Edit the "C:\ACE\Server\log4net.config"
+* If your distribution does not contain a log4net.config, you can obtain the latest one from [here](https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Server/log4net.config).
+* Locate the following line:
+  * \<file value="ACE_Log.txt" />
+  * and replace it with
+  * \<file value="C:\ACE\Logs\ACE_Log.txt" />
 
    
    
 ## Running the Server
-todo
+Start the server by running "C:\ACE\Server\ACE.Server.exe"
 
    
    

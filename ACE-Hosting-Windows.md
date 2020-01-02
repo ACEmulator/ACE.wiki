@@ -1,5 +1,5 @@
 This page will go into deploying the ACE server specifically.  
-(To fulfill the database requirement, please see the instructions on the [ACE Hosting](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting) page)
+(To fulfill the database requirement, please see the instructions on the [ACE Hosting](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting#database) page)
 
 ACE can be deployed in two different ways.
 1. Using precompiled binaries obtained from a release, or a different build computer

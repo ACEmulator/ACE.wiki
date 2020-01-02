@@ -45,6 +45,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 
 ### Configuring the Server
+todo: config.json recommendations
 
 ### Connecting to the Server
 1. Create your first account as an admin at the ACE prompt: `accountcreate testaccount testpassword 5`

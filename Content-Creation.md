@@ -1,3 +1,7 @@
+## Community Content Resources
+  * [Status of Content](https://docs.google.com/spreadsheets/d/18GXhnoO33eTEst5z17daaeSSp9fyFEt2HijZhovnpIY/edit#gid=1546374405)
+  * [Lifestoned](https://lifestoned.org/)
+
 ## Weenie Resources
 * [Weenie Lookup](http://ac.yotesfan.com/weenies/)
 * [Weenie Properties](https://docs.google.com/spreadsheets/d/1zubQEJaFsaMMNgyHF0DaPv0-VK80-uxK4Peuz3kUdGM/edit#gid=891433852)

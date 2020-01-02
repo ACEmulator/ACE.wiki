@@ -1,7 +1,8 @@
 ACE consists of two main components. The database, and the server (executable).
 
 ACE is very demanding on the database. This load increases with player count. For this reason, it is highly recommended your database be installed on the same instance as your server.
-
+   
+   
 ## Recommended System Requirements
 * 1-10 Players
   * 2 Threads
@@ -15,7 +16,8 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * 500+ Players
   * 8 Threads
   * 32 GB RAM
-
+   
+   
 ## Database
 1. Install MySQL or MariaDB
    * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)
@@ -36,7 +38,8 @@ ACE is very demanding on the database. This load increases with player count. Fo
 
 ### Recommended Database Configuration
  * [inno_db_buffer_pool_size](https://dev.mysql.com/doc/refman/8.0/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size) todo add notes
-
+   
+   
 ## Installing and Running the Server
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
@@ -46,6 +49,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 ### Connecting to the Server
 1. Create your first account as an admin at the ACE prompt: `accountcreate testaccount testpassword 5`
 2. Launch ACClient directly with this command: `acclient.exe -a testaccount -v testpassword -h 127.0.0.1:9000`
-
+   
+   
 ## Resources
 ACE provides help for server operators. The [ACE Discord](https://discord.gg/C2WzhP9) can be a great resource with advice available from other server operators as well as developers.

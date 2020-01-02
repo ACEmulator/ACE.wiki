@@ -10,6 +10,7 @@ Both scenarios share some common prerequisites.
 Create the following directories:
 * C:\ACE\Dats
 * C:\ACE\Logs
+* C:\ACE\Server
 
 Copy the following files to the "C:\ACE\dats" folder:
 * client_cell_1.dat
@@ -29,11 +30,18 @@ Copy the following files to the "C:\ACE\dats" folder:
    
 ## Method 2. Building your own binaries locally
 1. Download and install [SDK 3.1.100, Windows x64](https://dotnet.microsoft.com/download/dotnet-core/3.1) if you don't already have it.
-2. Create the following directories:
-    * C:\ACE\Source
-3. Download your ACE source repository.
+    * This includes the runtime necessary to run the server
+2. Download your ACE source repository.
     * The latest official master can be found [here](https://github.com/ACEmulator/ACE/archive/master.zip).
-    * Extract it
+    * Create a separate directory for your code repository, for example: "C:\ACE\Repository"
+3. Locate the file "Config.js.example" and copy it to "Config.js"
+    * This may be in a path like ".\Source\ACE.Server\Config.js.example"
+    * You don't need to edit this file now. We will edit it later.
+4. Open a command prompt and navigate to the directory that contains the ACE.sln
+    * This will likely be in the root of your repository
+5. Build the server files with the following command
+    * dotnet build ace.sln --configuration Release --output C:\ACE\Server\
+
    
    
 ## Configuring the Server (Host)

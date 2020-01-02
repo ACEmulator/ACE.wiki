@@ -1,10 +1,20 @@
-## Hosting ACE
 ACE consists of two main components. The database, and the server (executable).
 
 ACE is very demanding on the database. This load increases with player count. For this reason, it is highly recommended your database be installed on the same instance as your server.
 
-### System Requirements
-todo
+### Recommended System Requirements
+* 1-10 Players
+  * 2 Threads
+  * 4 GB RAM
+* 11-49 Players
+  * 4 Threads
+  * 8 GB RAM
+* 50-499 Players
+  * 6 Threads
+  * 16 GB RAM
+* 500+ Players
+  * 8 Threads
+  * 32 GB RAM
 
 ### Database
 1. Install MySQL or MariaDB
@@ -22,7 +32,7 @@ todo
    * Load WorldBase.sql from Database\Base into your `ace_world` database
    * Load all incremental SQL updates found in the Database\Updates\World sub directory in the order of oldest to newest. Skip this step if there are no updates in this directory.
 
-### Database Configuration Suggestions
+### Recommended Database Configuration
 
 ### Installing and Running the Server
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)

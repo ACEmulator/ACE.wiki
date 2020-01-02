@@ -2,7 +2,7 @@ ACE consists of two main components. The database, and the server (executable).
 
 ACE is very demanding on the database. This load increases with player count. For this reason, it is highly recommended your database be installed on the same instance as your server.
 
-### Recommended System Requirements
+## Recommended System Requirements
 * 1-10 Players
   * 2 Threads
   * 4 GB RAM
@@ -16,7 +16,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
   * 8 Threads
   * 32 GB RAM
 
-### Database
+## Database
 1. Install MySQL or MariaDB
    * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)
       * todo add notes
@@ -36,7 +36,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 ### Recommended Database Configuration
  * [inno_db_buffer_pool_size](https://dev.mysql.com/doc/refman/8.0/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size) todo add notes
 
-### Installing and Running the Server
+## Installing and Running the Server
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 

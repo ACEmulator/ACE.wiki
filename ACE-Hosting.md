@@ -44,9 +44,6 @@ ACE is very demanding on the database. This load increases with player count. Fo
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 
-### Configuring the Server (Host)
-Host specific configuration is done via the Config.js file. This file is very well commented. Please read the comment for each property. Configuring the server properly can make a big impact on both server performance and performance troubleshooting.
-
 ### Configuring the Server (Shard)
 Shard specific configurations are done in game, or on the console, using [ACE commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands).
 

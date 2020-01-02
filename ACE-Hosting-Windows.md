@@ -19,18 +19,20 @@ Copy the following files to the C:\ACE\dats folder:
 
    
    
-## Using Precompiled Binaries
+## Method 1. Using Precompiled Binaries
    
    
-## Building your own binaries locally
+## Method 2. Building your own binaries locally
    
    
 ## Configuring the Server (Host)
 Host specific configuration is done via the Config.js file. This file is very well commented. Please read the comment for each property. Configuring the server properly can make a big impact on both server performance and performance troubleshooting.
+
    
    
 ## Running the Server
 todo
+
    
    
 ## Connecting to the Server

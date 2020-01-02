@@ -19,7 +19,8 @@ ACE is very demanding on the database. This load increases with player count. Fo
 ## Database
 1. Install MySQL or MariaDB
    * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)
-      * todo add notes
+      * When installing on the same instance the ACE server will run on (recommended), select "Server Machine" as the server type.
+      * The optional "MySQL Workbench" application can be used to interface with the database to apply new and updated .sql files.
    * [MariaDB minimum required version - 10.2+](https://mariadb.org/download/)
    * Optionally install SQLYog editor [on Github](https://github.com/webyog/sqlyog-community/wiki/Downloads) for the following steps
 2. Create three databases named `ace_auth`, `ace_shard`, and `ace_world`

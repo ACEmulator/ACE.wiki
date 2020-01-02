@@ -34,13 +34,13 @@ ACE is very demanding on the database. This load increases with player count. Fo
    * Load all incremental SQL updates found in the [Database\Updates\World](https://github.com/ACEmulator/ACE/tree/master/Database/Updates/World) sub directory in the order of oldest to newest. Skip this step if there are no updates in this directory.
 
 ### Recommended Database Configuration
+ * [inno_db_buffer_pool_size](https://dev.mysql.com/doc/refman/8.0/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size) todo add notes
 
 ### Installing and Running the Server
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 
 ### Configuring the Server
- * [inno_db_buffer_pool_size](https://dev.mysql.com/doc/refman/8.0/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size) todo add notes
 
 ### Connecting to the Server
 1. Create your first account as an admin at the ACE prompt: `accountcreate testaccount testpassword 5`

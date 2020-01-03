@@ -21,6 +21,7 @@ Copy the following files to the "C:\ACE\dats" folder:
    
 ## Method 1. Using Precompiled Binaries
 1. Download and install [.NET Core Runtime 3.1.0, Windows x64](https://dotnet.microsoft.com/download/dotnet-core/3.1) if you don't already have it.
+    * You do not need the full SDK if you're using precompiled binaries.
 2. Create the following directories:
     * C:\ACE\Server
 3. Extract and/or copy the ACE server binaries to "C:\ACE\Server"

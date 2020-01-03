@@ -62,7 +62,10 @@ Copy the following files to the "C:\ACE\dats" folder:
    
    
 ## Running the Server
-Start the server by running "C:\ACE\Server\ACE.Server.exe"
+Start the server with the following commands:
+* cd C:\ACE\Server
+  * The server must be run from this directory or else it may fail to find the Config.js
+* ACE.Server.exe
 
    
    

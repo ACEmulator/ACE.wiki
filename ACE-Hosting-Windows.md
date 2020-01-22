@@ -51,7 +51,6 @@ Copy the following files to the "C:\ACE\dats" folder:
 * If you don't have an existing Config.js, you'll need to start fresh by copying over the "Config.js.example" to a new file named Config.js.
 * If your distribution does not contain a Config.js.example, you can obtain the latest one from [here](https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Server/Config.js.example).
 * This file is very well commented. Please read the comment for each property. Configuring the server properly can make a big impact on both server performance and performance troubleshooting.
-* You may need to change your "DatFilesDirectory" property to "C:\\\ACE\\\Dats\\\\"
 
 ### Edit the "C:\ACE\Server\log4net.config"
 * If your distribution does not contain a log4net.config, you can obtain the latest one from [here](https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Server/log4net.config).

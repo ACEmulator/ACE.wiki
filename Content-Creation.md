@@ -12,3 +12,7 @@
 
 ## Loot Resources
 * [DeathTreasureDIDs](https://github.com/harliq/AceWiki/blob/master/other/Monster%20DeathTreasure%20DIDs.txt)
+
+## Ace Content Creator
+Decal Plugin to help speed up content creation.
+* [Ace Content Creator](https://github.com/harliq/AceCreator/releases)

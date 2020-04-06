@@ -8,6 +8,7 @@
 [ACE Hosting](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting)
 * [Windows](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
 * [Linux](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
+* [Raspberry Pi 4](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting---Raspberry-Pi-4-(4gb))
 * [Commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands)
 
 [Content Creation](https://github.com/ACEmulator/ACE/wiki/Content-Creation)

@@ -12,7 +12,7 @@ Create the following directories:
 * C:\ACE\Logs
 * C:\ACE\Server
 
-Copy the following files to the "C:\ACE\dats" folder:
+Copy the following files to the "C:\ACE\Dats" folder:
 * client_cell_1.dat
 * client_local_English.dat
 * client_portal.dat

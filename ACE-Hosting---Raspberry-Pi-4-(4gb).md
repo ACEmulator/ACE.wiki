@@ -36,7 +36,6 @@ rm ac-updates.zip
 # Start ACE
 ```
 docker-compose -f docker-compose.arm64 up -d
-
 ```
 # Stop ACE
 ```

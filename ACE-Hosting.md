@@ -16,6 +16,8 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * 500+ Players
   * 8 Threads
   * 32 GB RAM
+  * 2 Mbps incoming network traffic
+  * 12 Mbps outgoing network traffic
    
    
 ## Database
@@ -43,6 +45,26 @@ ACE is very demanding on the database. This load increases with player count. Fo
 ## Installing and Running the Server
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
+
+### Host Agnostic Config.js Recommendations
+Host specific information can be found in both the Windows and Linux Specific Instructions.  
+The Config.js already has documentation. However, we have found the following settings pair well with typical servers of the given player counts:
+* 1-10 Players
+  * WorldThreadCountMultiplier: 0.34
+  * MultiThreadedLandblockGroupPhysicsTicking: false
+  * MultiThreadedLandblockGroupTicking: false
+* 11-49 Players
+  * WorldThreadCountMultiplier: 0.5
+  * MultiThreadedLandblockGroupPhysicsTicking: true
+  * MultiThreadedLandblockGroupTicking: false
+* 50-499 Players
+  * WorldThreadCountMultiplier: 0.5
+  * MultiThreadedLandblockGroupPhysicsTicking: true
+  * MultiThreadedLandblockGroupTicking: true
+* 500+ Players
+  * WorldThreadCountMultiplier: 0.5
+  * MultiThreadedLandblockGroupPhysicsTicking: true
+  * MultiThreadedLandblockGroupTicking: true
 
 ### Configuring the Server (Shard)
 Shard specific configurations are done in game, or on the console, using [ACE commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands).

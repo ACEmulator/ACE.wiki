@@ -10,5 +10,6 @@
 * [Linux](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 * [Raspberry Pi 4](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting---Raspberry-Pi-4-(4gb))
 * [Commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands)
+* [Server Options](https://github.com/ACEmulator/ACE/wiki/Server-Configurable-Options)
 
 [Content Creation](https://github.com/ACEmulator/ACE/wiki/Content-Creation)

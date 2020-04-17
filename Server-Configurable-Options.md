@@ -1,4 +1,4 @@
-# The following options are able to be modified/changed from the default values.
+## The following options are able to be modified/changed from the default values.
 
 ### Boolean Settings (True/False)
 ```

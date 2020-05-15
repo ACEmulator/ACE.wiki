@@ -1,8 +1,8 @@
-## The following options are able to be modified/changed from the default values.
+## The following options are able to be modified/changed from the default values. 
 
 ### Boolean Settings (True/False)
 ```
-/modify-bool <setting> <true/false>
+/modifybool <setting> <true/false>
 
 account_login_boots_in_use = if FALSE, oldest connection to account is not booted when new connection occurs
 advanced_combat_pets = (non-retail function) If enabled, Combat Pets can cast spells
@@ -58,7 +58,7 @@ world_closed = enable this to startup world as a closed to players world
 ```
 ### LONG Value Settings (Integer)
 ```
-/modify-long <setting> <value>
+/modifylong <setting> <value>
 
 char_delete_time = 3600, "the amount of time in seconds a deleted character can be restored"
 mansion_min_rank = 6, "overrides the default allegiance rank required to own a mansion"
@@ -69,7 +69,7 @@ teleport_visibility_fix = 0, "Fixes some possible issues with invisible players 
 ```
 ### DOUBLE Value Settings (Decimal/Percent)
 ```
-/modify-double <setting> <value>
+/modifydouble <setting> <value>
 
 minor_cantrip_drop_rate = 1.0, "Modifier for minor cantrip drop rate, 1 being normal"
 major_cantrip_drop_rate = 1.0, "Modifier for major cantrip drop rate, 1 being normal"
@@ -97,7 +97,7 @@ xp_modifier = 1.0, "scales the amount of xp received by players"))
 ```
 ### STRING Value Settings (Text)
 ```
-/modify-string <setting> <string>
+/modifystring <setting> <string>
         
 content_folder = ".\\Content", "for content creators to live edit weenies. defaults to Content folder found in same directory as ACE.Server.dll"
 dat_warning_msg = "Your DAT files are incomplete.\nACEmulator does not support dynamic DAT updating at this time.\nPlease visit https://emulator.ac/how-to-play to download the complete DAT files.", "Warning message displayed (if show_dat_warning is true) to player if client attempts DAT download from server"

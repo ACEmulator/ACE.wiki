@@ -1,5 +1,5 @@
 # Drop Rates
-Drop rates in ACE are not exactly figures as one would think.   Here are how the following drop rates work.
+Drop rates in ACE are not exactly as one would think.   Here are how the following drop rates work.
 
 ### Cantrips Drop Rates
 The drop rate set is for the % of magical items (loot items that have a spell) that have a chance of generating a cantrip.  So if you set the drop rate at 10% for a Major Cantrip, that means 1 out of every 10 items that are magical should drop a Major Cantrip.  Keep in mind, there are other types of items that can drop, like non-magical items (loot items that do not have a spell, mundane items (food, healing kits, etc.), and trophies (like motes, shards, etc.)   A basic rule of thumb is that approximately 1/3 of all drops are magical.  So if you set the Epic Cantrip rate at 3%, then around 1% of all loot items generated will have an Epic Cantrip.

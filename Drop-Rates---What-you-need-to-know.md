@@ -30,4 +30,4 @@ Drop rate Percentage
 For example if you wanted to set Armor Sets drop rate to 25.9%
 You would do the following:
 
-```/modifydouble equipmentsetid_drop_rate 2.34```
+```/modifydouble equipmentsetid_drop_rate 2.59```

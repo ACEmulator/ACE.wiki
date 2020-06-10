@@ -19,3 +19,4 @@
 ## Ace Content Creator
 Decal Plugin to help speed up content creation.
 * [Ace Content Creator](https://github.com/harliq/AceCreator/releases)
+* [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)

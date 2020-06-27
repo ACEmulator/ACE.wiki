@@ -15,19 +15,19 @@
 @animation - Sends a MovementEvent to you.
 @attackable - Sets whether monsters will attack you or not.
 @auditobjectmaint - Iterates over physics objects to find leaks
-@ban - 
-@banlist - 
+@ban - Bans the specified player account.
+@banlist - Lists all banned accounts on this world.
 @barbershop - Displays the barber ui
 @barrier-test - Shows debug information for house barriers
 @bestow - Sets a character's Advocate Level.
-@boot - Boots the session of the logged in character from the server and displays CoC Violation Warning or supplied reason.
-<who> can be either a character iid or character name.
+@boot - Boots the character out of the game.
 @bornagain - 
 @buff - Buffs you (or a player) with all beneficial spells.
-@cacheallweenies - Loads and caches all Weenies. This may take 15+ minutes and is very heavy on the database.
+@bumpvelocity - Bumps the velocity of the last appraised object.
 @cancel-shutdown - Stops an active server shutdown.
 @castmeter - Shows the fast casting efficiency meter
 @chatdump - Spews 1000 lines of text to you.
+@check-collision - Checks if the player is currently colliding with any other objects.
 @ci - Creates an object in your inventory.
 @ciloot - Generates randomized loot in player's inventory
 @cirand - Creates random objects in your inventory.
@@ -49,6 +49,8 @@ Use /config list to see a list of settings.
 @damagehistory - 
 @databaseperftest - Test server/database performance.
 @databasequeueinfo - Show database queue information.
+@database-shard-cache-npbrt - Shard Database, Non-Player Biota Cache - Retention Time (in minutes)
+@database-shard-cache-pbrt - Shard Database, Player Biota Cache - Retention Time (in minutes)
 @de_n - Sends text to named player, formatted exactly as entered.
 @de_s - Sends text to selected player, formatted exactly as entered, with no prefix of any kind.
 @deaf - 
@@ -76,8 +78,8 @@ Use /config list to see a list of settings.
 @enable-aetheria - Enables the aetheria slots for the player
 @equiptest - Simulates equipping a new item to your character, replacing all other items.
 @event - Maniuplates the state of an event
-@export-json - Exports a weenie from database to JSON file
-@export-sql - Exports a weenie from database to SQL file
+@export-json - Exports content from database to JSON file
+@export-sql - Exports content from database to SQL file
 @fast - 
 @fellowbuff - Buffs your fellowship (or a player's fellowship) with all beneficial spells.
 @fellow-dist - Shows distance to each fellowship member
@@ -116,8 +118,8 @@ Use /config list to see a list of settings.
 @housekeep - 
 @house-select - For characters/accounts who currently own multiple houses, used to select which house they want to keep
 @idlist - Shows the next ID that will be allocated from GuidManager.
-@import-json - Imports a JSON weenie from the Content folder
-@import-sql - Imports SQL weenie from the Content folder
+@import-json - Imports json data from the Content folder
+@import-sql - Imports sql data from the Content folder
 @inv - Creates sample items, foci and containers in your inventory.
 @knownobjs - Shows the list of objects currently known to an object
 @knownplayers - Shows the list of players known to an object
@@ -144,6 +146,7 @@ Use /config list to see a list of settings.
 @morph - Morphs your bodily form into that of the specified creature. Be careful with this one!
 @movement - Movement testing command, to be removed soon
 @MoveTo - Used to test the MoveToObject message.   It will spawn a training wand in front of you and then move to that object.
+@movetome - Moves the last appraised object to the current player location.
 @mrt - Toggles the ability to bypass housing boundaries
 @myiid - Displays your Instance ID (IID)
 @myloc - Shows the current player location, from the server perspective
@@ -151,13 +154,14 @@ Use /config list to see a list of settings.
 @myserver - 
 @netstats - View network statistics
 @neversaydie - Turn immortality on or off.
-@nudge - Correct player position cell ID after teleporting into black space.
+@nudge - Adjusts the spawn position of a landblock instance
+@objsend - Force resend of all visible objects known to this player. Can fix rare cases of invisible object bugs. Can only be used once every 5 mins max.
 @passwd - Change your account password.
 @pk - sets your own PK state.
 @pktimer - Sets your PK timer to the current time
 @playsound - Plays a sound.
 @pop - Show current world population
-@portal_bypass - Toggles the ability to bypass portal restrictions
+@portal_bypass - Toggles the ability to bypass portal restrictions.
 @propertydump - Lists all properties for the last world object you examined.
 @pscript - 
 @purchase-house - Instantly purchase the house for the last appraised covenant crystal.
@@ -169,9 +173,11 @@ Use /config list to see a list of settings.
 @rares dump - 
 @recordcast - Records spell casting keypresses to server for debugging
 @regen - Sends the selected generator a regeneration message.
+@reload-landblock - Reloads the current landblock.
 @reloadsysmsg - 
 @remove - Removes the specified character from the Advocate ranks.
 @removeinst - Removes the last appraised object from the current landblock instances
+@removeitemspell - Removes a spell to the last appraised item's spellbook.
 @removespell - Removes the specified spell to your own spellbook.
 @remove-vitae - Removes vitae from last appraised player
 @rename - Rename a character. (Do NOT include +'s for admin names)
@@ -181,6 +187,7 @@ Use /config list to see a list of settings.
 @resist-info - Shows the resistance info for the last appraised creature.
 @resyncproperties - Resync the properties database
 @rip - 
+@rotate - Adjusts the rotation of a landblock instance
 @run - Temporarily boosts your run skill.
 @safecomps - Enables / disables spell component burning
 @save - Sets your sanctuary position or a named recall point.
@@ -205,6 +212,7 @@ Use /config list to see a list of settings.
 @showprops - Displays the name of all properties configurable via the modify commands
 @showsession - Show IP and ID for network session of last appraised character
 @showstats - Shows a list of player's current attribute/skill levels in console window
+@showvelocity - Shows the velocity of the last appraised object.
 @shutdown - Begins the server shutdown process. Optionally displays a shutdown message, if a string is passed.
 @slow - 
 @smite - Kills the selected target or all monsters in radar range if "all" is specified.
@@ -234,7 +242,7 @@ Use /config list to see a list of settings.
 @trainskill - 
 @trophies - Shows a list of the trophies dropped by the target creature, and the percentage chance of dropping.
 @turnto - Turns the last appraised object to the player
-@unban - 
+@unban - Unbans the specified player account.
 @unfreeze - 
 @ungag - Allows a gagged character to talk again.
 @ungod - Returns character to a mortal state.

@@ -17,19 +17,19 @@
 * [DeathTreasureDIDs](https://github.com/harliq/AceWiki/blob/master/other/Monster%20DeathTreasure%20DIDs.txt)
 
 ## Body Part Damage Types
-Undef      = 0
-Slash      = 1
-Pierce     = 2
-Bludgeon   = 4
-Cold       = 8
-Fire       = 16
-Acid       = 32
-Electric   = 64
-Health     = 128
-Stamina    = 256
-Mana       = 512
-Nether     = 1024
-Base       = 268435456
+* Undef      = 0
+* Slash      = 1
+* Pierce     = 2
+* Bludgeon   = 4
+* Cold       = 8
+* Fire       = 16
+* Acid       = 32
+* Electric   = 64
+* Health     = 128
+* Stamina    = 256
+* Mana       = 512
+* Nether     = 1024
+* Base       = 268435456
 
 ## Ace Content Creator
 Decal Plugin to help speed up content creation.

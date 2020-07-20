@@ -16,3 +16,4 @@
 [Content Creation](https://github.com/ACEmulator/ACE/wiki/Content-Creation)
 * [Documentation](https://github.com/ACEmulator/ACE/wiki/Documentaion)
 * [Body Parts](https://github.com/ACEmulator/ACE/wiki/How-Body-Parts-Work)
+* [Creature XP](https://github.com/ACEmulator/ACE/wiki/Creatue-XP)

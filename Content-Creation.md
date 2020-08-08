@@ -31,7 +31,7 @@
 * Nether     = 1024
 * Base       = 268435456
 
-## Ace Content Creator
-Decal Plugin to help speed up content creation.
-* [Ace Content Creator](https://github.com/harliq/AceCreator/releases)
+## Applications / Plugins for ACE content creation
+* [Weenie-Fab] https://github.com/harliq/Weenie-Fab
+* [AceCreator](https://github.com/harliq/AceCreator/releases)
 * [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)

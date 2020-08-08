@@ -6,8 +6,8 @@
 * [Dread Privateer Videos](https://www.youtube.com/channel/UCAlGdzIkyyFARizbxxkTGdw)
 
 ## Applications / Plugins for ACE content creation
-* [Weenie-Fab](https://github.com/harliq/Weenie-Fab) - Weenie Editor.
-* [AceCreator](https://github.com/harliq/AceCreator/releases) - Decal plugin for weenie manipulation in world.
+* [Weenie-Fab](https://github.com/harliq/Weenie-Fab) - Weenie Editor
+* [AceCreator](https://github.com/harliq/AceCreator/releases) - Decal plugin for weenie manipulation in world
 * [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)
 
 ## Weenie Resources

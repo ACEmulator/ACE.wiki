@@ -5,6 +5,11 @@
 ## Videos
 * [Dread Privateer Videos](https://www.youtube.com/channel/UCAlGdzIkyyFARizbxxkTGdw)
 
+## Applications / Plugins for ACE content creation
+* [Weenie-Fab](https://github.com/harliq/Weenie-Fab) - Weenie Editor.
+* [AceCreator](https://github.com/harliq/AceCreator/releases) - Decal plugin for weenie manipulation in world.
+* [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)
+
 ## Weenie Resources
 * [Weenie Lookup](http://ac.yotesfan.com/weenies/)
 * [Weenie Properties](https://docs.google.com/spreadsheets/d/1zubQEJaFsaMMNgyHF0DaPv0-VK80-uxK4Peuz3kUdGM/edit#gid=891433852)
@@ -31,7 +36,3 @@
 * Nether     = 1024
 * Base       = 268435456
 
-## Applications / Plugins for ACE content creation
-* [Weenie-Fab](https://github.com/harliq/Weenie-Fab) - Weenie Editor.
-* [AceCreator](https://github.com/harliq/AceCreator/releases) - Decal plugin for weenie manipulation in world.
-* [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)

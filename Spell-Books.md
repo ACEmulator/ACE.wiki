@@ -6,19 +6,41 @@ For finding the offensive spells, currently you will have to spend time searchin
 
 Once you know the spells and spell IDs, (if you need to find the spell ID, you can find them here: [Spell IDs](https://github.com/harliq/AceWiki/blob/master/spell_IDs/spelldump.txt))
 
-Once you have all of that information, next thing is to figure out the probability of the spells.  This is pretty much a guess, although watching videos may help.  Once you have a general idea of the probability (ie percent), here is how you write the percent.  If a spell is cast 8% of the time, you will say the probability is 2.08%.  For example if you have a creature that cast Incantation of Frost Bolt 10% of the time, the SQL would be the following:
+### Monster spell books - probability
+
+Once you have all of that information, next thing is to figure out the probability of the spells.  This is pretty much a guess, although watching videos may help.  Once you have a general idea of the probability (ie. percent), here is how you write the percent.  Monster spell books have their probabilities written with a 2.0 base. To write an 8% probability, instead of writing 0.08, you would put 2.08:
+
 ```
 INSERT INTO `weenie_properties_spell_book` (`object_Id`, `spell`, `probability`)
-VALUES (165008,  4447,    2.1)  /* Incantation of Frost Bolt */
+VALUES (165008,  4447,    2.08)  /* Incantation of Frost Bolt */
 ```
 
-Now lets say the creature also casts Incantation of Frost Arc 4% of the time.   Then the SQL would look like this:
+If you want to add another spell with a 4% probability, that would be 2.04:
+
 ```
 INSERT INTO `weenie_properties_spell_book` (`object_Id`, `spell`, `probability`)
-VALUES (165008,  4447,    2.1)  /* Incantation of Frost Bolt */
-     , (165008,  2125,   2.04)  /* Incantation of Frost Arc */
+VALUES (165008,  4447,    2.08)  /* Incantation of Frost Bolt */
+     , (165008,  2125,    2.04)  /* Incantation of Frost Arc */
 ```
 
-Note, you can only go up 100%.  So you can't have on spell at 40% and another at 70%.  If you have a spell at 3, it will cast that spell 100% of the time.  Also, this is until the creature runs out of mana.  One the mana runs out, then the creature will start physical attacks until hit has mana to cast another spell.
+Another important concept of monster spellbook probability tables is that each spell is rolled for individually, in the order it appears in the spellbook
 
+Consider this probability table, for example:
 
+```
+INSERT INTO `weenie_properties_spell_book` (`object_Id`, `spell`, `probability`)
+VALUES (165008,  4447,    2.50)  /* Incantation of Frost Bolt */
+     , (165008,  2125,    2.50)  /* Incantation of Frost Arc */
+```
+
+This monster can cast 2 spells, each listed with a 50% probability
+
+If you are thinking this monster will cast spells 100% of the time, or that the spells will both be cast with equal probability overall, then you are probably thinking of the probabilities as independent events, where actually they are dependent events. The latter spells are dependent on the rolls for the previous spells in the list not occurring.
+
+For the above probability table, the monster actually has a 75% chance of casting a spell overall.
+
+In terms of independent events, it has a 50% chance of casting the first spell, and a 25% chance of casting the second spell
+
+To help with converting between independent and dependent probability tables, here is a small program:
+
+https://pastebin.com/XTtEF9cY

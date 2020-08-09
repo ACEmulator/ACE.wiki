@@ -35,6 +35,8 @@ VALUES (165008,  4447,    2.50)  /* Incantation of Frost Bolt */
 
 This monster can cast 2 spells, each listed with a 50% probability
 
+Each time the monster attacks, it will first try to roll for Incantation of Frost Bolt, with a 50% chance. If this succeeds, it casts Incantation of Frost Bolt. If the roll failed, it will then try to roll for Incantation of Frost Arc, with a 50% chance.
+
 If you are thinking this monster will cast spells 100% of the time, or that the spells will both be cast with equal probability overall, then you are probably thinking of the probabilities as independent events, where actually they are dependent events. The latter spells are dependent on the rolls for the previous spells in the list not occurring.
 
 For the above probability table, the monster actually has a 75% chance of casting a spell overall.

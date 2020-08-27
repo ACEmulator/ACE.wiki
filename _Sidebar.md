@@ -8,7 +8,7 @@
 [ACE Hosting](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting)
 * [Windows](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
 * [Linux](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
-* [Raspberry Pi 4](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting---Raspberry-Pi-4-(4gb))
+* [Raspberry Pi 4](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Raspberry-Pi)
 * [Commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands)
   * [Console](https://github.com/ACEmulator/ACE/wiki/ACE-Commands#console-commands)
   * [Ingame](https://github.com/ACEmulator/ACE/wiki/ACE-Commands#in-gameclient-commands)

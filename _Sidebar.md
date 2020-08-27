@@ -10,6 +10,8 @@
 * [Linux](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 * [Raspberry Pi 4](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting---Raspberry-Pi-4-(4gb))
 * [Commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands)
+  * [Console](https://github.com/ACEmulator/ACE/wiki/ACE-Commands#console-commands)
+  * [Ingame](https://github.com/ACEmulator/ACE/wiki/ACE-Commands#in-gameclient-commands)
 * [Server Options](https://github.com/ACEmulator/ACE/wiki/Server-Configurable-Options)
 * [Drop Rates](https://github.com/ACEmulator/ACE/wiki/Drop-Rates---What-you-need-to-know)
 

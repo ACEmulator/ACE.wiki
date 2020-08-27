@@ -1,4 +1,8 @@
-# From fresh install of Ubuntu 18.04.4 x64 on Raspberry Pi 4 (4gb):
+# Requirements
+> Raspberry Pi 4 (4gb or 8gb)
+> 64bit OS - Ubuntu 18.04.4 or Ubuntu 20.04.1 recommended
+
+# Starting from a fresh sd card image write, boot up your pi:
 
 > login to ubuntu account, change password if you haven't already.
 >
@@ -17,7 +21,7 @@ sudo apt-get install -y python3 python3-pip
 sudo apt-get remove python-configparser
 sudo pip3 install docker-compose
 ```
-## Clone ACE from github
+## Clone ACE from GitHub
 ```
 git clone https://github.com/ACEmulator/ACE.git
 cd ACE

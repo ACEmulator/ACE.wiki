@@ -1,6 +1,6 @@
 # Requirements
-> Raspberry Pi 4 (4gb or 8gb)
-> 64bit OS - Ubuntu 18.04.4 or Ubuntu 20.04.1 recommended
+> - Raspberry Pi 4 (4gb or 8gb)
+> - 64bit OS - Ubuntu 18.04.4 or Ubuntu 20.04.1 recommended
 
 # Starting from a fresh sd card image write, boot up your pi:
 

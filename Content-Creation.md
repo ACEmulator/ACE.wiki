@@ -2,6 +2,7 @@
 * [Weenie-Fab](https://github.com/harliq/Weenie-Fab) - Weenie Editor
 * [AceCreator](https://github.com/harliq/AceCreator/releases) - Decal plugin for weenie manipulation in world
 * [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)
+* [Emote Script Source](https://github.com/gmriggs/EmoteScript)
 
 ## Weenie Resources
 * [Weenie Lookup](http://ac.yotesfan.com/weenies/)

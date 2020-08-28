@@ -1,5 +1,7 @@
 ## The following options are able to be modified/changed from the default values. 
 
+### You can use `/showprops` to see this list on console or in-game.
+
 ### Boolean Settings (True/False)
 ```
 /modifybool <setting> <true/false>

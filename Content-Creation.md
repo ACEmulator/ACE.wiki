@@ -2,7 +2,7 @@
 * [Weenie-Fab](https://github.com/harliq/Weenie-Fab) - Weenie Editor for SQL files, supports Emote Script, and has JSON converter.
 * [AceCreator](https://github.com/harliq/AceCreator/releases) - Decal plugin for weenie manipulation in world.
 * [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)
-* [Notepad++ EmoteScript Syntax Highlighting and AutoComplete](https://github.com/harliq/AceWiki/blob/master/files/EmoteScript_Markdown_AutoComplete_NotepadP.zip) - See Zip for instructions
+* [Notepad++ EmoteScript Syntax Highlighting and AutoComplete](https://github.com/harliq/AceWiki/raw/master/files/EmoteScript_Markdown_AutoComplete_NotepadP.zip) - See Zip for instructions
 * [Emote Script Source](https://github.com/gmriggs/EmoteScript)
 
 ## Weenie Resources

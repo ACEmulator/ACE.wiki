@@ -4,6 +4,11 @@
 * [Ace Chaos Helper File](https://harliq.github.io/MetaBuilder/files/ACE_TestServer.zip)
 * [Notepad++ EmoteScript Syntax Highlighting and AutoComplete](https://github.com/harliq/AceWiki/raw/master/files/EmoteScript_Markdown_AutoComplete_NotepadP.zip) - See Zip for instructions
 * [Emote Script Source](https://github.com/gmriggs/EmoteScript)
+* **Emote Script Documentation**
+
+     * [ReadMe](https://github.com/gmriggs/EmoteScript/blob/master/EmoteScriptLib/docs/readme.txt)
+     * [Syntax](https://github.com/gmriggs/EmoteScript/blob/master/EmoteScriptLib/docs/syntax.txt)
+     * [Emote List](https://github.com/gmriggs/EmoteScript/blob/master/EmoteScript.Tests/Scripts/AllEmotes.es)
 
 ## Weenie Resources
 * [Weenie Lookup](http://ac.yotesfan.com/weenies/)

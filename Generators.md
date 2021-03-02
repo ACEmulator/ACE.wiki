@@ -59,7 +59,7 @@ _**Floats**_
 Float   Property            Description
 41      Regen Interval      How often a gen will try to spawn something (seconds)
 43      Generator Radius    How big of a circle a generator can spawn an object. For use with scatter
-121     Initial Delay       Default is 0 (seconds)
+121     Initial Delay       Default is 0 (seconds). Only applies for Generators that have a GeneratorTimeType > 0
 ```
 _**Float Property Notes:**_
 

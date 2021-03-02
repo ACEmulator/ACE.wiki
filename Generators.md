@@ -86,6 +86,7 @@ String    Property        Description
 34      GeneratorEvent  Unique name of Event this generator is associated with
 ```
 _**String Property Notes:**_
+
 Property **34-GeneratorEvent**  For generators with GeneratorTimeType 3 (Event), this string is a unique key for the world to track when an event is started and stopped, usually via emotes on NPCs in reaction to various things occurring. 
 
 

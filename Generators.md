@@ -12,11 +12,11 @@ Integer   Property                      Description
 81        MaxGeneratedObjects           Maximum Generator Profile Slots (more on this below)
 82        InitGeneratedObjects          How many profile slots will be generated when generator is initialized
 100       GeneratorType                 Not Used in ACE
-103       GeneratorDestructionType      When generator is destroyed, this is what happens to it's spawns
+103       GeneratorDestructionType      When generator is destroyed, this is what happens to its spawns
 142       GeneratorTimeType             When a generator is powered on or powered off
 143       GeneratorStartTime            Epoc Time Stamp – Realtime Start
 144       GeneratorEndTime              Epoc Time Stamp – Realtime End
-145       GeneratorEndDestructionType   When generator is powered off, this is what happens to it's spawns
+145       GeneratorEndDestructionType   When generator is powered off, this is what happens to its spawns
 ```
 
 **_Integer Property Notes:_**

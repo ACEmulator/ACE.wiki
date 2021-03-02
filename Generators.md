@@ -19,8 +19,8 @@ Integer Property                Description
 145     End Destruction Type    When generator is powered off, this is what happens to its spawns
 ```
 
-
 **_Integer Property Notes:_**
+
 Property **81-Maximum Generator Objects**  This is called a profile slot.  Basically, when the generator is initialized this is the maximum amount of generator profiles slots(i.e. spawns, each line/profile under “weenie_properties_generator”) that the generator will attempt to make every time the Regeneration Interval time is up.
 
 Property **82-Initial Generator Objects**  The minimum amount of profile slots (i.e. spawns, each line/profile under “weenie_properties_generator”) that the generator will attempt to make when the generator is initialized.
@@ -32,7 +32,7 @@ Property **103-Destruction Type**  Options are below. Should be set to 2 (Destro
 2	Destroy
 3	Kill
 ```
-Property **142-Time Type ** Options are below.  Generally, should be set to 0 (Undefined and is always on), unless doing night/day spawns (like Graveyard) or event based generation.  If you select 1 (RealTime), you will need to set properties 143 & 144. If you select 3 (Event), you will need to set String property 34.
+Property **142-Time Type**  Options are below.  Generally, should be set to 0 (Undefined and is always on), unless doing night/day spawns (like Graveyard) or event based generation.  If you select 1 (RealTime), you will need to set properties 143 & 144. If you select 3 (Event), you will need to set String property 34.
 ```
 0	Undefined
 1	RealTime
@@ -62,6 +62,7 @@ Float   Property            Description
 121     Initial Delay       Default is 0 (seconds)
 ```
 _**Float Property Notes:**_
+
 Property **41-Regeneration Interval**  This is in seconds.  The is how often the generator will attempt to generate a profile under “weenie_properties_generator” if there is a vacant slot from Property 81-Maximum Generator Objects (i.e. if a generated mob has been killed, an item picked up, or container item generated).
 
 Property **43-Generator Radius**  This is only used if Scatter is used on a generator profile.  This will be discussed more in the Generator Profiles section.
@@ -75,12 +76,13 @@ Bool    Property            Description
                             Will not respawn generator (Not used currently)
 ```
 _**Boolean Property Notes:**_
+
 Property _**74-Auto Destruction**_   It appears this was For Live Events in retail. If True, will destroy the Generator after all profiles are killed.  Generator will delete itself after all current spawns have been killed or picked up. Will only return on server restart or landblock unload/reload
 
 
 _**String**_
 ```
-Bool    Property        Description
+String    Property        Description
 34      GeneratorEvent  Unique name of Event this generator is associated with
 ```
 _**String Property Notes:**_

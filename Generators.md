@@ -1,0 +1,90 @@
+## Generators
+Generators are used for spawning objects.  Those objects can be creatures, items, and containers.  
+
+### The anatomy of a generator.
+There are 2 parts to a generator.  The general generator properties (the Integers, Floats, etc.), and what are called profiles under “weenie_properties_generator”.
+
+### General Generator Properties
+
+_**Integers**_
+```
+Integer Property                Description
+81      Max Gen Objects         Maximum Generator Profile Slots (more on this below)
+82      Initial Gen Objects     How many profile slots will be generated when generator is initialized
+100     Gen Type                Not Used in ACE
+103     Destruction Type        When generator is destroyed, this is what happens to its spawns
+142     Time Type               When a generator is powered on or powered off
+143     Start Time              Epoc Time Stamp – Realtime Start
+144     Stop Time               Epoc Time Stamp – Realtime End
+145     End Destruction Type    When generator is powered off, this is what happens to its spawns
+```
+
+
+**_Integer Property Notes:_**
+Property **81-Maximum Generator Objects**  This is called a profile slot.  Basically, when the generator is initialized this is the maximum amount of generator profiles slots(i.e. spawns, each line/profile under “weenie_properties_generator”) that the generator will attempt to make every time the Regeneration Interval time is up.
+
+Property **82-Initial Generator Objects**  The minimum amount of profile slots (i.e. spawns, each line/profile under “weenie_properties_generator”) that the generator will attempt to make when the generator is initialized.
+
+Property **103-Destruction Type**  Options are below. Should be set to 2 (Destroy) unless you know what you are doing.
+```
+0	Undefined
+1	Nothing
+2	Destroy
+3	Kill
+```
+Property **142-Time Type ** Options are below.  Generally, should be set to 0 (Undefined and is always on), unless doing night/day spawns (like Graveyard) or event based generation.  If you select 1 (RealTime), you will need to set properties 143 & 144. If you select 3 (Event), you will need to set String property 34.
+```
+0	Undefined
+1	RealTime
+2	Defined
+3	Event
+4	Night
+5	Day
+```
+Property **143-StartTime** If you set Property 142 to 1 (RealTime), you will have to specify the start time here.  In EPOC time.  (need example)
+
+Property **144-StopTime** If you set Property 142 to 1 (RealTime), you will have to specify the stop time here.  In EPOC time.  (need example)
+
+Property **145-End Destruction** Type Options are below. Only used when a start and stop time is specified.  Should be set to a 1 (Nothing).
+```
+0	Undefined
+1	Nothing
+2	Destroy
+3	Kill
+```
+
+
+_**Floats**_
+```
+Float   Property            Description
+41      Regen Interval      How often a gen will try to spawn something (seconds)
+43      Generator Radius    How big of a circle a generator can spawn an object. For use with scatter
+121     Initial Delay       Default is 0 (seconds)
+```
+_**Float Property Notes:**_
+Property **41-Regeneration Interval**  This is in seconds.  The is how often the generator will attempt to generate a profile under “weenie_properties_generator” if there is a vacant slot from Property 81-Maximum Generator Objects (i.e. if a generated mob has been killed, an item picked up, or container item generated).
+
+Property **43-Generator Radius**  This is only used if Scatter is used on a generator profile.  This will be discussed more in the Generator Profiles section.
+
+Property **121-Initial Delay**  This is in seconds. How long after the generator is initialized before generator tries to spawn an object.
+
+_**Boolean**_
+```
+Bool    Property            Description
+74      Auto Destruction    For Live Events. If True, will destroy the Generator after all profiles are killed.
+                            Will not respawn generator (Not used currently)
+```
+_**Boolean Property Notes:**_
+Property _**74-Auto Destruction**_   It appears this was For Live Events in retail. If True, will destroy the Generator after all profiles are killed.  Generator will delete itself after all current spawns have been killed or picked up. Will only return on server restart or landblock unload/reload
+
+
+_**String**_
+```
+Bool    Property        Description
+34      GeneratorEvent  Unique name of Event this generator is associated with
+```
+_**String Property Notes:**_
+Property **34-GeneratorEvent**  For generators with GeneratorTimeType 3 (Event), this string is a unique key for the world to track when an event is started and stopped, usually via emotes on NPCs in reaction to various things occurring. 
+
+
+

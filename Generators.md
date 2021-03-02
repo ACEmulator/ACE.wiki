@@ -8,15 +8,15 @@ There are 2 parts to a generator.  The general generator properties (the Integer
 
 _**Integers**_
 ```
-Integer Property                Description
-81      Max Gen Objects         Maximum Generator Profile Slots (more on this below)
-82      Initial Gen Objects     How many profile slots will be generated when generator is initialized
-100     Gen Type                Not Used in ACE
-103     Destruction Type        When generator is destroyed, this is what happens to its spawns
-142     Time Type               When a generator is powered on or powered off
-143     Start Time              Epoc Time Stamp – Realtime Start
-144     Stop Time               Epoc Time Stamp – Realtime End
-145     End Destruction Type    When generator is powered off, this is what happens to its spawns
+Integer   Property                      Description
+81        MaxGeneratedObjects           Maximum Generator Profile Slots (more on this below)
+82        InitGeneratedObjects          How many profile slots will be generated when generator is initialized
+100       GeneratorType                 Not Used in ACE
+103       GeneratorDestructionType      When generator is destroyed, this is what happens to it's spawns
+142       GeneratorTimeType             When a generator is powered on or powered off
+143       GeneratorStartTime            Epoc Time Stamp – Realtime Start
+144       GeneratorEndTime              Epoc Time Stamp – Realtime End
+145       GeneratorEndDestructionType   When generator is powered off, this is what happens to it's spawns
 ```
 
 **_Integer Property Notes:_**
@@ -56,10 +56,10 @@ Property **145-End Destruction** Type Options are below. Only used when a start 
 
 _**Floats**_
 ```
-Float   Property            Description
-41      Regen Interval      How often a gen will try to spawn something (seconds)
-43      Generator Radius    How big of a circle a generator can spawn an object. For use with scatter
-121     Initial Delay       Default is 0 (seconds). Only applies for Generators that have a GeneratorTimeType > 0
+Float   Property                 Description
+41      RegenerationInterval     How often a gen will try to spawn something (seconds)
+43      GeneratorRadius          How big of a circle a generator can spawn an object. For use with scatter
+121     GeneratorInitialDelay    Default is 0 (seconds). Only applies for Generators that have a GeneratorTimeType > 0
 ```
 _**Float Property Notes:**_
 
@@ -71,9 +71,9 @@ Property **121-Initial Delay**  This is in seconds. How long after the generator
 
 _**Boolean**_
 ```
-Bool    Property            Description
-74      Auto Destruction    For Live Events. If True, will destroy the Generator after all profiles are killed.
-                            Will not respawn generator (Not used currently)
+Bool    Property                         Description
+74      GeneratorAutomaticDestruction    For Live Events. If True, will destroy the Generator after all profiles are killed.
+                                         Will not respawn generator (Not used currently)
 ```
 _**Boolean Property Notes:**_
 
@@ -82,12 +82,9 @@ Property _**74-Auto Destruction**_   It appears this was For Live Events in reta
 
 _**String**_
 ```
-String    Property        Description
-34      GeneratorEvent  Unique name of Event this generator is associated with
+String    Property          Description
+34        GeneratorEvent    Unique name of Event this generator is associated with
 ```
 _**String Property Notes:**_
 
 Property **34-GeneratorEvent**  For generators with GeneratorTimeType 3 (Event), this string is a unique key for the world to track when an event is started and stopped, usually via emotes on NPCs in reaction to various things occurring. 
-
-
-

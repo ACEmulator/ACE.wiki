@@ -20,4 +20,5 @@
 * [Body Parts](https://github.com/ACEmulator/ACE/wiki/How-Body-Parts-Work)
 * [Creature XP](https://github.com/ACEmulator/ACE/wiki/Creatue-XP)
 * [Contracts](https://github.com/ACEmulator/ACE/wiki/Contracts)
+* [Generators](https://github.com/ACEmulator/ACE/wiki/Generators)
 * [Spell Book](https://github.com/ACEmulator/ACE/wiki/Spell-Books)

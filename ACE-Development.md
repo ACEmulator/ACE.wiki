@@ -4,10 +4,12 @@
    * When installing, the minimum required Workloads are:
       * .NET destkop development
    * When installing, the minimum required Individual components are:
+      * .NET -> .NET 5.0 Runtime
       * .NET -> .NET Core 3.1 SDK
       * .NET -> .NET Framework 4.6.1 targeting pack
       * .NET -> .NET Framework 4.7.2 targeting pack
       * .NET -> .NET Framework 4.8 SDK
+      * .NET -> .NET SDK
       * Cloud, database, and server -> CLR data types for SQL Server
       * Code tools -> NuGet package manager
       * Code tools -> Text Template Transformation

@@ -20,7 +20,7 @@ Copy the following files to the "C:\ACE\Dats" folder:
    
    
 ## Method 1. Using Precompiled Binaries
-1. Download and install [.NET Core Runtime 3.1.0, Windows x64](https://dotnet.microsoft.com/download/dotnet-core/3.1) if you don't already have it.
+1. Download and install the latest [.NET Runtime 5.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/5.0) if you don't already have it.
     * You do not need the full SDK if you're using precompiled binaries.
 2. Download the latest [ACE Server Binary](https://github.com/ACEmulator/ACE/releases/latest). Extract and/or copy the ACE server binaries to "C:\ACE\Server"
     * The file "C:\ACE\Server\ACE.Server.exe" should now be present
@@ -28,7 +28,7 @@ Copy the following files to the "C:\ACE\Dats" folder:
    
    
 ## Method 2. Building your own binaries locally
-1. Download and install [SDK 3.1.100, Windows x64](https://dotnet.microsoft.com/download/dotnet-core/3.1) if you don't already have it.
+1. Download and install the latest [SDK 5.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/5.0) if you don't already have it.
     * This includes the runtime necessary to run the server
 2. Download your ACE source repository.
     * The latest official master can be found [here](https://github.com/ACEmulator/ACE/archive/master.zip).

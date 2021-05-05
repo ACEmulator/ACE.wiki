@@ -95,22 +95,21 @@ or
 
 2. Run the SQL client and enter the following SQL commands:
 
- a. <code>use ace_auth;</code>
- b. <code>SELECT accountID,accountName FROM account WHERE accountName='{source_account_name}';</code>. Write down the {SOURCE_accountId}.
- c. <code>SELECT accountID,accountName FROM account WHERE accountName='{destination_account_name}';</code>. Write down the {DESTINATION_accountId}.
- d. <code>USE ace_shard;</code>
- e. <code>SELECT account_Id,name FROM `character` WHERE name='{character_name_to_move}';</code>. Note that backticks (`) is used around the word `character` and apostrophies (') are used around the name of the character to move.
+ USE ace_auth;
+ SELECT accountID,accountName FROM account WHERE accountName='{source_account_name}';</code>. Write down the {SOURCE_accountId};
+ SELECT accountID,accountName FROM account WHERE accountName='{destination_account_name}';</code>. Write down the {DESTINATION_accountId}.
+ USE ace_shard;
+ SELECT account_Id,name FROM `character` WHERE name='{character_name_to_move}';</code>. Note that backticks (`) is used around the word `character` and apostrophies (') are used around the name of the character to move.
 
 The accountID shown of the character being moved should match the {SOURCE_accountId}. if it doesn't, something is wrong and you need to go back a step.
 
 3. Assuming they match:
-
- a. Ask that BOTH accounts are fully logged out, and the clients have been shut down.
- b. Run the SQL client and enter the following SQL commands:
-    <code>UPDATE `character` SET accountId={DESTINATION_accountId} WHERE name='{character_name_to_move}';</code>
-
+#Ask that BOTH accounts are fully logged out, and the clients have been shut down.
+#Run the SQL client and enter the following SQL command:
+#*<code>UPDATE `character` SET accountId={DESTINATION_accountId} WHERE name='{character_name_to_move}';</code>
+<br>
 Here's an example of moving a character called 'Mule' from account 'exar4' to account 'exar5':
-
+<br>
 <pre>
 MariaDB [ace_auth]> use ace_shard; 
 Database changed

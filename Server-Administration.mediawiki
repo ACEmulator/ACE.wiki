@@ -1,8 +1,6 @@
 __TOC__
-
-This page is currently in DRAFT.
-
 ==Managing the server==
+<br>
 ===Seeing which players are online===
 Use the <code>@pop</code> command to see the number of players online (including yourself).
 * <code>@pop</code>
@@ -11,9 +9,12 @@ Use the <code>@listplayers</code> command to list all players currently on the s
 * <code>@listplayers</code>
 
 You will see:
+
 '''+ExampleAdmin : 12
 Total connected Players: 1'''
-
+<br>
+<br>
+<br>
 ===Send an event text to all players on the server===
 Event messages do not include any information about the admin sending it... it literally sends the text as it is typed.
 Use the <code>@we</code> command to broadcast a message to all players.
@@ -21,19 +22,25 @@ Use the <code>@we</code> command to broadcast a message to all players.
 
 Players will see the following in green text:
 *'''There is a disturbance in the lands of Dereth.'''
-
+<br>
+<br>
+<br>
 ===Send an admin broadcast to all players on the server===
 Use the <code>@gamecastlocal</code> command to broadcast a message to all players.
 *<code>@gamecastlocal This is an example of a broadcast message.</code>
 
 Players will see the following in green text:
 *'''Broadcast from +ExampleAdmin> This is an example of a broadcast.'''
-
+<br>
+<br>
+<br>
 ===Opening or closing the server to players===
 *Use <code>@world open</code> to allow players to log into the server (default).
 *Use <code>@world close</code> to prevent any new logins to the server only.
 *Use <code>@world close boot</code> to force all players to logoff immediately (it is better to warn players of this with an admin broadcast first).
-
+<br>
+<br>
+<br>
 ===Restarting and Stopping the server===
 1. Enter the <code>@pop</code> command to see if there are any players online (including yourself).
 <blockquote>
@@ -60,13 +67,16 @@ Players will see the following in green text:
 </blockquote>
 
 4. To CANCEL a shutdown, issue the <code>@cancel-shutdown</code> command.
-
+<br>
+<br>
 -----
-
 ==Managing Accounts==
+<br>
 ===Renaming a character===
 Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before and after the comma.
-
+<br>
+<br>
+<br>
 ===Toggling an admin account===
 Run the SQL client and enter the following SQL commands:
 
@@ -77,7 +87,9 @@ then enter:
 *<code>UPDATE account SET accessLevel=5 WHERE accountName='{the_account_name}'</code> (enables admin mode and puts a + in front of character name}
 or
 *<code>UPDATE account SET accessLevel=0 WHERE accountName='{the_account_name}'</code> (removes admin mode)
-
+<br>
+<br>
+<br>
 ===Move a character to a different account===
 1. Ask the player for the SOURCE and DESTINATION account names.
 
@@ -142,35 +154,49 @@ MariaDB [ace_shard]> UPDATE `character` SET account_Id=12 WHERE name='Mule';
 Query OK, 1 row affected (0.001 sec)
 Rows matched: 1  Changed: 1  Warnings: 0
 </pre>
-
-
+<br>
+<br>
 ==Managing Characters==
 ===Helping Characters===
+<br>
 ====Becoming immortal====
 Use <code>@neversaydie</code> to make yourself un-killable.
+<br>
+<br>
 ====Running fast====
 Use <code>@run</code> to make yourself run very fast.
+<br>
+<br>
 ====Becoming invisible====
 Use <code>@cloak on</code> to become invisible, and <code>@cloak off</code> to become visible again.
+<br>
+<br>
 ====Teleporting to a player====
 Use <code>@teleto '''character_name'''</code>.
+<br>
+<br>
 ====Killing monsters====
 If you need to kill a monster or all monsters to help a character, use the following commands:
 *<code>@smite</code> kills the targeted monster.
 *<code>@smite all</code> kills ALL monsters in radar range.
+<br>
+<br>
 ====Opening locked items====
 If you need to unlock something that is locked, click on the object and enter:
 *<code>@crack</code>
-
+<br>
+<br>
 ===Disruptive Characters===
 ====Squelching====
 *Use <code>@gag '''{character_name}'''</code> to prevent a character from being able to speak.
 *Use <code>@ungag '''{character_name}'''</code> to allow a player to speak again.
-
+<br>
+<br>
 ====Booting a player off the server====
 To boot a character from the game enter <code>@boot char character_name</code>.
 *The player can log back in again unless you ban them first, however booting can be a good form of warning.
-
+<br>
+<br>
 ====Bans====
 To see all banned accounts enter <code>@banlist</code>.
 

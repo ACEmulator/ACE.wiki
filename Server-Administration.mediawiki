@@ -1,0 +1,116 @@
+__TOC__
+
+This page is currently in DRAFT.
+
+==Managing the server==
+===Seeing which players are online===
+Use the <code>@pop</code> command to see the number of players online (including yourself).
+* <code>@pop</code>
+
+Use the <code>@listplayers</code> command to list all players currently on the server, and the total number of connected players.
+* <code>@listplayers</code>
+
+You will see:
+'''+ExampleAdmin : 12
+Total connected Players: 1'''
+
+===Send an event text to all players on the server===
+Event messages do not include any information about the admin sending it... it literally sends the text as it is typed.
+Use the <code>@we</code> command to broadcast a message to all players.
+*<code>@we There is a disturbance in the lands of Dereth.</code>
+
+Players will see the following in green text:
+*'''There is a disturbance in the lands of Dereth.'''
+
+===Send an admin broadcast to all players on the server===
+Use the <code>@gamecastlocal</code> command to broadcast a message to all players.
+*<code>@gamecastlocal This is an example of a broadcast message.</code>
+
+Players will see the following in green text:
+*'''Broadcast from +ExampleAdmin> This is an example of a broadcast.'''
+
+===Opening or closing the server to players===
+*Use <code>@world open</code> to allow players to log into the server (default).
+*Use <code>@world close</code> to prevent any new logins to the server only.
+*Use <code>@world close boot</code> to force all players to logoff immediately (it is better to warn players of this with an admin broadcast first).
+
+===Restarting and Stopping the server===
+1. Enter the <code>@pop</code> command to see if there are any players online (including yourself).
+<blockquote>
+If there are NO PLAYERS ONLINE, you can shutdown the server IMMEDIATELY without warning using the <code>@stop-now</code> command.
+*<code>@stop-now</code>
+</blockquote>
+
+2. Use the <code>@set-shutdown-interval</code> command to set how many seconds until the server should shutdown.
+<blockquote>
+<code>@set-shutdown-interval 600</code> will set the shutdown to occur in 600 seconds, or 5 minutes.
+</blockquote>
+
+2. Use the <code>@gamecastlocal</code> command to broadcast a message to all players about a pending server shutdown.
+<blockquote>
+<code>@gamecastlocal The server is going down for maintenance in 10 minutes. Please find a safe place to log out.
+</code>
+Players will see the following in green text:
+*'''Broadcast from +ExampleAdmin> The server is going down for maintenance in 10 minutes. Please find a safe place to log out.'''
+</blockquote>
+
+3. Use the <code>@shutdown</code> command followed by a message to inform players of a shutdown
+<blockquote>
+<code>@shutdown The server will be coming down in 60 seconds. Please find a safe place to log out.</code>
+</blockquote>
+
+4. To CANCEL a shutdown, issue the <code>@cancel-shutdown</code> command.
+
+-----
+
+==Managing Accounts==
+===Renaming a character===
+Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before and after the comma.
+===Toggling an admin account===
+
+
+==Managing Characters==
+===Helping Characters===
+====Becoming immortal====
+Use <code>@neversaydie</code> to make yourself un-killable.
+====Running fast====
+Use <code>@run</code> to make yourself run very fast.
+====Becoming invisible====
+Use <code>@cloak on</code> to become invisible, and <code>@cloak off</code> to become visible again.
+====Teleporting to a player====
+Use <code>@teleto '''character_name'''</code>.
+====Killing monsters====
+If you need to kill a monster or all monsters to help a character, use the following commands:
+*<code>@smite</code> kills the targeted monster.
+*<code>@smite all</code> kills ALL monsters in radar range.
+====Opening locked items====
+If you need to unlock something that is locked, click on the object and enter:
+*<code>@crack</code>
+
+===Disruptive Characters===
+====Squelching====
+*Use <code>@gag '''{character_name}'''</code> to prevent a character from being able to speak.
+*Use <code>@ungag '''{character_name}'''</code> to allow a player to speak again.
+
+====Booting a player off the server====
+To boot a character from the game enter <code>@boot char character_name</code>.
+*The player can log back in again unless you ban them first, however booting can be a good form of warning.
+
+====Bans====
+To see all banned accounts enter <code>@banlist</code>.
+
+To ban an account do the following:
+<blockquote>
+#Use <code>@finger character_name</code> to get the account name.
+#Use <code>@ban ACCOUNT_name {days} {hours} {minutes} {reason}</code>
+##e.g. <code>@ban their_account 1 0 0 You have been banned for 24 hours because of X reason</code>
+
+The player will be immediately logged off and the client will show a blue window with a message box.
+The message box says "You have been booted from Asheron's Call. - You have been banned for 24 hours because of X reason".
+</blockquote>
+
+To unban an account do the following:
+<blockquote>
+#Use <code>@finger character_name</code> to get the account name.
+#Use <code>@unban ACCOUNT_name {days} {hours} {minutes} {reason}</code>
+</blockquote>

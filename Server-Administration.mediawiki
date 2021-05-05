@@ -66,7 +66,82 @@ Players will see the following in green text:
 ==Managing Accounts==
 ===Renaming a character===
 Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before and after the comma.
+
 ===Toggling an admin account===
+Run the SQL client and enter the following SQL commands:
+
+<code>use ace_auth;</code>
+
+then enter:
+
+*<code>UPDATE account SET accessLevel=5 WHERE accountName='{the_account_name}'</code> (enables admin mode and puts a + in front of character name}
+or
+*<code>UPDATE account SET accessLevel=0 WHERE accountName='{the_account_name}'</code> (removes admin mode)
+
+===Move a character to a different account===
+1. Ask the player for the SOURCE and DESTINATION account names.
+
+2. Run the SQL client and enter the following SQL commands:
+
+ a. <code>use ace_auth;</code>
+ b. <code>SELECT accountID,accountName FROM account WHERE accountName='{source_account_name}';</code>. Write down the {SOURCE_accountId}.
+ c. <code>SELECT accountID,accountName FROM account WHERE accountName='{destination_account_name}';</code>. Write down the {DESTINATION_accountId}.
+ d. <code>USE ace_shard;</code>
+ e. <code>SELECT account_Id,name FROM `character` WHERE name='{character_name_to_move}';</code>. Note that backticks (`) is used around the word `character` and apostrophies (') are used around the name of the character to move.
+
+The accountID shown of the character being moved should match the {SOURCE_accountId}. if it doesn't, something is wrong and you need to go back a step.
+
+3. Assuming they match:
+
+ a. Ask that BOTH accounts are fully logged out, and the clients have been shut down.
+ b. Run the SQL client and enter the following SQL commands:
+    <code>UPDATE `character` SET accountId={DESTINATION_accountId} WHERE name='{character_name_to_move}';</code>
+
+Here's an example of moving a character called 'Mule' from account 'exar4' to account 'exar5':
+
+<pre>
+MariaDB [ace_auth]> use ace_shard; 
+Database changed
+MariaDB [ace_shard]> select account_Id,name FROM `character` where name='Mule';
++------------+------+
+| account_Id | name |
++------------+------+
+|         11 | Mule |
++------------+------+
+1 row in set (0.000 sec)
+
+MariaDB [ace_shard]> use ace_auth;
+Database changed
+MariaDB [ace_auth]> SELECT accountID,accountName FROM account WHERE accountName='exar4';
++-----------+-------------+
+| accountID | accountName |
++-----------+-------------+
+|        11 | exar4       |
++-----------+-------------+
+1 row in set (0.000 sec)
+
+MariaDB [ace_auth]> SELECT accountID,accountName FROM account WHERE accountName='exar5';
++-----------+-------------+
+| accountID | accountName |
++-----------+-------------+
+|        12 | exar5       |
++-----------+-------------+
+1 row in set (0.000 sec)
+
+MariaDB [ace_auth]> use ace_shard;
+Database changed
+MariaDB [ace_shard]> select account_Id,name FROM `character` where name='Mule';
++------------+------+
+| account_Id | name |
++------------+------+
+|         11 | Mule |
++------------+------+
+1 row in set (0.000 sec)
+
+MariaDB [ace_shard]> UPDATE `character` SET account_Id=12 WHERE name='Mule';
+Query OK, 1 row affected (0.001 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+</pre>
 
 
 ==Managing Characters==

@@ -19,17 +19,6 @@ Total connected Players: 1''
 <br>
 <br>
 <br>
-===Send an event text to all players on the server===
-Event messages do not include any information about the admin sending it... it literally sends the text as it is typed.
-Use the <code>@we</code> command to broadcast a message to all players.
-*<code>@we There is a disturbance in the lands of Dereth.</code>
-
-Players will see the following in green text:
-<BR>
-''There is a disturbance in the lands of Dereth.''
-<br>
-<br>
-<br>
 ===Send an admin broadcast to all players on the server===
 Use the <code>@gamecastlocal</code> command to broadcast a message to all players.
 *<code>@gamecastlocal This is an example of a broadcast message.</code>
@@ -268,3 +257,27 @@ With the classId you obtained from the Introduction section
 ##change the value from 49 (not tieable, not summonable) to 1 (unrestricted). For a list of all bits see [https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Entity/Enum/PortalBitmask.cs PortalBitMask reference]
 #From the server console enter <code>/import-sql {classId}</code>
 #To make the change immediate instead of rebooting the server, a character near the portal can enter in the ingame AC client command<code>@reload-landblock</code>
+<br>
+<br>
+<br>
+<hr>
+==Managing Events==
+===Send an event text to all players on the server===
+Event messages do not include any information about the admin sending it... it literally sends the text as it is typed.
+Use the <code>@we</code> command to broadcast a message to all players.
+*<code>@we There is a disturbance in the lands of Dereth.</code>
+
+Players will see the following in green text:
+<BR>
+''There is a disturbance in the lands of Dereth.''
+<br>
+<br>
+<br>
+
+===Generating a monster spawn===
+#Go to http://ac.yotesfan.com/weenies/ and search for ''generator'' to list different monster generators and their unique ''wcid'' identifier.
+#Go to where you would like to spawn the monster class and enter <code>@addenc {wcid}</code>
+
+IMPORTANT:
+*You can generate one encounter per cell, where a cell is about 20 feet by 20 feet in size.
+*Once the encounter is created, defeated monsters will keep respawning there until the server is restarted.

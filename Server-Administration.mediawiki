@@ -174,6 +174,10 @@ Use <code>@cloak on</code> to become invisible, and <code>@cloak off</code> to b
 Use <code>@teleto '''character_name'''</code>.
 <br>
 <br>
+====Teleporting a player to you====
+Use <code>@teleto '''character_name'''</code>.
+<br>
+<br>
 ====Killing monsters====
 If you need to kill a monster or all monsters to help a character, use the following commands:
 *<code>@smite</code> kills the targeted monster.
@@ -215,5 +219,5 @@ The message box says "You have been booted from Asheron's Call. - You have been 
 To unban an account do the following:
 <blockquote>
 #Use <code>@finger character_name</code> to get the account name.
-#Use <code>@unban ACCOUNT_name {days} {hours} {minutes} {reason}</code>
+#Use <code>@unban ACCOUNT_name</code>
 </blockquote>

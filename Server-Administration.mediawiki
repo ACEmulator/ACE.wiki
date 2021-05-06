@@ -10,8 +10,9 @@ Use the <code>@listplayers</code> command to list all players currently on the s
 
 You will see:
 
-'''+ExampleAdmin : 12
-Total connected Players: 1'''
+''+ExampleAdmin : 12
+<BR>
+Total connected Players: 1''
 <br>
 <br>
 <br>
@@ -21,7 +22,8 @@ Use the <code>@we</code> command to broadcast a message to all players.
 *<code>@we There is a disturbance in the lands of Dereth.</code>
 
 Players will see the following in green text:
-*'''There is a disturbance in the lands of Dereth.'''
+<BR>
+''There is a disturbance in the lands of Dereth.''
 <br>
 <br>
 <br>
@@ -30,7 +32,8 @@ Use the <code>@gamecastlocal</code> command to broadcast a message to all player
 *<code>@gamecastlocal This is an example of a broadcast message.</code>
 
 Players will see the following in green text:
-*'''Broadcast from +ExampleAdmin> This is an example of a broadcast.'''
+<BR>
+''Broadcast from +ExampleAdmin> This is an example of a broadcast.''
 <br>
 <br>
 <br>
@@ -57,8 +60,9 @@ If there are NO PLAYERS ONLINE, you can shutdown the server IMMEDIATELY without 
 <blockquote>
 <code>@gamecastlocal The server is going down for maintenance in 10 minutes. Please find a safe place to log out.
 </code>
+<BR>
 Players will see the following in green text:
-*'''Broadcast from +ExampleAdmin> The server is going down for maintenance in 10 minutes. Please find a safe place to log out.'''
+*''Broadcast from +ExampleAdmin> The server is going down for maintenance in 10 minutes. Please find a safe place to log out.''
 </blockquote>
 
 3. Use the <code>@shutdown</code> command followed by a message to inform players of a shutdown
@@ -111,9 +115,9 @@ The accountID shown of the character being moved should match the {SOURCE_accoun
 Here's an example of moving a character called 'Mule' from account 'exar4' to account 'exar5':
 <br>
 <pre>
-MariaDB [ace_auth]> use ace_shard; 
+MariaDB [ace_auth]> USE ace_shard; 
 Database changed
-MariaDB [ace_shard]> select account_Id,name FROM `character` where name='Mule';
+MariaDB [ace_shard]> SELECT account_Id,name FROM `character` WHERE name='Mule';
 +------------+------+
 | account_Id | name |
 +------------+------+
@@ -139,9 +143,9 @@ MariaDB [ace_auth]> SELECT accountID,accountName FROM account WHERE accountName=
 +-----------+-------------+
 1 row in set (0.000 sec)
 
-MariaDB [ace_auth]> use ace_shard;
+MariaDB [ace_auth]> USE ace_shard;
 Database changed
-MariaDB [ace_shard]> select account_Id,name FROM `character` where name='Mule';
+MariaDB [ace_shard]> SELECT account_Id,name FROM `character` WHERE name='Mule';
 +------------+------+
 | account_Id | name |
 +------------+------+
@@ -171,11 +175,11 @@ Use <code>@cloak on</code> to become invisible, and <code>@cloak off</code> to b
 <br>
 <br>
 ====Teleporting to a player====
-Use <code>@teleto '''character_name'''</code>.
+Use <code>@teleto {character_name}</code>.
 <br>
 <br>
 ====Teleporting a player to you====
-Use <code>@teleto '''character_name'''</code>.
+Use <code>@teletome {character_name}</code>.
 <br>
 <br>
 ====Killing monsters====
@@ -191,16 +195,16 @@ If you need to unlock something that is locked, click on the object and enter:
 <br>
 ===Disruptive Characters===
 ====Squelching====
-*Use <code>@gag '''{character_name}'''</code> to prevent a character from being able to speak.
-*Use <code>@ungag '''{character_name}'''</code> to allow a player to speak again.
+*Use <code>@gag {character_name}</code> to prevent a character from being able to speak.
+*Use <code>@ungag {character_name}</code> to allow a player to speak again.
 <br>
 <br>
 ====Booting a player off the server====
 To boot a character from the game enter <code>@boot char character_name</code>.
 *The player can log back in again unless you ban them first, however booting can be a good form of warning.
-
+<br>
 The player will be immediately logged off and the client will show a blue window with a message box.
-The message box says "You have been booted from Asheron's Call for Code of Conduct Violations".
+The message box says '''"You have been booted from Asheron's Call for Code of Conduct Violations."'''
 <br>
 <br>
 ====Bans====
@@ -208,8 +212,8 @@ To see all banned accounts enter <code>@banlist</code>.
 
 To ban an account do the following:
 <blockquote>
-#Use <code>@finger character_name</code> to get the account name.
-#Use <code>@ban ACCOUNT_name {days} {hours} {minutes} {reason}</code>
+#Use <code>@finger {character_name}</code> to get the account name.
+#Use <code>@ban {ACCOUNT_name} {days} {hours} {minutes} {reason}</code>
 ##e.g. <code>@ban their_account 1 0 0 You have been banned for 24 hours because of X reason</code>
 
 The player will be immediately logged off and the client will show a blue window with a message box.
@@ -218,6 +222,6 @@ The message box says "You have been booted from Asheron's Call. - You have been 
 
 To unban an account do the following:
 <blockquote>
-#Use <code>@finger character_name</code> to get the account name.
-#Use <code>@unban ACCOUNT_name</code>
+#Use <code>@finger {character_name}</code> to get their '''account name''' if you don't have it.
+#Use <code>@unban {ACCOUNT_name}</code>
 </blockquote>

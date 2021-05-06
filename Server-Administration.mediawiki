@@ -45,21 +45,21 @@ If there are NO PLAYERS ONLINE, you can shutdown the server IMMEDIATELY without 
 
 2. Use the <code>@set-shutdown-interval</code> command to set how many seconds until the server should shutdown.
 <blockquote>
-<code>@set-shutdown-interval 600</code> will set the shutdown to occur in 600 seconds, or 5 minutes.
+<code>@set-shutdown-interval 600</code> will set the shutdown to occur in 600 seconds, or 10 minutes.
 </blockquote>
 
 2. Use the <code>@gamecastlocal</code> command to broadcast a message to all players about a pending server shutdown.
 <blockquote>
-<code>@gamecastlocal The server is going down for maintenance in 10 minutes. Please find a safe place to log out.
+<code>@gamecastlocal The server will be going down for maintenance in an hour. A 10 minute warning will proceed the server shutdown itself.
 </code>
 <BR>
 Players will see the following in green text:
-*''Broadcast from +ExampleAdmin> The server is going down for maintenance in 10 minutes. Please find a safe place to log out.''
+*''Broadcast from +ExampleAdmin> The server will be going down for maintenance in an hour. A 10 minute warning will proceed the server shutdown itself.''
 </blockquote>
 
-3. Use the <code>@shutdown</code> command followed by a message to inform players of a shutdown
+3. Use the <code>@shutdown</code> command followed by a message to inform players of a shutdown with the amount of time set above using set-shutdown-interval.
 <blockquote>
-<code>@shutdown The server will be coming down in 60 seconds. Please find a safe place to log out.</code>
+<code>@shutdown The server will be coming down in 10 minutes. Please find a safe place to log out.</code>
 </blockquote>
 
 4. To CANCEL a shutdown, issue the <code>@cancel-shutdown</code> command.

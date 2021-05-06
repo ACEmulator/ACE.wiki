@@ -158,6 +158,10 @@ Rows matched: 1  Changed: 1  Warnings: 0
 Use <code>@neversaydie</code> to make yourself un-killable.
 <br>
 <br>
+====Becoming unattackble====
+Use <code>@attackable on</code> to make yourself no longer attackable by monsters. Use <code>@attackable off</code> to reverse it.
+<br>
+<br>
 ====Running fast====
 Use <code>@run</code> to make yourself run very fast.
 <br>
@@ -174,8 +178,8 @@ Use <code>@teleto {character_name}</code>.
 Use <code>@teletome {character_name}</code>.
 <br>
 <br>
-====Killing monsters====
-If you need to kill a monster or all monsters to help a character, use the following commands:
+====Insta-killing monster(s)====
+If you need to kill a monster or all monsters on radar range to help a character, use the following commands:
 *<code>@smite</code> kills the targeted monster.
 *<code>@smite all</code> kills ALL monsters in radar range.
 <br>

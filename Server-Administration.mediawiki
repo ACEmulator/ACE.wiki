@@ -194,6 +194,9 @@ If you need to unlock something that is locked, click on the object and enter:
 ====Booting a player off the server====
 To boot a character from the game enter <code>@boot char character_name</code>.
 *The player can log back in again unless you ban them first, however booting can be a good form of warning.
+
+The player will be immediately logged off and the client will show a blue window with a message box.
+The message box says "You have been booted from Asheron's Call for Code of Conduct Violations".
 <br>
 <br>
 ====Bans====

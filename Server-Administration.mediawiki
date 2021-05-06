@@ -1,6 +1,9 @@
 __TOC__
-==Managing the server==
 <br>
+<br> ### NOTE: THIS IS NOT AN EXHAUSTIVE LIST OF ALL ADMIN ABILITIES ONLY A BREAKDOWN OF THE MORE POPULAR ONES.
+<br> ### NOTE: FOR A LIST OF ALL COMMANDS ENTER @acecommands AS AN INGAME ADMIN OR SEE THE ACE COMMANDS DOCUMENTATION.
+<br>
+==Managing the server==
 ===Seeing which players are online===
 Use the <code>@pop</code> command to see the number of players online (including yourself).
 * <code>@pop</code>
@@ -225,3 +228,42 @@ To unban an account do the following:
 #Use <code>@finger {character_name}</code> to get their '''account name''' if you don't have it.
 #Use <code>@unban {ACCOUNT_name}</code>
 </blockquote>
+<br>
+<br>
+<br>
+<hr>
+==Spawning items==
+===Introduction to Spawning===
+All objects, whether they are clothing, weapons, jewelry or even portals are known as "weenies".
+#To edit an object you firstly need it's '''wcid'''.
+#To locate an items wcid, search for it at http://ac.yotesfan.com/weenies/
+
+===Spawn an Item===
+To spawn an item using the wcid or classname you have obtained in the previous section, enter:
+<code>@create <wcid or classname> (amount) (palette) (shade)</code>
+
+The following command is an example of how to spawn 1 unit of Aerfalle's Pallium (robe)... it will spawn on the ground in front of the admin.
+<code>@create 8133 1</code>
+<br>
+<br>
+<br>
+<hr>
+==Editing items==
+===Introduction to Editing===
+All objects, whether they are clothing, weapons, jewelry or even portals are known as "weenies".
+To edit an object you firstly need it's '''classId'''.
+
+To obtain the classId you can:
+#Search for it on http://ac.yotesfan.com/weenies/
+#Select it ingame and enter the <code>TBD</code> command.
+<br>
+<br>
+<br>
+===Portals (making a portal tieable/summonable)===
+With the classId you obtained from the Introduction section
+
+#From the server console enter <code>@export-sql {classId}</code>
+#Edit the extracted file and go to line 10 (or whatever line has "PortalBitmask" mentioned on it).
+##change the value from 49 (not tieable, not summonable) to 1 (unrestricted). For a list of all bits see [https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Entity/Enum/PortalBitmask.cs PortalBitMask reference]
+#From the server console enter <code>/import-sql {classId}</code>
+#To make the change immediate instead of rebooting the server, a character near the portal can enter in the ingame AC client command<code>@reload-landblock</code>

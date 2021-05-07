@@ -151,8 +151,8 @@ Rows matched: 1  Changed: 1  Warnings: 0
 </pre>
 <br>
 <br>
-==Managing Characters==
-===Helping Characters as an Admin===
+==Managing Players==
+===Admin Powers===
 <br>
 ====Becoming immortal====
 Use <code>@neversaydie</code> to make yourself un-killable.
@@ -190,7 +190,7 @@ If you need to unlock something that is locked, click on the object and enter:
 *<code>@crack</code>
 <br>
 <br>
-===Disruptive Characters===
+===Disruptive Players===
 ====Squelching====
 *Use <code>@gag {character_name}</code> to prevent a character from being able to speak.
 *Use <code>@ungag {character_name}</code> to allow a player to speak again.

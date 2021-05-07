@@ -73,7 +73,7 @@ Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before 
 <br>
 <br>
 <br>
-===Toggling an admin account===
+===Toggling admin on an account===
 Run the SQL client and enter the following SQL commands:
 
 <code>use ace_auth;</code>
@@ -152,13 +152,13 @@ Rows matched: 1  Changed: 1  Warnings: 0
 <br>
 <br>
 ==Managing Characters==
-===Helping Characters===
+===Helping Characters as an Admin===
 <br>
 ====Becoming immortal====
 Use <code>@neversaydie</code> to make yourself un-killable.
 <br>
 <br>
-====Becoming unattackble====
+====Becoming unattackable====
 Use <code>@attackable on</code> to make yourself no longer attackable by monsters. Use <code>@attackable off</code> to reverse it.
 <br>
 <br>
@@ -166,8 +166,9 @@ Use <code>@attackable on</code> to make yourself no longer attackable by monster
 Use <code>@run</code> to make yourself run very fast.
 <br>
 <br>
-====Becoming invisible====
-Use <code>@cloak on</code> to become invisible, and <code>@cloak off</code> to become visible again.
+====Becoming invisible or appearing as a player====
+Use <code>@cloak on</code> to become invisible, and <code>@cloak off</code> to become visible again.<br>
+Use <code>@cloak player</code> to appear without a + in front of your name.
 <br>
 <br>
 ====Teleporting to a player====

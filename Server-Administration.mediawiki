@@ -261,8 +261,41 @@ To obtain the classId you can:
 <br>
 <br>
 <br>
+===Adding Bonus to Mana Conversion to a quest item===
+With the classId you obtained from the Introduction section:
+
+#From the server console enter <code>@export-sql {classId}</code>
+#Edit the extracted file and look for the line starting with <code>INSERT INTO `weenie_properties_float`</code> (around line 30 to 34 often)
+##At the end of the section add <code>     , (10731, 144,     0.x) /* ManaConversionMod */;</code> where x can range from 0.01 (1%) to 0.2 (20%)
+#From the server console enter <code>/import-sql {classId}</code>
+<br>
+Example editing a Quiddity Orb to add Bonus to Mana Conversion:
+<br>
+Before:
+<blockquote>
+INSERT INTO `weenie_properties_float` (`object_Id`, `type`, `value`)<br>
+VALUES (10731,   5,   -0.05) /* ManaRate */<br>
+     , (10731,  12,     0.5) /* Shade */<br>
+     , (10731,  29,       1) /* WeaponDefense */<br>
+     , (10731,  76,     0.5) /* Translucency */;
+</blockquote>
+<br>
+After (new line with attribute 144 added):
+<blockquote>
+INSERT INTO `weenie_properties_float` (`object_Id`, `type`, `value`)<br>
+VALUES (10731,   5,   -0.05) /* ManaRate */<br>
+     , (10731,  12,     0.5) /* Shade */<br>
+     , (10731,  29,       1) /* WeaponDefense */<br>
+     , (10731,  76,     0.5) /* Translucency */<br>
+     , (10731, 144,     0.1) /* ManaConversionMod */;
+</blockquote>
+<br>
+NOTE: this will not update existing Quiddity Orbs in the game, only new ones given as a quest reward. (JasonFJ note: need to figure out how to spawn an NPC that will accept pre-patch items (e.g. the Quiddity Orb in my example above) with customized content).
+<br>
+<br>
+<br>
 ===Portals (making a portal tieable/summonable)===
-With the classId you obtained from the Introduction section
+With the classId you obtained from the Introduction section:
 
 #From the server console enter <code>@export-sql {classId}</code>
 #Edit the extracted file and go to line 10 (or whatever line has "PortalBitmask" mentioned on it).

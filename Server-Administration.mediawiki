@@ -294,12 +294,13 @@ NOTE: this will not update existing Quiddity Orbs in the game, only new ones giv
 <br>
 <br>
 <br>
-===Portals (making a portal tieable/summonable)===
+===Portals (changing level, tie, summonable attributes)===
 With the classId you obtained from the Introduction section:
 
 #From the server console enter <code>@export-sql {classId}</code>
 #Edit the extracted file and go to line 10 (or whatever line has "PortalBitmask" mentioned on it).
 ##change the value from 49 (not tieable, not summonable) to 1 (unrestricted). For a list of all bits see [https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Entity/Enum/PortalBitmask.cs PortalBitMask reference]
+#*Optionally: you can also change level restrictions by changing the MinLevel (attr. 86) usually on line 9.
 #From the server console enter <code>/import-sql {classId}</code>
 #To make the change immediate instead of rebooting the server, a character near the portal can enter in the ingame AC client command<code>@reload-landblock</code>
 <br>

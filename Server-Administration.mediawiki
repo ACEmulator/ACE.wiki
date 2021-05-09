@@ -337,4 +337,4 @@ Players will see the following in green text:
 
 IMPORTANT:
 *You can generate one encounter per cell, where a cell is about 20 feet by 20 feet in size.
-*Once the encounter is created, defeated monsters will keep respawning there until the server is restarted.
+*Once the encounter is created, defeated monsters will keep respawning.

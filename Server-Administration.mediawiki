@@ -1,7 +1,15 @@
 __TOC__
+
+==READ ME FIRST!===
+Before you embark further on the wonderful journey of being an admin, here are some tips: 
 <br>
-<br> ### NOTE: THIS IS NOT AN EXHAUSTIVE LIST OF ALL ADMIN ABILITIES ONLY A BREAKDOWN OF THE MORE POPULAR ONES.
-<br> ### NOTE: FOR A LIST OF ALL COMMANDS ENTER @acecommands AS AN INGAME ADMIN OR SEE THE ACE COMMANDS DOCUMENTATION.
+#DO be fair and unbiased. Admins that favor their friends, give away XP or do anything other than simply resolving game bugs will lose players.
+#DO be respectful. Admins should be cool, calm and collected even when dealing with highly emotional players. Behave like a police officer or you will lose players.
+#DO have time to admin effectively by being present as much as possible. Admin(s) that are never around, and have no published email address to contact them, will lose players.
+#This page is NOT an exhaustive list of all possible admin commands, event and content creation... it is an INTRODUCTION to help you get started. Being a long-term, successful server admin and/or content creator requires significant time and effort.
+#If you do not have significant time, or do not plan to run the occasional event... consider joining one of the existing ACE servers listed on the Discord #server-links channel. Keep an eye on things like the degree of XP acceleration, frequency of live or custom events, amount of custom content and how fair and polite the admin(s) are, as this goes a long way to how you will enjoy the experience.
+<br>
+That all said, let's jump right into some of the core knowledge required to be a successful admin!
 <br>
 ==Managing the server==
 ===Seeing which players are online===
@@ -338,3 +346,41 @@ Players will see the following in green text:
 IMPORTANT:
 *You can generate one encounter per cell, where a cell is about 20 feet by 20 feet in size.
 *Once the encounter is created, defeated monsters will keep respawning.
+<br>
+<br>
+<br>
+<hr>
+==Introduction to Custom Content==
+You can do this like this:
+#create a NPC shop vendor anywhere
+#create an NPC that will exchange item X for item Y
+
+===Creating a vendor NPC===
+'''A. Lifestoned.org Steps'''
+<br>
+#Create an account on https://lifestoned.org/
+##Choose menu '''Weenies'''
+##Enter ''jeweler'' in the Name box and click '''Search'''
+##On the second for ''Urmolt the Jeweler'' click on the Downloads and choose ''Original''. Save this file to your ACE server installation at the following relative path: ''\ACE\Server\Content\json\weenies''
+##Go to the file location and rename the file from ''665 - Urnolt the Jeweler.json'' to ''300000 - My New Jeweler.json''. The value of 300000 is a unique custom value, but you can use any value from 200000 upward. Try to avoid using 600000-699999 as this is used by a community of content creators.
+###Edit the file using Notepad and where it says ''{"wcid":665'' change the value from ''665'' to ''300000''. 
+##Choose menu '''Weenies menu -> Upload JSON Data''' and select the file you just renamed.
+##Choose menu ''Sandbox'', then for ''Umolt the Jeweler' entry choose '''Edit'''
+###If not already selected, choose the '''String''' tab, and go to the ''01 - Name'' property and change ''Umolt the Jeweler'' to ''My New Jeweler'.
+###On the far left side vertical menu, choose the '''Change Log/History''' icon (buttom icon) and if it's blank enter any text.
+###On the far left side vertical menu, choose the '''Emotes''' menu (triangle icon, second from bottom)
+####For the first emote (Open), click the '''+ Actions''' button to expand the section
+####Change the text from ''Welcome to my shop.  What can I do for you?'' to ''This is how to change text for an NPC!'
+###On the far left side vertical menu, choose the '''Save''' menu (flag icon, at the top)
+<br>
+'''B. ACE Server Steps'''
+<br>
+#Enter the command <code>import-json 300000</code>
+<br>
+'''B. Admin Steps'''
+<br>
+#Go to the location where you want the NPC and enter <code>@createinst 300000</code>. NOTE: if you're just testing and want the vendor to despawn in 5 minutes, use <code>@create</code> instead of <code>@createinst</code>.
+#You can move the NPC to where you are standing by selecting it, appraising it, then entering <code>@movetome</code>.
+<br>
+''Congratulations! You should now have your new, customized Jeweler NPC created!''
+

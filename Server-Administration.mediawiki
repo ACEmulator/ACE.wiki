@@ -1,6 +1,5 @@
 __TOC__
-
-==READ ME FIRST!===
+==READ ME FIRST!==
 Before you embark further on the wonderful journey of being an admin, here are some tips: 
 <br>
 #DO be fair and unbiased. Admins that favor their friends, give away XP or do anything other than simply resolving game bugs will lose players.
@@ -9,7 +8,8 @@ Before you embark further on the wonderful journey of being an admin, here are s
 #This page is NOT an exhaustive list of all possible admin commands, event and content creation... it is an INTRODUCTION to help you get started. Being a long-term, successful server admin and/or content creator requires significant time and effort.
 #If you do not have significant time, or do not plan to run the occasional event... consider joining one of the existing ACE servers listed on the Discord #server-links channel. Keep an eye on things like the degree of XP acceleration, frequency of live or custom events, amount of custom content and how fair and polite the admin(s) are, as this goes a long way to how you will enjoy the experience.
 <br>
-That all said, let's jump right into some of the core knowledge required to be a successful admin!
+That all said, let's jump right into some of the core knowledge required to be a successful admin! Credits to ''gmriggs'' and ''Arcane Hand'' for their time that helped put this page together.
+<br>
 <br>
 ==Managing the server==
 ===Seeing which players are online===

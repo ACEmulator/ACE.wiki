@@ -89,22 +89,20 @@ Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before 
 <br>
 <br>
 ===Toggling admin on an account===
-Run the SQL client and enter the following SQL commands:
-
-<code>use ace_auth;</code>
-
-then enter:
-
-*<code>UPDATE account SET accessLevel=5 WHERE accountName='{the_account_name}'</code> (enables admin mode and puts a + in front of character name}
-or
-*<code>UPDATE account SET accessLevel=0 WHERE accountName='{the_account_name}'</code> (removes admin mode)
-<br>
+#Run the SQL client (try clicking Windows Start and type 'maria' to find the MariaSQL command prompt).
+#Then issue this SQL command: <code>use ace_auth;</code>
+#To see current account status, where accessLevel 0 = non-admin and accessLevel 5 = admin, issue this SQL command:
+#*<code>SELECT accountId,accountName,accessLevel FROM account;</code>
+#To set admin status enter this SQL command:
+#*<code>UPDATE account SET accessLevel=5 WHERE accountName='{the_account_name}'</code> (enables admin mode and puts a + in front of character name}
+#To remove admin status enter this SQL command:
+#*<code>UPDATE account SET accessLevel=0 WHERE accountName='{the_account_name}'</code> (removes admin mode)
 <br>
 <br>
 ===Move a character to a different account===
 1. Ask the player for the SOURCE and DESTINATION account names.
 
-2. Run the SQL client and enter the following SQL commands:
+2 Run the SQL client (try clicking Windows Start and type 'maria' to find the MariaSQL command prompt) and enter these SQL commands:
 
  USE ace_auth;
  SELECT accountID,accountName FROM account WHERE accountName='{source_account_name}';</code>. Write down the {SOURCE_accountId};

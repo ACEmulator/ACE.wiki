@@ -216,6 +216,12 @@ If you need to unlock something that is locked, click on the object and enter:
 *<code>@crack</code>
 <br>
 <br>
+===Resolving Player Issues===
+====Invisible Monsters====
+*The player can issue the /objsend command every 5 minutes.
+*Failing that, a relog can clear this issue.
+<br>
+<br>
 ===Disruptive Players===
 ====Squelching====
 *Use <code>@gag {character_name}</code> to prevent a character from being able to speak.

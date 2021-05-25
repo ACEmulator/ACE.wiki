@@ -100,67 +100,52 @@ Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before 
 <br>
 <br>
 ===Move a character to a different account===
-1. Ask the player for the SOURCE and DESTINATION account names.
+1. Ask the player for a) the SOURCE account name, b) the DESTINATION account name and c) the CHARACTER NAME to be moved.
 
-2 Run the SQL client (try clicking Windows Start and type 'maria' to find the MariaSQL command prompt) and enter these SQL commands:
+2 Run the SQL client (try clicking Windows Start and type 'maria' to find the MariaSQL command prompt).
 
- USE ace_auth;
- SELECT accountID,accountName FROM account WHERE accountName='{source_account_name}';</code>. Write down the {SOURCE_accountId};
- SELECT accountID,accountName FROM account WHERE accountName='{destination_account_name}';</code>. Write down the {DESTINATION_accountId}.
- USE ace_shard;
- SELECT account_Id,name FROM `character` WHERE name='{character_name_to_move}';</code>. Note that backticks (`) is used around the word `character` and apostrophies (') are used around the name of the character to move.
+3 Enter these SQL commands (NOTE: the backticks (`) is used around the word `character` and apostrophies (') are used around the name of the character to move).
 
-The accountID shown of the character being moved should match the {SOURCE_accountId}. if it doesn't, something is wrong and you need to go back a step.
+  use ace_auth;
+  SELECT accountID,accountName FROM account WHERE accountName='{SOURCE_ACCOUNT}';
+  SELECT accountID,accountName FROM account WHERE accountName='{DESTINATION_ACCOUNT}';
 
-3. Assuming they match:
-#Ask that BOTH accounts are fully logged out, and the clients have been shut down.
-#Run the SQL client and enter the following SQL command:
-#*<code>UPDATE `character` SET accountId={DESTINATION_accountId} WHERE name='{character_name_to_move}';</code>
+NOTE: If you get empty results for either of these commands then you have been given an invalid account name and DO NOT proceed further:
+
+3. Assuming you have a different accountID you can now proceed to move the character:
+
+  use ace_shard;
+  UPDATE `character` SET account_Id=13 WHERE name='{CHARACTER_NAME}';
+
 <br>
-Here's an example of moving a character called 'Mule' from account 'exar4' to account 'exar5':
+Here's an example of moving a character called 'My Battlemage' from account 'mysourceacc' to account 'mydestacc':
 <br>
 <pre>
-MariaDB [ace_auth]> USE ace_shard; 
+MariaDB [ace_auth]> use ace_auth;
 Database changed
-MariaDB [ace_shard]> SELECT account_Id,name FROM `character` WHERE name='Mule';
-+------------+------+
-| account_Id | name |
-+------------+------+
-|         11 | Mule |
-+------------+------+
+MariaDB [ace_auth]> SELECT accountID,accountName FROM account WHERE accountName='mysourceacc';
++-----------+--------------------+
+| accountID | accountName        |
++-----------+--------------------+
+|        11 | mysourceacc        |
++-----------+--------------------+
 1 row in set (0.000 sec)
 
-MariaDB [ace_shard]> use ace_auth;
-Database changed
-MariaDB [ace_auth]> SELECT accountID,accountName FROM account WHERE accountName='exar4';
+MariaDB [ace_auth]> SELECT accountID,accountName FROM account WHERE accountName='mydestacc';
 +-----------+-------------+
 | accountID | accountName |
 +-----------+-------------+
-|        11 | exar4       |
+|        13 | mydestacc   |
 +-----------+-------------+
 1 row in set (0.000 sec)
 
-MariaDB [ace_auth]> SELECT accountID,accountName FROM account WHERE accountName='exar5';
-+-----------+-------------+
-| accountID | accountName |
-+-----------+-------------+
-|        12 | exar5       |
-+-----------+-------------+
-1 row in set (0.000 sec)
-
-MariaDB [ace_auth]> USE ace_shard;
+MariaDB [ace_auth]> use ace_shard;
 Database changed
-MariaDB [ace_shard]> SELECT account_Id,name FROM `character` WHERE name='Mule';
-+------------+------+
-| account_Id | name |
-+------------+------+
-|         11 | Mule |
-+------------+------+
-1 row in set (0.000 sec)
-
-MariaDB [ace_shard]> UPDATE `character` SET account_Id=12 WHERE name='Mule';
+MariaDB [ace_shard]> UPDATE `character` SET account_Id=13 WHERE name='My Battlemage';
 Query OK, 1 row affected (0.001 sec)
 Rows matched: 1  Changed: 1  Warnings: 0
+
+MariaDB [ace_shard]>
 </pre>
 <br>
 <br>

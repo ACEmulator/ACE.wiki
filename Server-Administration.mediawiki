@@ -100,7 +100,7 @@ Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before 
 <br>
 <br>
 ===Move a character to a different account===
-1. Ask the player for a) the SOURCE account name, b) the DESTINATION account name and c) the CHARACTER NAME to be moved.
+1 Ask the player for a) the SOURCE account name, b) the DESTINATION account name and c) the CHARACTER NAME to be moved.
 
 2 Run the SQL client (try clicking Windows Start and type 'maria' to find the MariaSQL command prompt).
 
@@ -112,10 +112,12 @@ Enter <code>@rename OldName , NewName</code>. Be sure to include a SPACE before 
 
 NOTE: If you get empty results for either of these commands then you have been given an invalid account name and DO NOT proceed further:
 
-3. Assuming you have a different accountID you can now proceed to move the character:
+4 Assuming you have a different accountID you can now proceed to move the character:
 
   use ace_shard;
   UPDATE `character` SET account_Id=13 WHERE name='{CHARACTER_NAME}';
+
+NOTE: If you get changed result of 0 then you've done something wrong.
 
 <br>
 Here's an example of moving a character called 'My Battlemage' from account 'mysourceacc' to account 'mydestacc':

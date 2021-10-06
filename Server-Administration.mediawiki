@@ -207,6 +207,11 @@ If you need to unlock something that is locked, click on the object and enter:
 *Failing that, a relog can clear this issue.
 <br>
 <br>
+====Resetting Quest Timers====
+*To reset a players quest timer manually, select the player
+*Use <code>@qst erase {quest_name}</code> to delete the quest from the player, thus resetting the timer.
+<br>
+<br>
 ===Disruptive Players===
 ====Squelching====
 *Use <code>@gag {character_name}</code> to prevent a character from being able to speak.

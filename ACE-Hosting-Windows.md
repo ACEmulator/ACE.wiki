@@ -17,7 +17,7 @@ Copy the following files to the "C:\ACE\Dats" folder:
 * client_local_English.dat
 * client_portal.dat
 
-   
+Note: The .dat files above can be obtained in your Asheron's Call client folder. 
    
 ## Method 1. Using Precompiled Binaries
 1. Download and install the latest [.NET Runtime 5.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/5.0) if you don't already have it.

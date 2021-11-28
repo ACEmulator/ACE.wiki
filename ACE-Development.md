@@ -1,5 +1,28 @@
 ## Code 
-1. Install Visual Studio 2019
+1. Install Visual Studio 2022
+   * [Visual Studio minimum required version - VS Community 2022 17.x](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16)
+   * When installing, the minimum required Workloads are:
+      * .NET desktop development
+   * When installing, the minimum required .NET desktop development components are:
+      * Optional -> Development tools for .NET
+   * When installing, the minimum required Individual components are:
+      * .NET -> .NET 5.0 Runtime
+      * .NET -> .NET 6.0 Runtime
+      * .NET -> .NET Framework 4.7.2 targeting pack
+      * .NET -> .NET Framework 4.8 SDK
+      * .NET -> .NET SDK
+      * Cloud, database, and server -> CLR data types for SQL Server
+      * Code tools -> ClickOnce Publishing
+      * Code tools -> NuGet package manager
+      * Code tools -> Text Template Transformation
+      * Compilers, build tools, and runtimes -> C# and Visual Basic Roslyn compilers
+      * Compilers, build tools, and runtimes -> MSBuild
+      * Development activities -> C# and Visual Basic
+      * Development activities -> F# language support
+   * When installing, the optional .NET desktop development components are:
+      * Optional -> .NET profiling tools
+      * Optional -> Just-In-Time debugger
+2. Install Visual Studio 2019 (LEGACY INSTRUCTIONS)
    * [Visual Studio minimum required version - VS Community 2019 16.8](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16)
    * When installing, the minimum required Workloads are:
       * .NET desktop development
@@ -21,8 +44,8 @@
       * .NET desktop development -> Optional -> .NET development tools, which includes:
          * Code tools -> NuGet package manager
          * Development activities -> F# langauge support
-2. Copy `ACE.Server\Config.js.example` to `ACE.Server\Config.js` and modify settings, such as passwords, database connections, file paths, and other server settings.
-3. Open ACE.sln with Visual Studio and build the solution. Your modified `Config.js` file will be copied to the output folder during the build process.
+3. Copy `ACE.Server\Config.js.example` to `ACE.Server\Config.js` and modify settings, such as passwords, database connections, file paths, and other server settings.
+4. Open ACE.sln with Visual Studio and build the solution. Your modified `Config.js` file will be copied to the output folder during the build process.
 
    
    

@@ -24,12 +24,12 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * Generate a key, shove the public key in openssh format in ~/.authorized_keys looks like ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV somecomment' you'll be able to login as the user you shove the key into the folder of
 
 * Check you can login without a password (using the key)
--> Edit /etc/ssh/sshd_config
-    -> Change port, this isn't a security measure, its just to avoid getting your logs spammed by all the bots in the world
-    -> Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server
-    -> Set PasswordAuthentication to no, make sure the key works before doing this
-    -> sudo systemctl restart sshd
-    -> sudo systemctl status sshd ensure its running
+* Edit /etc/ssh/sshd_config
+> Change port, this isn't a security measure, its just to avoid getting your logs spammed by all the bots in the world
+> Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server
+> Set PasswordAuthentication to no, make sure the key works before doing this
+> udo systemctl restart sshd
+> sudo systemctl status sshd ensure its running
 
 Firewall setup:
 * sudo ufw allow <yoursshport> make sure you rebooted sshd otherwise it won't have your new port and will refuse connections

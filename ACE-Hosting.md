@@ -19,7 +19,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
   * 2 Mbps incoming network traffic
   * 12 Mbps outgoing network traffic
 
-## SSH & Firewall setup [Linux]   
+## SSH & Firewall setup [Linux - Ubuntu]   
    **SSH setup**:
 * Generate a key, shove the public key in openssh format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV somecomment` you'll be able to login as the user you shove the key into the folder of.
 *  if using WinSCP for sftp management import key and save in `.ppk` format as well in your `.ssh` folder

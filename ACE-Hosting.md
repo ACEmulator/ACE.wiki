@@ -21,26 +21,26 @@ ACE is very demanding on the database. This load increases with player count. Fo
 
 ## SSH & Firewall setup [Linux]   
    SSH setup:
--Generate a key, shove the public key in openssh format in ~/.authorized_keys looks like ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV somecomment' you'll be able to login as the user you shove the key into the folder of
--Check you can login without a password (using the key)
--Edit /etc/ssh/sshd_config
-    -Change port, this isn't a security measure, its just to avoid getting your logs spammed by all the bots in the world
-    -Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server
-    -Set PasswordAuthentication to no, make sure the key works before doing this
-    -sudo systemctl restart sshd
-    -sudo systemctl status sshd ensure its running
+* Generate a key, shove the public key in openssh format in ~/.authorized_keys looks like ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV somecomment' you'll be able to login as the user you shove the key into the folder of
+* Check you can login without a password (using the key)
+-> Edit /etc/ssh/sshd_config
+    -> Change port, this isn't a security measure, its just to avoid getting your logs spammed by all the bots in the world
+    -> Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server
+    -> Set PasswordAuthentication to no, make sure the key works before doing this
+    -> sudo systemctl restart sshd
+    -> sudo systemctl status sshd ensure its running
 
 Firewall setup:
--sudo ufw allow <yoursshport> make sure you rebooted sshd otherwise it won't have your new port and will refuse connections
--sudo ufw allow 9000 allow game port
--sudo ufw allow 9001
--sudo ufw enable this will enable the firewall, probably dropping your ssh connection
+-* sudo ufw allow <yoursshport> make sure you rebooted sshd otherwise it won't have your new port and will refuse connections
+-* sudo ufw allow 9000 allow game port
+-* sudo ufw allow 9001
+-* sudo ufw enable this will enable the firewall, probably dropping your ssh connection
 
 MariaDB setup:
--sudo apt install mariadb-server
--sudo mysql_secure_installation, say yes to everything and change the root password
--Create 3 databases, 'ace_auth', 'ace_shard' and 'ace_world' [CREATE DATABASE db_name;]
--Create 3 users, 'ace_auth', 'ace_shard' and 'ace_world' with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, any sql client worth their salt will have an option to use an ssh tunnel to connect for sql clients either dbeaver or heidisql are options that support ssh tunneling.
+-* sudo apt install mariadb-server
+-* sudo mysql_secure_installation, say yes to everything and change the root password
+-* Create 3 databases, 'ace_auth', 'ace_shard' and 'ace_world' [CREATE DATABASE db_name;]
+-* Create 3 users, 'ace_auth', 'ace_shard' and 'ace_world' with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, any sql client worth their salt will have an option to use an ssh tunnel to connect for sql clients either dbeaver or heidisql are options that support ssh tunneling.
 
 
 ## Database

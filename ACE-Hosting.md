@@ -40,6 +40,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 **MariaDB setup**:
 * `sudo apt install mariadb-server`
   * `sudo mysql_secure_installation`, say yes to everything and change the root password
+  * `sudo mysql -p` to login as root
   * Create 3 databases, `ace_auth`, `ace_shard` and `ace_world` [CREATE DATABASE db_name;]
 * Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, any sql client worth their salt will have an option to use an ssh tunnel to connect for sql clients either dbeaver or heidisql are options that support ssh tunneling.
   * `USE db_name` Selects the DB

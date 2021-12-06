@@ -42,6 +42,10 @@ MariaDB setup:
 * `sudo mysql_secure_installation`, say yes to everything and change the root password
 * Create 3 databases, `ace_auth`, `ace_shard` and `ace_world` [CREATE DATABASE db_name;]
 * Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, any sql client worth their salt will have an option to use an ssh tunnel to connect for sql clients either dbeaver or heidisql are options that support ssh tunneling.
+`USE db_name` Selects the DB
+`CREATE USER _username_@localhost IDENTIFIED BY 'password';` Creates the user and password
+`GRANT ALL PRIVILEGES ON 'db_name'.* TO _username_@localhost;` To grant privileges only for the DB in use
+
 
 
 ## Database
@@ -98,4 +102,4 @@ Shard specific configurations are done in game, or on the console, using [ACE co
    
    
 ## Resources
-ACE provides help for server operators. The [ACE Discord](https://discord.gg/C2WzhP9) can be a great resource with advice available from other server operators as well as developers.
+ACE provides help for server operators. The [ACE Discord](https://discord.gg/C2WzhP9) can be a great resource with advice available from other server operators as well as developers

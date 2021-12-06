@@ -37,6 +37,10 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * `sudo ufw allow 9001`
 * `sudo ufw enable` this will enable the firewall, possibly dropping your ssh connection
 
+**Github**
+
+* Fork Repository and clone using `git clone 'repository url'`
+
 **MariaDB setup**:
 * `sudo apt install mariadb-server`
   * `sudo mysql_secure_installation`, say yes to everything and change the root password

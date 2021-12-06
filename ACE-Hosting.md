@@ -20,24 +20,24 @@ ACE is very demanding on the database. This load increases with player count. Fo
   * 12 Mbps outgoing network traffic
 
 ## SSH & Firewall setup [Linux]   
-   SSH setup:
+   **SSH setup**:
 * Generate a key, shove the public key in openssh format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV somecomment` you'll be able to login as the user you shove the key into the folder of
 
 * Check you can login without a password (using the key)
-* Edit `/etc/ssh/sshd_config`
-* Change port, this isn't a security measure, its just to avoid getting your logs spammed by all the bots in the world
-* Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server
-* Set PasswordAuthentication to no, make sure the key works before doing this
-* `sudo systemctl restart sshd`
-* `sudo systemctl status sshd` ensure its running
+  * Edit `/etc/ssh/sshd_config`
+  * Change port, this isn't a security measure, its just to avoid getting your logs spammed by all the bots in the world
+  * Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server
+  * Set PasswordAuthentication to no, make sure the key works before doing this
+  * `sudo systemctl restart sshd`
+  * `sudo systemctl status sshd` ensure its running
 
-Firewall setup:
+**Firewall setup**:
 * `sudo ufw allow [yoursshport]` make sure you rebooted sshd otherwise it won't have your new port and will refuse connections
 * `sudo ufw allow 9000 allow game port`
 * `sudo ufw allow 9001`
 * `sudo ufw enable` this will enable the firewall, probably dropping your ssh connection
 
-MariaDB setup:
+**MariaDB setup**:
 * `sudo apt install mariadb-server`
 * `sudo mysql_secure_installation`, say yes to everything and change the root password
 * Create 3 databases, `ace_auth`, `ace_shard` and `ace_world` [CREATE DATABASE db_name;]

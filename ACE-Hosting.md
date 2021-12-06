@@ -45,7 +45,7 @@ MariaDB setup:
 `USE db_name` Selects the DB
 `CREATE USER _username_@localhost IDENTIFIED BY 'password';` Creates the user and password
 `GRANT ALL PRIVILEGES ON 'db_name'.* TO _username_@localhost;` To grant privileges only for the DB in use
-
+`FLUSH PRIVILEGES;` It’s crucial to refresh the privileges once new ones have been awarded
 
 
 ## Database

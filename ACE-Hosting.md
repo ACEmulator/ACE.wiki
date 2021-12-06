@@ -29,7 +29,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server
 * Set PasswordAuthentication to no, make sure the key works before doing this
 * `sudo systemctl restart sshd`
-* `sudo systemctl status sshd ensure its running`
+* `sudo systemctl status sshd` ensure its running
 
 Firewall setup:
 * `sudo ufw allow [yoursshport]` make sure you rebooted sshd otherwise it won't have your new port and will refuse connections

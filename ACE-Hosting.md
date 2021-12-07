@@ -47,7 +47,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
   * `sudo mysql -p` to login
 * Create 3 databases, `ace_auth`, `ace_shard` and `ace_world` 
   * `CREATE DATABASE db_name;`
-* Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, any sql client worth their salt will have an option to use an ssh tunnel to connect for sql clients either dbeaver or heidisql are options that support ssh tunneling.
+* Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, many sql clients will have an option to use an ssh tunnel to connect for sql clients, dbeaver or heidisql are options that support ssh tunneling.
   * `USE db_name` Selects the DB
   * `CREATE USER _username_@localhost IDENTIFIED BY 'password';` Creates the user and password
   * `GRANT ALL PRIVILEGES ON 'db_name'.* TO _username_@localhost;` To grant privileges only for the DB in use

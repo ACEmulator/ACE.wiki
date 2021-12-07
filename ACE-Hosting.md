@@ -33,7 +33,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 
 **Firewall setup**:
 * `sudo ufw allow [yoursshport]` make sure you rebooted sshd otherwise it won't have your new port and will refuse connections
-* `sudo ufw allow 9000' allow game port
+* `sudo ufw allow 9000` allow game ports
 * `sudo ufw allow 9001`
 * `sudo ufw enable` this will enable the firewall, possibly dropping your ssh connection
 

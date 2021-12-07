@@ -37,6 +37,8 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * `sudo ufw allow 9001`
 * `sudo ufw enable` this will enable the firewall, possibly dropping your ssh connection
 
+**Once ssh is setup, installation can be done headless**
+
 **Github**
 
 * Fork Repository and clone using `git clone 'repository url'`

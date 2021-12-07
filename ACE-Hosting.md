@@ -66,8 +66,9 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * In `ACE/Source/ACE.Server/bin/x64/Debug/net5.0` run `sudo dotnet ACE.Server.dll` ACE Server should now launch
 
 **Leave a Remote Instance Running**:
+
 https://linuxize.com/post/how-to-use-linux-screen/
-`ctrl+d` does not work with screens when ACE is running to detach but you can close the terminal window and and reconnect to resume using `screen -r`
+`ctrl+d` does not work with screens when ACE is running to detach. However, you can close the terminal window then reconnect and resume using `screen -r`
 
 ## Database
 1. Install MySQL or MariaDB

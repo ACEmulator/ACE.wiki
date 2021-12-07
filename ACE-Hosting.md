@@ -40,6 +40,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 **Github**
 
 * Fork Repository and clone using `git clone 'repository url'`
+* Create a `/DAT/` directory in `/ACE/` and place your DAT files there
 
 **MariaDB setup**:
 * `sudo apt install mariadb-server`
@@ -57,6 +58,12 @@ ACE is very demanding on the database. This load increases with player count. Fo
   *  `SOURCE [use the full path to 'AuthenticationBase.sql' 'ShardBase.sql' 'WorldBase.sql']`
 * Download the latest release of world data, extract and load into your `ace_world` database https://github.com/ACEmulator/ACE-World-16PY + https://github.com/ACEmulator/ACE-World-16PY-Patches
 
+**Dotnet SDK+Runtime**:
+
+* https://docs.microsoft.com/en-gb/dotnet/core/install/linux-ubuntu#2004, use 5.0
+* From: '/home/asheron/ACE/Source/ACE.Server' Copy ACE.Server\Config.js.example to ACE.Server\Config.js (change it's name when prompted as a duplicate file) and modify settings, such as DAT folder, passwords and other server settings per your need. (WinSCP if headless comes in handy here)
+*In ACE/Source, run dotnet build
+*In `ACE/Source/ACE.Server/bin/x64/Debug/net5.0` run `sudo dotnet ACE.Server.dll` ACE Server should now launch
 
 ## Database
 1. Install MySQL or MariaDB

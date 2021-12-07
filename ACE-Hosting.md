@@ -52,9 +52,9 @@ ACE is very demanding on the database. This load increases with player count. Fo
   * `CREATE USER 'username'@localhost IDENTIFIED BY 'password';` Creates the user and password
   * `GRANT ALL PRIVILEGES ON 'db_name'.* TO 'username'@localhost;` To grant privileges only for the DB in use
   * `FLUSH PRIVILEGES;` It’s crucial to refresh the privileges once new ones have been awarded
-* Load AuthenticationBase.sql and ShardBase.sql for their respective databases. These can be found in the `[Database\Base]` path
+* Load `AuthenticationBase.sql` `ShardBase.sql` `WorldBase.sql` for their respective databases. These can be found in the `[Database\Base]` path
   * `USE db_name` 
-  *  `SOURCE [use the full path to AuthenticationBase.sql or ShardBase.sql]`
+  *  `SOURCE [use the full path to 'AuthenticationBase.sql' 'ShardBase.sql' 'WorldBase.sql']`
 
 ## Database
 1. Install MySQL or MariaDB

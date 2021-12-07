@@ -55,6 +55,8 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * Load `AuthenticationBase.sql` `ShardBase.sql` `WorldBase.sql` for their respective databases. These can be found in the `[Database\Base]` path
   * `USE db_name` 
   *  `SOURCE [use the full path to 'AuthenticationBase.sql' 'ShardBase.sql' 'WorldBase.sql']`
+* Download the latest release of world data, extract and load into your `ace_world` database https://github.com/ACEmulator/ACE-World-16PY + https://github.com/ACEmulator/ACE-World-16PY-Patches
+
 
 ## Database
 1. Install MySQL or MariaDB

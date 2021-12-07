@@ -61,7 +61,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 **Dotnet SDK+Runtime**:
 
 * https://docs.microsoft.com/en-gb/dotnet/core/install/linux-ubuntu#2004, use 5.0
-* From: `/home/asheron/ACE/Source/ACE.Server` Copy ACE.Server\`Config.js.example` to ACE.Server\`Config.js` (change it's name when prompted as a duplicate file) and modify settings, such as DAT folder, passwords and other server settings per your need. (WinSCP if headless comes in handy here)
+* From: `/home/asheron/ACE/Source/ACE.Server` `Config.js.example` and rename to `Config.js` when prompted as a duplicate file, then and modify settings, such as DAT folder, passwords and other server settings per your needs. (WinSCP if headless comes in handy here)
 *In ACE/Source, run dotnet build
 *In `ACE/Source/ACE.Server/bin/x64/Debug/net5.0` run `sudo dotnet ACE.Server.dll` ACE Server should now launch
 

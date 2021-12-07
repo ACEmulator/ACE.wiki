@@ -65,6 +65,10 @@ ACE is very demanding on the database. This load increases with player count. Fo
 * In `ACE/Source`, `run dotnet build`
 * In `ACE/Source/ACE.Server/bin/x64/Debug/net5.0` run `sudo dotnet ACE.Server.dll` ACE Server should now launch
 
+**Leave a Remote Instance Running**:
+https://linuxize.com/post/how-to-use-linux-screen/
+`ctrl+d` does not work with screens when ACE is running to detach but you can close the terminal window and and reconnect to resume using `screen -r`
+
 ## Database
 1. Install MySQL or MariaDB
    * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)

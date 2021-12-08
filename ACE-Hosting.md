@@ -39,6 +39,8 @@ ACE is very demanding on the database. This load increases with player count. Fo
 
 **Once ssh is setup, installation can be done headless**
 
+**Use SSH + WinSCP/Filezilla to complete the following**
+
 **Github**
 
 * Fork Repository and clone using `git clone 'repository url'`

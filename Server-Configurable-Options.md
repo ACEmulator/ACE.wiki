@@ -1,4 +1,4 @@
-## The following options are able to be modified/changed from the default values.
+## The following options are able to be modified/changed from the default values using the ACE console.
 
 ### You can use `/showprops` to see this list on console or in-game.
 

@@ -42,7 +42,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
 **Github**
 
 * Fork Repository and clone using `git clone 'repository url'`
-* Create a `/DAT/` directory in `/ACE/` and place your DAT files there
+* Create a `/DAT/` directory in `/ACE/` and place your DAT files there '/ACE/DAT/'
 
 **MariaDB setup**:
 * `sudo apt install mariadb-server`

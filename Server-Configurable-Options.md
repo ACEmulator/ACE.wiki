@@ -20,6 +20,7 @@
         assess_creature_mod: (non-retail function) If enabled, re-enables former skill formula, when assess creature skill is not trained or spec'ed (default is False)
         chat_disable_general: disable general global chat channel (default is False)
         chat_disable_lfg: disable lfg global chat channel (default is False)
+        chat_disable_olthoi: disable olthoi global chat channel (default is False)
         chat_disable_roleplay: disable roleplay global chat channel (default is False)
         chat_disable_trade: disable trade global chat channel (default is False)
         chat_echo_only: global chat returns to sender only (default is False)
@@ -43,11 +44,13 @@
         chat_log_society: log society chat (default is False)
         chat_log_trade: log trade chat (default is False)
         chat_log_townchans: log advocate town chat (default is False)
-        chat_requires_account_15days: global chat privileges requires accounts to be 15 days or older (default is False)        chess_enabled: if FALSE then chess will be disabled (default is True)
+        chat_requires_account_15days: global chat privileges requires accounts to be 15 days or older (default is False)
+        chess_enabled: if FALSE then chess will be disabled (default is True)
         client_movement_formula: If enabled, server uses DoMotion/StopMotion self-client movement methods instead of apply_raw_movement (default is False)
         container_opener_name: If enabled, when a player tries to open a container that is already in use by someone else, replaces 'someone else' in the message with the actual name of the player (default is False)
         corpse_decay_tick_logging: If ENABLED then player corpse ticks will be logged (default is False)
-        corpse_destroy_pyreals: If FALSE then pyreals will not be completely destroyed on player death (default is True)        craft_exact_msg: If TRUE, and player has crafting chance of success dialog enabled, shows them an additional message in their chat window with exact % (default is False)
+        corpse_destroy_pyreals: If FALSE then pyreals will not be completely destroyed on player death (default is True)
+        craft_exact_msg: If TRUE, and player has crafting chance of success dialog enabled, shows them an additional message in their chat window with exact % (default is False)
         creature_name_check: if enabled, creature names in world database restricts player names during character creation (default is True)
         creatures_drop_createlist_wield: If FALSE then Wielded items in CreateList will not drop. Retail defaulted to TRUE but there are currently data errors (default is False)
         equipmentsetid_enabled: enable this to allow adding EquipmentSetIDs to loot armor (default is True)
@@ -71,6 +74,7 @@
         lifestone_broadcast_death: if true, player deaths are additionally broadcast to other players standing near the destination lifestone (default is True)
         loot_quality_mod: if FALSE then the loot quality modifier of a Death Treasure profile does not affect loot generation (default is True)
         npc_hairstyle_fullrange: if TRUE, allows generated creatures to use full range of hairstyles. Retail only allowed first nine (0-8) out of 51 (default is False)
+        olthoi_play_enabled: allows players to create and play as olthoi characters (default is False)
         override_encounter_spawn_rates: if enabled, landblock encounter spawns are overidden by double properties below. (default is False)
         permit_corpse_all: If TRUE, /permit grants permittees access to all corpses of the permitter. Defaults to FALSE as per retail, where /permit only grants access to 1 locked corpse (default is False)
         persist_movement: If TRUE, persists autonomous movements such as turns and sidesteps through non-autonomous server actions. Retail didn't appear to do this, but some players may prefer this. (default is False)
@@ -88,8 +92,11 @@
         require_spell_comps: if FALSE, spell components are no longer required to be in inventory to cast spells. defaults to enabled, as in retail (default is True)
         safe_spell_comps: if TRUE, disables spell component burning for everyone (default is False)
         salvage_handle_overages: in retail, if 2 salvage bags were combined beyond 100 structure, the overages would be lost (default is False)
+        show_ammo_buff: shows active enchantments such as blood drinker on equipped missile ammo during appraisal (default is False)
+        show_aura_buff: shows active aura enchantments on wielded items during appraisal (default is False)
         show_dat_warning: if TRUE, will alert player (dat_warning_msg) when client attempts to download from server and boot them from game, disabled by default (default is False)
         show_dot_messages: enabled, shows combat messages for DoT damage ticks. defaults to disabled, as in retail (default is False)
+        show_first_login_gift: if TRUE, will show on first login that the player earned bonus item (Blackmoor's Favor and/or Asheron's Benediction), disabled by default because msg is kind of odd on an emulator (default is False)
         show_mana_conv_bonus_0: if disabled, only shows mana conversion bonus if not zero, during appraisal of casting items (default is True)
         smite_uses_takedamage: if enabled, smite applies damage via TakeDamage (default is False)
         spellcast_recoil_queue: if true, players can queue the next spell to cast during recoil animation (default is False)
@@ -97,7 +104,8 @@
         suicide_instant_death: if enabled, @die command kills player instantly. defaults to disabled, as in retail (default is False)
         taboo_table: if enabled, taboo table restricts player names during character creation (default is True)
         tailoring_intermediate_uieffects: If true, tailoring intermediate icons retain the magical/elemental highlight of the original item (default is False)
-        trajectory_alt_solver: use the alternate trajectory solver for missiles and spell projectiles (default is False)        universal_masteries: if TRUE, matches end of retail masteries - players wielding almost any weapon get +5 DR, except if the weapon "seems tough to master". if FALSE, players start with mastery of 1 melee and 1 ranged weapon type based on heritage, and can later re-select these 2 masteries (default is True)
+        trajectory_alt_solver: use the alternate trajectory solver for missiles and spell projectiles (default is False)
+        universal_masteries: if TRUE, matches end of retail masteries - players wielding almost any weapon get +5 DR, except if the weapon "seems tough to master". if FALSE, players start with mastery of 1 melee and 1 ranged weapon type based on heritage, and can later re-select these 2 masteries (default is True)
         use_generator_rotation_offset: enables or disables using the generator's current rotation when offseting relative positions (default is True)
         use_turbine_chat: enables or disables global chat channels (General, LFG, Roleplay, Trade, Olthoi, Society, Allegience) (default is True)
         use_wield_requirements: disable this to bypass wield requirements. mostly for dev debugging (default is True)
@@ -113,7 +121,9 @@
         chat_requires_account_time_seconds: the amount of time in seconds an account is required to have existed for for global chat privileges (default is 0)
         chat_requires_player_age: the amount of time in seconds a player is required to have played for global chat privileges (default is 0)
         chat_requires_player_level: the level a player is required to have for global chat privileges (default is 0)
-        corpse_spam_limit: the number of corpses a player is allowed to leave on a landblock at one time (default is 15)        fellowship_even_share_level: level when fellowship XP sharing is no longer restricted (default is 50)
+        corpse_spam_limit: the number of corpses a player is allowed to leave on a landblock at one time (default is 15)
+        default_subscription_level: retail defaults to 1, 1 = standard subscription (same as 2 and 3), 4 grants ToD pre-order bonus item Asheron's Benediction (default is 1)
+        fellowship_even_share_level: level when fellowship XP sharing is no longer restricted (default is 50)
         mansion_min_rank: overrides the default allegiance rank required to own a mansion (default is 6)
         max_chars_per_account: retail defaults to 11, client supports up to 20 (default is 11)
         pk_timer: the number of seconds where a player cannot perform certain actions (ie. teleporting) after becoming involved in a PK battle (default is 20)
@@ -148,7 +158,7 @@
         pk_respite_timer: the number of seconds that a player killer is set to non-player killer status after dying to another player killer (default is 300)
         quest_mindelta_rate: scales all quest min delta time between solves, 1 being normal (default is 1)
         rare_drop_rate_percent: Adjust the chance of a rare to spawn as a percentage. Default is 0.04, or 1 in 2,500. Max is 100, or every eligible drop. (default is 0.04)
-        spellcast_max_angle: for advanced player spell casting, the maximum angle to target release a spell projectile. retail seemed to default to a lower 5-20 value here, although some players seem to prefer a higher 45 degree angle (default is 5)
+        spellcast_max_angle: for advanced player spell casting, the maximum angle to target release a spell projectile. retail seemed to default to value of around 20, although some players seem to prefer a higher 45 degree angle (default is 20)
         trophy_drop_rate: Modifier for trophies dropped on creature death (default is 1)
         unlocker_window: The number of seconds a player unlocking a chest has exclusive access to first opening the chest. (default is 10)
         vendor_unique_rot_time: the number of seconds before unique items sold to vendors disappear (default is 300)
@@ -161,10 +171,11 @@
 ```
 /modifystring <setting> <string>
 
-        content_folder: for content creators to live edit weenies. defaults to Content folder found in same directory as ACE.Server.dll
-        dat_warning_msg: Warning message displayed (if show_dat_warning is true) to player if client attempts DAT download from server
-        popup_header: Welcome message displayed when you log in
-        popup_welcome: Welcome message popup in training halls
-        popup_motd: Popup message of the day
-        server_motd: Server message of the day
+        content_folder: for content creators to live edit weenies. defaults to Content folder found in same directory as ACE.Server.dll (default is hidden)
+        dat_warning_msg: Warning message displayed (if show_dat_warning is true) to player if client attempts DAT download from server (default is hidden)
+        popup_header: Welcome message displayed when you log in (default is hidden)
+        popup_welcome: Welcome message popup in training halls (default is hidden)
+        popup_welcome_olthoi: Welcome message displayed on the first login for an Olthoi Player (default is hidden)
+        popup_motd: Popup message of the day (default is hidden)
+        server_motd: Server message of the day (default is hidden)
 ```

@@ -13,8 +13,7 @@ Copy the following files to the "C:\ACE\Dats" folder:
 
 Note: The .dat files above can be obtained in your Asheron's Call client folder. 
 
-Download and install the latest [.NET Runtime 5.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/5.0) if you don't already have it.
-* You do not need the full SDK if you're using precompiled binaries
+Download and install the latest [.NET Runtime 5.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/5.0)
 
 Download the latest [ACE Server Release](https://github.com/ACEmulator/ACE/releases/latest) and extract the contents to "C:\ACE\Server".
 

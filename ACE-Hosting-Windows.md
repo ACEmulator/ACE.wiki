@@ -15,6 +15,12 @@ Note: The .dat files above can be obtained in your Asheron's Call client folder.
 
 Download and install the latest [.NET Runtime 5.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/5.0)
 
+Download and install either MySQL or MariaDB
+   * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)
+      * When installing on the same instance the ACE server will run on (recommended), select "Server Machine" as the server type.
+      * The optional "MySQL Workbench" application can be used to interface with the database to apply new and updated .sql files.
+   * [MariaDB minimum required version - 10.2+](https://mariadb.org/download/)
+
 Download the latest [ACE Server Release](https://github.com/ACEmulator/ACE/releases/latest) and extract the contents to "C:\ACE\Server".
 
 ## Running the Server

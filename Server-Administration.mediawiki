@@ -354,7 +354,7 @@ You can do this like this:
 ===Creating a vendor NPC===
 '''A. Lifestoned.org Steps'''
 <br>
-#Create an account on https://lifestoned.org/
+#Create an account on https://lifestoned.org/  (Use https://lifestoned.net/ if the site is down, as the domain expired per their Discord.)
 ##Choose menu '''Weenies'''
 ##Enter ''jeweler'' in the Name box and click '''Search'''
 ##On the second for ''Urmolt the Jeweler'' click on the Downloads and choose ''Original''. Save this file to your ACE server installation at the following relative path: ''\ACE\Server\Content\json\weenies''

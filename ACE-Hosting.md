@@ -23,7 +23,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
  * [Windows Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 
-## Database
+### Database
 1. Install MySQL or MariaDB
    * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)
       * When installing on the same instance the ACE server will run on (recommended), select "Server Machine" as the server type.

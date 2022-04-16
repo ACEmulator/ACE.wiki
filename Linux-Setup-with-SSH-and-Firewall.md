@@ -1,10 +1,12 @@
-      **SSH setup**:
-* Generate a key, shove the public key in openssh format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV somecomment` you'll be able to login as the user you shove the key into the folder of.
+Setup for letting others access your Linux-based ACE Server will work with most distros. Ubuntu 20.04 with a desktop was used for the instructions below.
+
+**SSH setup**:
+* Generate a key, shove the public key in openssh format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment you'll be able to log in as the user you shove the key into the folder of.
 *  if using WinSCP for sftp management import key using PuTTYgen and save in `.ppk` format in your `.ssh` folder as well 
-* Check you can login without a password (using the key)
+* Check you can log in without a password (using the key)
   * Edit `/etc/ssh/sshd_config`
   * Change port, this isn't a security measure, it is just to avoid getting your logs spammed by bots
-  * Optionally set PermitRootLogin to yes, some will argue you should never login as root to a server some will
+  * Optionally set PermitRootLogin to yes, some will argue you should never log in as root to a server some will
   * Set PasswordAuthentication to no, make sure the key works before doing this
   * `sudo systemctl restart sshd`
   * `sudo systemctl status sshd` ensure its running
@@ -38,7 +40,7 @@
 * Load `AuthenticationBase.sql` `ShardBase.sql` `WorldBase.sql` for their respective databases. These can be found in the `[Database\Base]` path
   * `USE db_name` 
   *  `SOURCE [use the full path to 'AuthenticationBase.sql' 'ShardBase.sql' 'WorldBase.sql']`
-* Download the latest release of world data, extract and load into your `ace_world` database https://github.com/ACEmulator/ACE-World-16PY + https://github.com/ACEmulator/ACE-World-16PY-Patches
+* Download the latest release of world data, extract and load it into your `ace_world` database https://github.com/ACEmulator/ACE-World-16PY + https://github.com/ACEmulator/ACE-World-16PY-Patches
 
 **Dotnet SDK+Runtime**:
 

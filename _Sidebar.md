@@ -9,7 +9,7 @@
 * [Windows](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Windows)
 * [Linux](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 * [Raspberry Pi 4](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Raspberry-Pi)
-* [Linux - Ubuntu](https://github.com/ACEmulator/ACE/wiki/Full-Setup-including-SSH-and-Firewall-%5BLinux---Ubuntu-20.04%5D%C2%A0)
+* [Linux - step by step with SSH and Fire Wall](https://github.com/ACEmulator/ACE/wiki/Full-Setup-including-SSH-and-Firewall-%5BLinux---Ubuntu-20.04%5D%C2%A0)
 
 [Server Administration](https://github.com/ACEmulator/ACE/wiki/Server-Administration)
 * [Commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands)

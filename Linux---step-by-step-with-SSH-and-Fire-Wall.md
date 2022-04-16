@@ -24,11 +24,8 @@ Setup for letting others access your Linux-based ACE Server will work with most 
 **Github**
 
 * Fork Repository and clone using `git clone 'repository url'`
-* Create a `/DAT/` directory in `/ACE/` and place your DAT files there `/ACE/DAT/`
+* Create a `/DAT/` directory in `/ACE/` and place your DAT files there `/ACE/DAT/client_cell_1.dat  client_highres.dat  client_local_English.dat  client_portal.dat`
 
-`asheron@Auberean:~/ACE/DAT$ ls
-
-client_cell_1.dat  client_highres.dat  client_local_English.dat  client_portal.dat`
 
 **MariaDB setup**:
 * `sudo apt install mariadb-server`

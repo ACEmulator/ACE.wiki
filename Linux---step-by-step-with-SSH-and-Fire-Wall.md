@@ -2,9 +2,10 @@ Setup for letting others access your Linux-based ACE Server.
 This will work with most distros, Ubuntu 20.04 with a desktop environment was used for the instructions below.
 
 **SSH setup**:
-* Generate a key, shove the public key in OpenSSH format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment you'll be able to log in as the user you shove the key into the folder of.
-*  if using WinSCP for sftp management import key using PuTTYgen and save in `.ppk` format in your `.ssh` folder as well 
-* Check you can log in without a password (using the key)
+  * Generate a key, shove the public key in OpenSSH format in `~/.authorized_keys` 
+looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment you'll be able to log in as the user you shove the key into the folder of.
+  * If using WinSCP for sftp management import key using PuTTYgen and save in `.ppk` format in your `.ssh` folder as well 
+  * Check you can log in without a password (using the key)
   * Edit `/etc/ssh/sshd_config`
   * Change port, this isn't a security measure, it is just to avoid getting your logs spammed by bots
   * Optionally set PermitRootLogin to yes, some will argue you should never log in as root to a server some will

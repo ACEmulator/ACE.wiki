@@ -3,7 +3,7 @@ This will work with most distros, Ubuntu 20.04 with a desktop environment was us
 
 **SSH setup**:
   * Generate a key, shove the public key in OpenSSH format in `~/.authorized_keys` 
-looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment you'll be able to log in as the user you shove the key into the folder of.
+This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment' you'll be able to log in as the user you shove the key into the folder of.
   * If using WinSCP for sftp management import key using PuTTYgen and save in `.ppk` format in your `.ssh` folder as well 
   * Check you can log in without a password (using the key)
   * Edit `/etc/ssh/sshd_config`

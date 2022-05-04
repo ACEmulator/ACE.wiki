@@ -1,4 +1,4 @@
-Setup for letting others access your Linux-based ACE Server will work with most distros. Ubuntu 20.04 with a desktop environment was used for the instructions below.
+Setup for letting others access your Linux-based ACE Server. This will work with most distros. Ubuntu 20.04 with a desktop environment was used for the instructions below.
 
 **SSH setup**:
 * Generate a key, shove the public key in openssh format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment you'll be able to log in as the user you shove the key into the folder of.

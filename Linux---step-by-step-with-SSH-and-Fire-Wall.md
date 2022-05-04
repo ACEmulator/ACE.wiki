@@ -1,7 +1,8 @@
-Setup for letting others access your Linux-based ACE Server. This will work with most distros. Ubuntu 20.04 with a desktop environment was used for the instructions below.
+Setup for letting others access your Linux-based ACE Server. 
+This will work with most distros, Ubuntu 20.04 with a desktop environment was used for the instructions below.
 
 **SSH setup**:
-* Generate a key, shove the public key in openssh format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment you'll be able to log in as the user you shove the key into the folder of.
+* Generate a key, shove the public key in OpenSSH format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment you'll be able to log in as the user you shove the key into the folder of.
 *  if using WinSCP for sftp management import key using PuTTYgen and save in `.ppk` format in your `.ssh` folder as well 
 * Check you can log in without a password (using the key)
   * Edit `/etc/ssh/sshd_config`
@@ -29,12 +30,12 @@ Setup for letting others access your Linux-based ACE Server. This will work with
 
 
 **MariaDB setup**:
-* `sudo apt install mariadb-server`
+* `sudo apt install mariaDB-server`
   * `sudo mysql_secure_installation`, say yes to everything and change the root password
   * `sudo mysql -p` to login
 * Create 3 databases, `ace_auth`, `ace_shard` and `ace_world` 
   * `CREATE DATABASE db_name;`
-* Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, many sql clients will have an option to use an ssh tunnel to connect for sql clients, dbeaver or heidisql are options that support ssh tunneling.
+* Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, many sql clients will have an option to use an ssh tunnel to connect for SQL clients, Dbeaver or HeidiSQL are options that support ssh tunnelling.
   * `USE db_name` Selects the DB
   * `CREATE USER 'username'@localhost IDENTIFIED BY 'password';` Creates the user and password
   * `GRANT ALL PRIVILEGES ON 'db_name'.* TO 'username'@localhost;` To grant privileges only for the DB in use

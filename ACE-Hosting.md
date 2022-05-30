@@ -28,7 +28,7 @@ ACE is very demanding on the database. This load increases with player count. Fo
    * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)
       * When installing on the same instance the ACE server will run on (recommended), select "Server Machine" as the server type.
       * The optional "MySQL Workbench" application can be used to interface with the database to apply new and updated .sql files.
-      * If you would like to add automated DB backups to your MYSQL DB 
+      * If you would like to add automated DB backups to your Windows-MYSQL DB 
         (https://github.com/KT053374/MySQL_Auto_Backup_Windows)
    * [MariaDB minimum required version - 10.2+](https://mariadb.org/download/)
    * Optionally install SQLYog editor [on Github](https://github.com/webyog/sqlyog-community/wiki/Downloads) for the following steps

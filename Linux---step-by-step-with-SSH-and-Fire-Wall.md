@@ -67,7 +67,7 @@ https://linuxize.com/post/how-to-use-linux-screen/
 
 **Troubleshooting notes**:
 
-There are multiple Config.js files within the ACE directory   
+There are multiple Config.js files within the ACE directory;   
 `/home/asheron/ACE/Source/ACE.Server/Config.js` is copied to `/ACE/Source/ACE.Server/bin/x64/Debug/net5.0` when `run dotnet build` is entered.  
 If you encounter SQL authentication errors while launching, verify your Config.js has the correct credentials
 
@@ -75,18 +75,15 @@ If you encounter SQL authentication errors while launching, verify your Config.j
 
 Use Nano or Vim to create a file, save the contents then use `chmod u+x _filename_` to enable execution. Execute by running `./_filename_`
 
-Launch ACE
-
-You can also combine these to backup and then launch in a single command
-
+Launch ACE  
+You can also combine these to backup and then launch in a single command  
 ```
 #!/bin/bash
 cd ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0
 dotnet ACE.Server.dll
 ```
 
-Backup config
-
+Backup config  
 ```
 #!/bin/bash
 rsync ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0/Config.js /home/USER/Config.bk

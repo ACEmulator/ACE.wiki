@@ -73,10 +73,10 @@ If you encounter SQL authentication errors while launching, verify your Config.j
 
 **Scripts**
 
-Use Nano or Vim to create a file, save the contents then use `chmod u+x _filename_` to enable execution. Execute by running `./_filename_`
+Use Nano or Vim to create a file, save the contents then use `chmod u+x _filename_` to enable execution. Execute by running `./_filename_`  
+You can also combine these to backup and then launch in a single command 
 
 Launch ACE  
-You can also combine these to backup and then launch in a single command  
 ```
 #!/bin/bash
 cd ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0

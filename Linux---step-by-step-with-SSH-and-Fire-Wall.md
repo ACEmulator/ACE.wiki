@@ -63,7 +63,7 @@ https://linuxize.com/post/how-to-use-linux-screen/
 * `screen -S ACE`
 * launch ACE in the newly created terminal instance
 
-`ctrl+d` does not work with screens when ACE is running to detach. However, you can close the terminal window then reconnect and resume using `screen -r ACE`
+`ctrl+d` does not work with screens when ACE is running to detach. However, you can close the terminal window then reconnect and resume using `screen -r ACE` or use `screen -list` to view attachable screens
 
 **Troubleshooting notes**:
 

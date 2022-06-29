@@ -2,6 +2,7 @@ Setup for letting others access your Linux-based ACE Server.
 This will work with most distros, Ubuntu 20.04 with a desktop environment was used for the instructions below.
 
 **SSH setup**:
+
 More information: https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement
   * Generate a key, shove the public key in OpenSSH format in `~/.authorized_keys` 
 This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment' you'll be able to log in as the user you shove the key into the folder of.

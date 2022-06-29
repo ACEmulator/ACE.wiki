@@ -72,6 +72,8 @@ If you encounter SQL authentication errors while launching, verify your Config.j
 
 **Scripts**
 
+Use Nano or Vim to create a text file, save the contents then use `chmod u+x` to enable execution. Execute by running `./SCRIPTNAME`
+
 Launch ACE
 
 ```

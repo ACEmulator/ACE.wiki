@@ -60,5 +60,5 @@ https://linuxize.com/post/how-to-use-linux-screen/
 
 **Troubleshooting notes**:
 
-There are multiple Config.js files within the ACE directory `/home/asheron/ACE/Source/ACE.Server` is copied to `/ACE/Source/ACE.Server/bin/x64/Debug/net5.0` when dotnet build is run.
+There are multiple Config.js files within the ACE directory `/home/asheron/ACE/Source/ACE.Server` is copied to `/ACE/Source/ACE.Server/bin/x64/Debug/net5.0` when `run dotnet build` is entered.
 If you encounter errors while launching verify your Config.js is correct

@@ -8,8 +8,8 @@ More information: https://docs.microsoft.com/en-us/windows-server/administration
 This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV some comment' you'll be able to log in as the user you shove the key into the folder of.
   * If using WinSCP for sftp management, import key using PuTTYgen and save in `.ppk` format in your `.ssh` folder as well 
   * Check that you can log in without a password (using the key)
-  * Edit `/etc/ssh/sshd_config`
-  * Change your ssh port to something other than 22, this isn't a security measure, it is just to avoid getting your logs spammed by bots
+  * Use Nano or Vim to edit `/etc/ssh/sshd_config`
+  * Change your ssh port to something other than 22, this isn't a security measure, it is just to avoid getting your logs spammed by bots. Use 2222 if you cannot choose something
   * Optionally set PermitRootLogin to yes, some will argue you should never log in as root to a server some will
   * Set PasswordAuthentication to no, make sure the key works before doing this
   * `sudo systemctl restart sshd`

@@ -58,7 +58,12 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
 **Leave a Remote Instance Running**:
 
 https://linuxize.com/post/how-to-use-linux-screen/
-`ctrl+d` does not work with screens when ACE is running to detach. However, you can close the terminal window then reconnect and resume using `screen -r`
+
+* Connect to your linux box using ssh
+* `screen -S ACE`
+* launch ACE in the newly created terminal instance
+
+`ctrl+d` does not work with screens when ACE is running to detach. However, you can close the terminal window then reconnect and resume using `screen -r ACE`
 
 **Troubleshooting notes**:
 

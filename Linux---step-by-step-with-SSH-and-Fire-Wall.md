@@ -74,9 +74,9 @@ If you encounter SQL authentication errors while launching, verify your Config.j
 
 *Launch ACE
 *`#!/bin/bash
-*cd ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0
-*dotnet ACE.Server.dll`
+cd ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0
+dotnet ACE.Server.dll`
 
 *Backup config
 *`#!/bin/bash
-*rsync ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0/Config.js /home/USER/Config.bk`
+rsync ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0/Config.js /home/USER/Config.bk`

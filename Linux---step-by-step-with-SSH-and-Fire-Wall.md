@@ -36,7 +36,7 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
   * `sudo mysql -p` to login
 * Create 3 databases, `ace_auth`, `ace_shard` and `ace_world` 
   * `CREATE DATABASE db_name;`
-* Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, many sql clients will have an option to use an ssh tunnel to connect for SQL clients, Dbeaver or HeidiSQL are options that support ssh tunnelling.
+* Create 3 users, `ace_auth`, `ace_shard `and `ace_world `with respective access to their databases (ideally you'd limit the access further) Now the firewall setup will prevent you from connecting to your DB externally but that is fine, many sql clients will have an option to use an ssh tunnel to connect. For SQL clients, Dbeaver or HeidiSQL are options that support ssh tunnelling.
   * `USE db_name` Selects the DB
   * `CREATE USER 'username'@localhost IDENTIFIED BY 'password';` Creates the user and password
   * `GRANT ALL PRIVILEGES ON 'db_name'.* TO 'username'@localhost;` To grant privileges only for the DB in use

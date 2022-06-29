@@ -74,7 +74,9 @@ If you encounter SQL authentication errors while launching, verify your Config.j
 
 Launch ACE
 
-```#!/bin/bash
+```
+#!/bin/bash
 cd ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0
-dotnet ACE.Server.dll```
+dotnet ACE.Server.dll
+```
 

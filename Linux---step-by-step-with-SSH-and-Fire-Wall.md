@@ -69,3 +69,15 @@ https://linuxize.com/post/how-to-use-linux-screen/
 
 There are multiple Config.js files within the ACE directory `/home/asheron/ACE/Source/ACE.Server/Config.js` is copied to `/ACE/Source/ACE.Server/bin/x64/Debug/net5.0` when `run dotnet build` is entered.
 If you encounter SQL authentication errors while launching, verify your Config.js has the correct credentials
+
+**Scripts**
+
+Launch ACE
+`#!/bin/bash
+cd ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0
+dotnet ACE.Server.dll`
+
+Backup config
+`#!/bin/bash
+
+rsync ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0/Config.js /home/asheron/Config.bk`

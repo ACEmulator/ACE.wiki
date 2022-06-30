@@ -61,16 +61,16 @@ https://linuxize.com/post/how-to-use-linux-screen/
 
 * Connect to your linux box using ssh
 * `screen -S ACE`
-* launch ACE in the newly created terminal instance
+* launch ACE in the newly created terminal instance, you can now close your session and ACE will continue to run
 
-`ctrl+d` does not work with screens when ACE is running to detach. However, you can close the terminal window then reconnect and resume using `screen -r ACE` or use `screen -list` to view attachable screens
+`ctrl+d` does not work with screens when ACE is running to detach. However, you can close the terminal window then reconnect and resume using `screen -r ACE` or use `screen -list` to view attachable screens if you named the session something else
 
 **Troubleshooting notes**:
 
 There are multiple Config.js files within the ACE directory;   
 `/home/asheron/ACE/Source/ACE.Server/Config.js` is copied to `/ACE/Source/ACE.Server/bin/x64/Debug/net5.0`   
 when `run dotnet build` is entered. ACE uses the Config.js located in the net5.0 directory.  
-If you encounter SQL authentication errors while launching, verify your Config.js has the correct credentials
+If you encounter SQL authentication errors while launching, verify your Config.js has the correct credentials in the correct location
 
 **Scripts**
 

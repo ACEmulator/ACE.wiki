@@ -43,17 +43,19 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
   * `CREATE USER 'username'@localhost IDENTIFIED BY 'password';` Creates the user and password
   * `GRANT ALL PRIVILEGES ON 'db_name'.* TO 'username'@localhost;` To grant privileges only for the DB in use
   * `FLUSH PRIVILEGES;` It’s crucial to refresh the privileges once new ones have been awarded
-* Load `AuthenticationBase.sql` `ShardBase.sql` `WorldBase.sql` for their respective databases. These can be found in the `[Database\Base]` path
+* Load `AuthenticationBase.sql` `ShardBase.sql` `WorldBase.sql` for their respective databases. These can be found in the `[Database\Base]` path. 
+* To Load:
   * `USE db_name` 
   *  `SOURCE [use the full path to 'AuthenticationBase.sql' 'ShardBase.sql' 'WorldBase.sql']`
-* Download the latest release of world data, extract and load it into your `ace_world` database https://github.com/ACEmulator/ACE-World-16PY + https://github.com/ACEmulator/ACE-World-16PY-Patches
+* Download the latest release of world data, extract and load it into your `ace_world` database 
+* https://github.com/ACEmulator/ACE-World-16PY + https://github.com/ACEmulator/ACE-World-16PY-Patches
 
 **Dotnet SDK+Runtime**:
 
 * https://docs.microsoft.com/en-gb/dotnet/core/install/linux-ubuntu#2004, use 6.0
 * From: `/home/asheron/ACE/Source/ACE.Server` COPY `Config.js.example` and rename to `Config.js` when prompted as a duplicate file, then modify settings, such as DAT folder location, database credentials and other server settings per your needs. (WinSCP if headless comes in handy here)
-* In `ACE/Source`, `run dotnet build`
-* In `ACE/Source/ACE.Server/bin/x64/Debug/net5.0` run `dotnet ACE.Server.dll` ACE Server should now launch
+* In `ACE/Source`, run `dotnet build`
+* In `ACE/Source/ACE.Server/bin/Debug/net6.0` run `dotnet ACE.Server.dll` ACE Server should now launch
 
 **Leave a Remote Instance Running**:
 
@@ -68,7 +70,7 @@ https://linuxize.com/post/how-to-use-linux-screen/
 **Troubleshooting notes**:
 
 There are multiple Config.js files within the ACE directory;   
-`/home/asheron/ACE/Source/ACE.Server/Config.js` is copied to `/ACE/Source/ACE.Server/bin/x64/Debug/net5.0`   
+`/home/asheron/ACE/Source/ACE.Server/Config.js` is copied to `/ACE/Source/ACE.Server/bin/Debug/net6.0`   
 when `run dotnet build` is entered. ACE uses the Config.js located in the net5.0 directory.  
 If you encounter SQL authentication errors while launching, verify your Config.js has the correct credentials in the correct location
 
@@ -80,14 +82,14 @@ Execute by running `./_filename_`
 Launch ACE  
 ```
 #!/bin/bash
-cd ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0
+cd ~/ACE/Source/ACE.Server/bin/Debug/net6.0
 dotnet ACE.Server.dll
 ```
 
 Backup config  
 ```
 #!/bin/bash
-rsync ~/ACE/Source/ACE.Server/bin/x64/Debug/net5.0/Config.js /home/USER/Config.bk
+rsync ~/ACE/Source/ACE.Server/bin/Debug/net6.0/Config.js /home/USER/Config.bk
 ```
 
 

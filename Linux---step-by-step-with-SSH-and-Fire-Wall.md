@@ -45,8 +45,8 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
   * `FLUSH PRIVILEGES;` It’s crucial to refresh the privileges once new ones have been awarded
 * Load `AuthenticationBase.sql` `ShardBase.sql` `WorldBase.sql` for their respective databases. These can be found in the `[Database\Base]` path. 
 * To Load:
-  * `USE db_name` 
-  *  `SOURCE [use the full path to 'AuthenticationBase.sql' 'ShardBase.sql' 'WorldBase.sql']`
+  * `USE db_name;` 
+  *  `SOURCE [use the full path to 'AuthenticationBase.sql' 'ShardBase.sql' 'WorldBase.sql'];`
 * Download the latest release of world data, extract and load it into your `ace_world` database 
 * https://github.com/ACEmulator/ACE-World-16PY + https://github.com/ACEmulator/ACE-World-16PY-Patches
 

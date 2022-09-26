@@ -13,7 +13,7 @@ Copy the following files to the "C:\ACE\Dats" folder:
 
 Note: The .dat files above can be obtained in your Asheron's Call client folder. 
 
-Download and install the latest [.NET Runtime 5.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/5.0)
+Download and install the latest [.NET Runtime 6.0.x, Windows x64](https://dotnet.microsoft.com/download/dotnet/6.0)
 
 Download and install either MySQL or MariaDB
    * [MySQL minimum required version - 5.7.17+](https://dev.mysql.com/downloads/windows/installer/)

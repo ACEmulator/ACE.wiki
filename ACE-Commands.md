@@ -23,6 +23,7 @@ For more information, type acehelp < command >.
 @exit - Shut down server immediately.
 @export-json - Exports content from database to JSON file
 @export-sql - Exports content from database to SQL file
+@export-sql-folders - Exports weenie content from database to an SQL file in a WeenieType/ItemType folder structure
 @fetchbool - Fetches a server property that is a bool
 @fetchdouble - Fetches a server property that is a double
 @fetchlong - Fetches a server property that is a long
@@ -41,6 +42,7 @@ For more information, type acehelp < command >.
 @image-export - Export Texture/Image Files
 @import-json - Imports json data from the Content folder
 @import-sql - Imports sql data from the Content folder
+@import-sql-folders - Imports all weenie sql data from the Content folder and all sub-folders
 @landblockperformance - Displays a summary of landblock performance statistics
 @language-export - Export contents of client_local_English.dat file.
 @listcb - List Clothing Tables available

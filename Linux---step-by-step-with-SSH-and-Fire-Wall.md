@@ -27,7 +27,8 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
 
 **Github**
 
-* Fork Repository and clone using `git clone 'repository url'`
+* Optionally Fork Repository and clone using `git clone 'repository URL'`
+* Or clone the main repository using `git clone 'repository URL'`
 * Create a `/DAT/` directory in `/ACE/` and place your DAT files there:
 `/ACE/DAT/client_cell_1.dat  client_highres.dat  client_local_English.dat  client_portal.dat`
 

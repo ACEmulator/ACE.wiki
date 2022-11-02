@@ -80,17 +80,4 @@ If you encounter SQL authentication errors while launching, verify your Config.j
 Use Nano or Vim to create a file, save the contents then use `chmod u+x _filename_` to enable execution.  
 Execute by running `./_filename_`  
 
-Launch ACE  
-```
-#!/bin/bash
-cd ~/ACE/Source/ACE.Server/bin/Debug/net6.0
-dotnet ACE.Server.dll
-```
-
-Backup config  
-```
-#!/bin/bash
-rsync ~/ACE/Source/ACE.Server/bin/Debug/net6.0/Config.js /home/USER/Config.bk
-```
-
 

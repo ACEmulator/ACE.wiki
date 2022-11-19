@@ -75,9 +75,4 @@ There are multiple Config.js files within the ACE directory;
 when `run dotnet build` is entered. ACE uses the Config.js located in the net5.0 directory.  
 If you encounter SQL authentication errors while launching, verify your Config.js has the correct credentials in the correct location
 
-**Scripts**
-
-Use Nano or Vim to create a file, save the contents then use `chmod u+x _filename_` to enable execution.  
-Execute by running `./_filename_`  
-
 

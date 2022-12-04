@@ -3,7 +3,7 @@ This page will go into deploying the ACE server specifically.
 
    
 ## Code
-1. Install the latest .NET SDK 5.0.x
+1. Install the latest .NET SDK 6.0.x
    * https://dotnet.microsoft.com/download/linux-package-manager/rhel/sdk-current
 2. Clone the project with git:
    * git clone https://github.com/ACEmulator/ACE.git

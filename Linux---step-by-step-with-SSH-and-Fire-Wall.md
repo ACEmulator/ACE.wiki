@@ -53,7 +53,7 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
 
 **Dotnet SDK+Runtime**:
 
-* https://docs.microsoft.com/en-gb/dotnet/core/install/linux-ubuntu#2004, use 6.0
+* https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004, use 6.0
 * From: `/home/asheron/ACE/Source/ACE.Server` COPY `Config.js.example` and rename to `Config.js` when prompted as a duplicate file, then modify settings, such as DAT folder location, database credentials and other server settings per your needs. (WinSCP if headless comes in handy here)
 * In `ACE/Source`, run `dotnet build`
 * In `ACE/Source/ACE.Server/bin/Debug/net6.0` run `dotnet ACE.Server.dll` ACE Server should now launch

@@ -23,7 +23,7 @@ Download and install either MySQL or MariaDB
         (https://github.com/KT053374/MySQL_Auto_Backup_Windows)
    * [MariaDB minimum required version - 10.2+](https://mariadb.org/download/)
 
-Download the latest [ACE Server Release](https://github.com/ACEmulator/ACE/releases/latest) and extract the contents to "C:\ACE\Server".
+Download the latest [ACE Server Release](https://github.com/ACEmulator/ACE/releases/latest/download/ACE.Server.zip) and extract the contents to "C:\ACE\Server".
 
 ## Running the Server
 Start the server by running the ACE.Server.exe or with the following command:

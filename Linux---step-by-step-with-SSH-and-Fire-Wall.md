@@ -34,6 +34,7 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
 
 
 **MariaDB setup**:
+* `sudo apt update`
 * `sudo apt install mariaDB-server`
   * `sudo mysql_secure_installation`, say yes to everything and change the root password
   * `sudo mysql -p` to login

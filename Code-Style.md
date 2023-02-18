@@ -86,7 +86,7 @@ class FooClass
 
 ### Enumerations
 
-The enumeration and it's value names should both be PascalCase, if specifying index values these much be spaced out to the match to length of the longest value name (see example), the final value in any enumeration should not have the ending comma.
+The enumeration and it's value names should both be PascalCase, if specifying index values these must be spaced out to the match to length of the longest value name (see example), the final value in any enumeration should not have the ending comma.
 
 _Note: enumerations should be ordered by their values unless specified otherwise with a comment (opcode enumerations)_
 

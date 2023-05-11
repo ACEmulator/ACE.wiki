@@ -47,8 +47,8 @@
 3. Copy `ACE.Server\Config.js.example` to `ACE.Server\Config.js` and modify settings, such as passwords, database connections, file paths, and other server settings.
 4. Open ACE.sln with Visual Studio
    * If you have not already, add nuget.org as a nuget package repository (See: <https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-visual-studio#package-sources>)
+   * By default, Visual Studio will add undesirable using statements when you copy/paste text to use as a template. To avoid this, navigate to Tools > Options > Text Editor > C# > Advanced, and Un-Check "Add missing using directives on paste".
    * Build the solution. Your modified `Config.js` file will be copied to the output folder during the build process.
-
    
    
 ## Recommended Tools

@@ -25,4 +25,8 @@
 * [Contracts](https://github.com/ACEmulator/ACE/wiki/Contracts)
 * [Generators](https://github.com/ACEmulator/ACE/wiki/Generators)
 * [Spell Book](https://github.com/ACEmulator/ACE/wiki/Spell-Books)
-* [Modding](https://github.com/ACEmulator/ACE/wiki/Modding)
+
+[Modding](https://github.com/ACEmulator/ACE/wiki/Modding)
+* [Getting Started](https://github.com/aquafir/ACE.BaseMod/wiki/Getting-Started)
+* [Samples](https://docs.google.com/spreadsheets/d/16XrOSBW195BlrUnsb0Ax4jTRkj25WG0rXxOIz3cWrU8/edit#gid=1927663984)
+* [Harmony FAQ](https://github.com/aquafir/ACE.BaseMod/wiki/Harmony)

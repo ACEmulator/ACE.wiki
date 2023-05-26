@@ -25,3 +25,4 @@
 * [Contracts](https://github.com/ACEmulator/ACE/wiki/Contracts)
 * [Generators](https://github.com/ACEmulator/ACE/wiki/Generators)
 * [Spell Book](https://github.com/ACEmulator/ACE/wiki/Spell-Books)
+* [Modding](https://github.com/ACEmulator/ACE/wiki/Modding)

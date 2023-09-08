@@ -1,6 +1,7 @@
 ## Applications / Plugins for ACE content creation
 * [Weenie-Fab](https://github.com/harliq/Weenie-Fab) - Weenie Editor for SQL files, supports Emote Script, and has JSON converter.
 * [AceCreator](https://github.com/harliq/AceCreator/releases) - Decal plugin for weenie manipulation in world.
+* [AC Viewer](https://github.com/ACEmulator/ACViewer) - Tool for viewing objects contained within the DAT files.
 * [Ace Chaos Helper File](https://github.com/harliq/AceWiki/raw/master/files/ChaosHelper%20ACE_ServerV3.zip)
 * [Notepad++ EmoteScript Syntax Highlighting and AutoComplete](https://github.com/harliq/AceWiki/raw/master/files/EmoteScript_Markdown_AutoComplete_NotepadP.zip) - See Zip for instructions
 * [Emote Script Source](https://github.com/gmriggs/EmoteScript)

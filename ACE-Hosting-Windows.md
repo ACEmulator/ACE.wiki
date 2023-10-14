@@ -42,7 +42,7 @@ Alternatively you can manually create the Config.js file by copying the provided
 * [Server Administration](https://github.com/ACEmulator/ACE/wiki/Server-Administration)
 
 ### Edit the "C:\ACE\Server\log4net.config"
-* If your distribution does not contain a log4net.config, you can obtain the latest one from [here](https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Server/log4net.config).
+* If your distribution does not contain a log4net.config, you can obtain the latest one from [here](https://github.com/ACEmulator/ACE/blob/master/Source/ACE.Server/log4net.config.example).
 * Locate the following line:
   * \<file value="ACE_Log.txt" />
   * and replace it with

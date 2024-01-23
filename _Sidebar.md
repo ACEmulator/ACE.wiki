@@ -10,7 +10,7 @@
 * [Linux](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
 * [Raspberry Pi 4](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Raspberry-Pi)
 * [Linux - step by step with SSH and Fire Wall](https://github.com/ACEmulator/ACE/wiki/Linux---step-by-step-with-SSH-and-Fire-Wall)
-* [Database configuration for Devs}(https://github.com/ACEmulator/ACE/wiki/Manual-Database-Configuration)
+* [Database configuration for Devs](https://github.com/ACEmulator/ACE/wiki/Manual-Database-Configuration)
 
 [Server Administration](https://github.com/ACEmulator/ACE/wiki/Server-Administration)
 * [Commands](https://github.com/ACEmulator/ACE/wiki/ACE-Commands)

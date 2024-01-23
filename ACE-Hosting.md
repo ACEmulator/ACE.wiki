@@ -24,9 +24,6 @@ ACE is very demanding on the database. This load increases with player count. Fo
  * [Linux Specific Instructions](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Linux)
  * [Manual Database Configuration for Developers](https://github.com/ACEmulator/ACE/wiki/Manual-Database-Configuration)
 
-### Recommended Database Configuration
- * [inno_db_buffer_pool_size](https://dev.mysql.com/doc/refman/8.0/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size) This setting can have a significant impact on your database performance. The minimum size recommended for a public server is 2G. As the server approaches 500+ active players, the recommended buffer pool size will grow to over 5G. You will need to manage the memory consumed by your database and the ACE server vs the total system memory available. The buffer pool size should not exceed more than half of your total system memory. Using about 25% of your system memory for the buffer pool is a likely safe number for a common ACE configuration, assuming your system is provisioned at or greater than the recommended system requirements described above.
-
 ### Host Agnostic Config.js Recommendations
 Host specific information can be found in both the Windows and Linux Specific Instructions.  
 The Config.js already has documentation. However, we have found the following settings pair well with typical servers of the given player counts:

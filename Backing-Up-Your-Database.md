@@ -4,7 +4,7 @@
 > [!NOTE]  
 > This page needs people with more knowledge to answer these questions:
 >
-> - [ ] How can atomicity be enforced?
+> - [ ] TODO: How can atomicity be enforced?
 > - [ ] TODO: How long can this take?
 
 ## Using MySQL Workbench

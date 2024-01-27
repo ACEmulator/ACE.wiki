@@ -6,6 +6,8 @@
 >
 > - [ ] TODO: How can atomicity be enforced?
 > - [ ] TODO: How long can this take?
+> - [ ] TODO: Investigate the "single transaction option". Does it slow down other reads or writes? Does it preserve atomicity? More info at https://stackoverflow.com/questions/41683158/mysqldump-single-transaction-option
+> - Relevant thread in Discord: https://discord.com/channels/261242462972936192/261242462972936192/1187967838904918097
 
 ## Using MySQL Workbench
 

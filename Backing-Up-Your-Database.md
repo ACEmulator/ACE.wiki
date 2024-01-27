@@ -1,5 +1,10 @@
 > [!WARNING]  
-> This page is a draft and isn't to be treated as guidance of best practice. This warning can be removed once this page has been filled in more completley.
+> This page is a draft and isn't to be treated as guidance of best practice.
+>
+> It's also not complete.
+>
+> Backing up a database where use data is involved is a complicated business and there's no such thing as a one-size-fits-all approach. 
+> This warning can be removed once this page has been filled in more completely.
 
 > [!NOTE]  
 > This page needs people with more knowledge to answer these questions:

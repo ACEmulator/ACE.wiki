@@ -1,6 +1,10 @@
+> [!WARNING]  
+> This page is a draft and isn't to be treated as guidance of best practice. This warning can be removed once this page has been filled in more completley.
+
 > [!NOTE]  
 > This page needs people with more knowledge to answer these questions:
 >
+> - [ ] How can atomicity be enforced?
 > - [ ] TODO: How long can this take?
 
 ## Using MySQL Workbench
@@ -24,8 +28,10 @@ mysqldump -u root -p ace_world > ace_world.sql
 
 ## Q & A
 
-Q: Does this pause the server?<BR>
-A: No it does not.
+- Q: Does this pause the server?
+  
+  A: No it does not.
 
-Q: Can this be done while players are logged in?<BR>
-A: Yes.
+- Q: Can this be done while players are logged in?
+  
+  A: Yes.

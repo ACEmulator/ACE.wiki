@@ -5,6 +5,9 @@
 > This page needs people with more knowledge to answer these questions:
 >
 > - [ ] TODO: How can atomicity be enforced?
+> - [ ] TODO: Does this pause the server?
+>   - Preliminary responses indicate it may or may not. This needs more clarification.
+> - [ ] TODO: If done when the server is up, does the game world need to be empty?
 > - [ ] TODO: How long can this take?
 > - [ ] TODO: Investigate the "single transaction option". Does it slow down other reads or writes? Does it preserve atomicity? More info at https://stackoverflow.com/questions/41683158/mysqldump-single-transaction-option
 > - Relevant thread in Discord: https://discord.com/channels/261242462972936192/261242462972936192/1187967838904918097
@@ -27,13 +30,3 @@ And if you have customized weenies (.sql files) or modified anything in `ace_wor
 ```sh
 mysqldump -u root -p ace_world > ace_world.sql
 ```
-
-## Q & A
-
-- Q: Does this pause the server?
-  
-  A: No it does not.
-
-- Q: Can this be done while players are logged in?
-  
-  A: Yes.

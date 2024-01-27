@@ -1,9 +1,7 @@
 > [!NOTE]  
 > This page needs people with more knowledge to answer these questions:
 >
-> - [ ] TODO: Does this pause the server while it works?
 > - [ ] TODO: How long can this take?
-> - [ ] TODO: Does this capture writers that happen are you start it? i.e., can this be done while players are logged in?
 
 ## Using MySQL Workbench
 
@@ -22,4 +20,14 @@ And if you have customized weenies (.sql files) or modified anything in `ace_wor
 
 ```sh
 mysqldump -u root -p ace_world > ace_world.sql
+```
+
+## Q & A
+
+```sh
+Q: Does this pause the server?'
+A: No it does not.
+
+Q: Can this be done while players are logged in?
+A: Yes.
 ```

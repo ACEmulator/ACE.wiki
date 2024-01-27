@@ -30,3 +30,9 @@ And if you have customized weenies (.sql files) or modified anything in `ace_wor
 ```sh
 mysqldump -u root -p ace_world > ace_world.sql
 ```
+
+## How Coldeve does running backups
+
+Notes
+
+- They use `--single-transaction` in their backup script (via @gmriggs)

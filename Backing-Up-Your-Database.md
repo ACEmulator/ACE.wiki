@@ -24,10 +24,8 @@ mysqldump -u root -p ace_world > ace_world.sql
 
 ## Q & A
 
-```sh
 Q: Does this pause the server?'
 A: No it does not.
 
 Q: Can this be done while players are logged in?
 A: Yes.
-```

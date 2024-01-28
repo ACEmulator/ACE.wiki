@@ -14,6 +14,7 @@
 >   - Preliminary responses indicate it may or may not. This needs more clarification.
 > - [ ] TODO: If done when the server is up, does the game world need to be empty?
 > - [ ] TODO: How long can this take?
+>   - @Ripley says it takes ~20min to mysqldump shard+auth Coldeve, and it takes the same time whether online or offline. 
 > - [ ] TODO: Investigate the "single transaction option". Does it slow down other reads or writes? Does it preserve atomicity? More info at https://stackoverflow.com/questions/41683158/mysqldump-single-transaction-option
 > - Relevant thread in Discord: https://discord.com/channels/261242462972936192/261242462972936192/1187967838904918097
 > - Relevant SO post: https://stackoverflow.com/questions/41683158/mysqldump-single-transaction-option

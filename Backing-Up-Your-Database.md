@@ -9,9 +9,9 @@
 > [!NOTE]  
 > This page needs people with more knowledge to answer these questions:
 >
-> - [ ] TODO: How can atomicity be enforced?
+> - [ ] TODO: How can atomicity be enforced? i.e., it would be good to know what commands can miss writers that come in after the command starts.
 > - [ ] TODO: Does this pause the server?
->   - Preliminary responses indicate it may or may not. This needs more clarification.
+>   - Preliminary responses indicate it may while some people aren't sure. This needs more clarification/testing.
 > - [ ] TODO: If done when the server is up, does the game world need to be empty?
 > - [ ] TODO: How long can this take?
 >   - @Ripley says it takes ~20min to mysqldump shard+auth Coldeve, and it takes the same time whether online or offline. 

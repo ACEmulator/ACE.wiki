@@ -12,6 +12,7 @@
 > - [ ] TODO: How can atomicity be enforced? i.e., it would be good to know what commands can miss writers that come in after the command starts.
 > - [ ] TODO: Does this pause the server?
 >   - Preliminary responses indicate it may while some people aren't sure. This needs more clarification/testing.
+  - @Ripley says "to my knowledge, the world doesn't exhibit any unusual lag during the online backup.. just the typical lag"
 > - [ ] TODO: If done when the server is up, does the game world need to be empty?
 > - [ ] TODO: How long can this take?
 >   - @Ripley says it takes ~20min to mysqldump shard+auth Coldeve, and it takes the same time whether online or offline. 

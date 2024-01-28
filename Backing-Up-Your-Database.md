@@ -10,7 +10,7 @@
 > This page needs people with more knowledge to answer these questions:
 >
 > - [ ] TODO: How can atomicity be enforced? i.e., it would be good to know what commands can miss writers that come in after the command starts.
->  - To ensure atomicity, you _must_ use `--single-transaction`. `--quick` may be paired with that too. https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html#option_mysqldump_single-transaction
+>  - To ensure atomicity, you _must_ use `--single-transaction`.https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html#option_mysqldump_single-transaction
 > - [ ] TODO: Does this pause the server?
 >   - No
 >   - Preliminary responses indicate it may while some people aren't sure. This needs more clarification/testing.

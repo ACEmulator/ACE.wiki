@@ -24,8 +24,35 @@
 
 ## Using MySQL Workbench
 
-![image](https://github.com/ACEmulator/ACE/assets/563/4a48a134-9c25-4b3c-abb4-0df63fa98fbf)
+1. Open MySQL Workbench
+2. Connect to your database
+3. In the Server menu, select Data Export
 
+    <img width="725" alt="01" src="https://github.com/ACEmulator/ACE/assets/563/3b805ea9-eb16-49ce-8195-cf4c1f0520a3">
+
+4. In the "Administration - Data Export" pane that appears,
+    - Under Tables to Export, select `ace_auth`, `ace_shard`, and `ace_world`.
+    - Under Export Options, switch to "Export to Self-Contained File"
+    - Check "Include Create Schema"
+    - Click "Start Export"
+
+    <img width="725" alt="02" src="https://github.com/ACEmulator/ACE/assets/563/521e7ba3-0d69-4529-94aa-93340815ad48">
+
+5. You should see something like the following:
+
+    <img width="725" alt="03" src="https://github.com/ACEmulator/ACE/assets/563/ed769e6d-ecef-4980-9feb-f7587fc634ba">
+
+
+This prints the following
+
+```sh
+18:14:34 Dumping ace_auth (all tables)
+Running: mysqldump.exe --defaults-file="C:\Users\User\AppData\Local\Temp\tmph0efqnz9.cnf"  --host=localhost --port=3306 --default-character-set=utf8 --user=root --protocol=tcp --skip-triggers "ace_auth"
+18:14:34 Dumping ace_world (all tables)
+Running: mysqldump.exe --defaults-file="C:\Users\User\AppData\Local\Temp\tmphsxcn7zm.cnf"  --host=localhost --port=3306 --default-character-set=utf8 --user=root --protocol=tcp --skip-triggers "ace_world"
+18:14:37 Dumping ace_shard (all tables)
+Running: mysqldump.exe --defaults-file="C:\Users\User\AppData\Local\Temp\tmphi6q_30e.cnf"  --host=localhost --port=3306 --default-character-set=utf8 --user=root --protocol=tcp --skip-triggers "ace_shard"
+```
 ## Command Line
 
 Browse to your wamp/bin/mysql/VERSION/bin folder, then run the following (changing the username (-u) and/or password (-p) as needed:

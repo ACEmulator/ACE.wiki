@@ -42,7 +42,9 @@ To back up your databases with `--single-transaction`, run,
 ```sh
 .\mysqldump.exe -u root --single-transaction ace_shard > ace_shard.sql
 .\mysqldump.exe -u root --single-transaction ace_auth > ace_auth.sql
-.\mysqldump.exe -u root --single-transaction ace_world > ace_world.sql
 ```
 
-Note: Depending on how you installed MySQL Server, mysqldump may be in a different location than shown below.
+### Notes
+
+- Backing up `ace_world` isn't usually necessary but is if you made changes to the database directly (which is not recommended).
+- Depending on how you installed MySQL Server, mysqldump may be in a different location than shown below.

@@ -1,31 +1,21 @@
-> [!WARNING]  
-> This page is a draft and isn't to be treated as guidance of best practice.
->
-> It's also not complete.
->
-> Backing up a database where user data is involved is a complicated business and there's no such thing as a one-size-fits-all approach. 
-> This warning can be removed once this page has been filled in more completely.
-
 > [!NOTE]  
-> This page needs people with more knowledge to answer these questions:
+> Backing up a database can be complicated and this guide is intended to serve as a recipe and not a guide.
 >
-> - [ ] TODO: How can atomicity be enforced? i.e., it would be good to know what commands can miss writers that come in after the command starts.
->  - To ensure atomicity, you _must_ use `--single-transaction`.https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html#option_mysqldump_single-transaction
-> - [ ] TODO: Does this pause the server?
->   - No
->   - Preliminary responses indicate it may while some people aren't sure. This needs more clarification/testing.
->  - @Ripley says "to my knowledge, the world doesn't exhibit any unusual lag during the online backup.. just the typical lag"
-> - [ ] TODO: If done when the server is up, does the game world need to be empty?
-> - [ ] TODO: How long can this take?
->   - @Ripley says it takes ~20min to mysqldump shard+auth Coldeve, and it takes the same time whether online or offline. 
-> - [ ] TODO: Investigate the "single transaction option". Does it slow down other reads or writes? Does it preserve atomicity? More info at https://stackoverflow.com/questions/41683158/mysqldump-single-transaction-option
-> - Relevant thread in Discord: https://discord.com/channels/261242462972936192/261242462972936192/1187967838904918097
-> - Relevant SO post: https://stackoverflow.com/questions/41683158/mysqldump-single-transaction-option
+> In general, you should:
+>
+> 1. Do your own research
+> 2. Not test any new methods on your users
+> 3. Test that your backups work before the day you actually need them
+
+If you're using MySQL as your ACE server's database, there are two ways to back it up:
+
+1. Using [MySQL Workbench](#using-mysql-workbench). This is suitable for local testing and development but is not recommended if your ACE server is running and players are connected.
+2. Using [mysqldump](#using-mysqldump). This is suitable for any use case, including backing up while your ACE server is running and players are connected.
 
 ## Using MySQL Workbench
 
-1. Open MySQL Workbench
-2. Connect to your database
+1. Open MySQL Workbench. If you don't already have it, you can get it from https://www.mysql.com/products/workbench/.
+2. Connect to your MySQL Server
 3. In the Server menu, select Data Export
 
     <img width="725" alt="01" src="https://github.com/ACEmulator/ACE/assets/563/3b805ea9-eb16-49ce-8195-cf4c1f0520a3">
@@ -42,34 +32,17 @@
 
     <img width="725" alt="03" src="https://github.com/ACEmulator/ACE/assets/563/ed769e6d-ecef-4980-9feb-f7587fc634ba">
 
+## Using mysqldump
 
-This prints the following
+The reason backing up your databases with mysqldump is preferred over MySQL Workbench for a running ACE server that has players connected is that mysqldump lets you set the [`--single-transaction`](https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html#option_mysqldump_single-transaction) flag on the command line whereas MySQL Workbench does not.
+This flag ensures you (1) get an internally consistent backup of your ACE server (2) don't cause your players to lag while the backup runs.
 
-```sh
-18:14:34 Dumping ace_auth (all tables)
-Running: mysqldump.exe --defaults-file="C:\Users\User\AppData\Local\Temp\tmph0efqnz9.cnf"  --host=localhost --port=3306 --default-character-set=utf8 --user=root --protocol=tcp --skip-triggers "ace_auth"
-18:14:34 Dumping ace_world (all tables)
-Running: mysqldump.exe --defaults-file="C:\Users\User\AppData\Local\Temp\tmphsxcn7zm.cnf"  --host=localhost --port=3306 --default-character-set=utf8 --user=root --protocol=tcp --skip-triggers "ace_world"
-18:14:37 Dumping ace_shard (all tables)
-Running: mysqldump.exe --defaults-file="C:\Users\User\AppData\Local\Temp\tmphi6q_30e.cnf"  --host=localhost --port=3306 --default-character-set=utf8 --user=root --protocol=tcp --skip-triggers "ace_shard"
-```
-## Command Line
-
-Browse to your wamp/bin/mysql/VERSION/bin folder, then run the following (changing the username (-u) and/or password (-p) as needed:
+To back up your databases with `--single-transaction`, run,
 
 ```sh
-mysqldump -u root -p ace_auth > ace_auth.sql
-mysqldump -u root -p ace_shard > ace_shard.sql
+.\mysqldump.exe -u root --single-transaction ace_shard > ace_shard.sql
+.\mysqldump.exe -u root --single-transaction ace_auth > ace_auth.sql
+.\mysqldump.exe -u root --single-transaction ace_world > ace_world.sql
 ```
 
-And if you have customized weenies (.sql files) or modified anything in `ace_world`, also run:
-
-```sh
-mysqldump -u root -p ace_world > ace_world.sql
-```
-
-## How Coldeve does running backups
-
-Notes
-
-- They use `--single-transaction` in their backup script (via @gmriggs)
+Note: Depending on how you installed MySQL Server, mysqldump may be in a different location than shown below.

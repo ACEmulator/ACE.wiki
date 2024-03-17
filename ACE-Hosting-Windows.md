@@ -29,7 +29,7 @@ Download the latest [ACE Server Release](https://github.com/ACEmulator/ACE/relea
 Start the server by running the ACE.Server.exe or with the following command:
 * "C:\ACE\Server\ACE.Server.exe"
 
-A Config.js file will be created for you the first time you run the server. You will be prompted to enter the necessary configuration details. 
+You will be prompted to enter the necessary configuration details. 
 
 Alternatively you can manually create the Config.js file by copying the provided Config.js.example file and renaming it Config.js, then editing the file.
 

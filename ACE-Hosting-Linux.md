@@ -3,8 +3,8 @@ This page will go into deploying the ACE server specifically.
 
    
 ## Code
-1. Install the latest .NET SDK 6.0.x
-   * https://dotnet.microsoft.com/download/linux-package-manager/rhel/sdk-current
+1. Install the latest .NET SDK 8.0.x
+   * https://dotnet.microsoft.com/en-us/download?initial-os=linux
 2. Clone the project with git:
    * git clone https://github.com/ACEmulator/ACE.git
 3. Copy `ACE.Server\Config.js.example` to `ACE.Server\Config.js` and modify settings, such as DAT folder, passwords and other server settings.

@@ -13,7 +13,7 @@ This page will go into deploying the ACE server specifically.
    
    
 ## Running the Server
-* In ACE/Source/ACE.Server/bin/x64/Debug/net6.0, run the server with `dotnet ACE.Server.dll`
+* In ACE/Source/ACE.Server/bin/x64/Debug/net8.0, run the server with `dotnet ACE.Server.dll`
 
    
 ## Connecting to the Server

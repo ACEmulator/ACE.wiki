@@ -6,8 +6,7 @@
    * When installing, the minimum required .NET desktop development components are:
       * Optional -> Development tools for .NET
    * When installing, the minimum required Individual components are:
-      * .NET -> .NET 5.0 Runtime
-      * .NET -> .NET 6.0 Runtime
+      * .NET -> .NET 8.0 Runtime (Long Term Support)
       * .NET -> .NET Framework 4.7.2 targeting pack
       * .NET -> .NET Framework 4.8 SDK
       * .NET -> .NET SDK

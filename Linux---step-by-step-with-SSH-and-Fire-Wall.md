@@ -54,10 +54,10 @@ This looks like a file containing `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFD
 
 **Dotnet SDK+Runtime**:
 
-* https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004, use 6.0
+* https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004, use 8.0
 * From: `/home/asheron/ACE/Source/ACE.Server` COPY `Config.js.example` and rename to `Config.js` when prompted as a duplicate file, then modify settings, such as DAT folder location, database credentials and other server settings per your needs. (WinSCP if headless comes in handy here)
 * In `ACE/Source`, run `dotnet build`
-* In `ACE/Source/ACE.Server/bin/Debug/net6.0` run `dotnet ACE.Server.dll` ACE Server should now launch
+* In `ACE/Source/ACE.Server/bin/Debug/net8.0` run `dotnet ACE.Server.dll` ACE Server should now launch
 
 **Leave a Remote Instance Running**:
 
@@ -72,8 +72,8 @@ https://linuxize.com/post/how-to-use-linux-screen/
 **Troubleshooting notes**:
 
 There are multiple Config.js files within the ACE directory;   
-`/home/asheron/ACE/Source/ACE.Server/Config.js` is copied to `/ACE/Source/ACE.Server/bin/Debug/net6.0`   
-when `run dotnet build` is entered. ACE uses the Config.js located in the net5.0 directory.  
+`/home/asheron/ACE/Source/ACE.Server/Config.js` is copied to `/ACE/Source/ACE.Server/bin/Debug/net8.0`   
+when `run dotnet build` is entered. ACE uses the Config.js located in the net8.0 directory.  
 If you encounter SQL authentication errors while launching, verify your Config.js has the correct credentials in the correct location
 
 

@@ -52,11 +52,11 @@ wget https://raw.githubusercontent.com/ACEmulator/ACE/master/docker.env
 sed -i 's/ACE_WORLD_NAME=ACEmulator/ACE_WORLD_NAME=piACE/' docker.env
 ```
 > To change the name of your world after first launch, you will need to edit the `Config.js` file found at `~/ACE/Config/Config.js`
-
+> There is not much else that **needs** to be changed in this file but you may want to take a look at it to see the defaults below
 ### Optionally change other initial setup options:
 > There are other default configurations you can change before the initial launch, found in `docker.env`. 
 > These include default mysql usernames and passwords, feel free to change as you wish. 
-> Remember that to after first launch, you will need to edit the `Config.js` file found at `~/ACE/Config/Config.js`
+> Remember that to change these settings after first launch, you will need to edit the `Config.js` file found at `~/ACE/Config/Config.js`
 ```
 nano docker.env
 ```
@@ -74,13 +74,13 @@ rm ac-updates.zip
 ```
 docker compose up -d
 ```
-# To access the docker compose logs
-```
-docker compose logs -f
-```
 # To access the ACE console
 ```
 docker container attach --sig-proxy=false ace-server
+```
+# To access the docker compose logs
+```
+docker compose logs -f
 ```
 # Restart ACE
 ```

@@ -39,10 +39,12 @@ curl -sSL https://get.docker.com | sh
 sudo usermod -aG docker acepi
 sudo reboot
 ```
-## Clone ACE from GitHub
+## Download docker compose and environment scripts for ACE from GitHub
 ```
-git clone https://github.com/ACEmulator/ACE.git
+mkdir ACE
 cd ACE
+wget https://raw.githubusercontent.com/ACEmulator/ACE/master/docker-compose.yml
+wget https://raw.githubusercontent.com/ACEmulator/ACE/master/docker.env
 ```
 ### To change the name of world to whatever you want before the first launch, you can do the following command
 > For this example, we'll change the default of `ACEmulator` to `piACE`
@@ -59,13 +61,15 @@ sed -i 's/ACE_WORLD_NAME=ACEmulator/ACE_WORLD_NAME=piACE/' docker.env
 nano docker.env
 ```
 
-### If you want to download the server DAT files instead of copying them in from elsewhere
+### Finally before you start ACE, you'll need provide DAT files for the server to use. 
+> If you want to download the server DAT files instead of copying them in from elsewhere
 ```
 sudo apt-get install -y megatools p7zip-full
 megadl 'https://mega.nz/#!Q98n0BiR!p5IugPS8ZkQ7uX2A_LdN3Un2_wMX4gZBHowgs1Qomng'
 7z x ac-updates.zip -oDats *.dat
 rm ac-updates.zip
 ```
+> You must provide DAT files for the server to use, without them ACEmulator will not start.
 # Start ACE
 ```
 docker compose up -d
@@ -88,7 +92,6 @@ docker compose down
 ```
 # Update ACE to latest released master
 ```
-git pull
 docker compose pull
 docker compose build
 docker compose up -d

@@ -39,12 +39,10 @@ curl -sSL https://get.docker.com | sh
 sudo usermod -aG docker acepi
 sudo reboot
 ```
-## Download Docker compose and env files for ACE from GitHub
+## Clone ACE from GitHub
 ```
-mkdir ACE
+git clone https://github.com/ACEmulator/ACE.git
 cd ACE
-wget https://raw.githubusercontent.com/ACEmulator/ACE/master/docker.env
-wget https://raw.githubusercontent.com/ACEmulator/ACE/master/docker-compose.yml
 ```
 ### To change the name of world to whatever you want before the first launch, you can do the following command
 > For this example, we'll change the default of `ACEmulator` to `piACE`
@@ -90,6 +88,7 @@ docker compose down
 ```
 # Update ACE to latest released master
 ```
+git pull
 docker compose pull
 docker compose build
 docker compose up -d

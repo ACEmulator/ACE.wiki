@@ -92,7 +92,7 @@ docker compose down
 ```
 # Update ACE to latest released master
 ```
+docker compose down
 docker compose pull
-docker compose build
 docker compose up -d
 ```

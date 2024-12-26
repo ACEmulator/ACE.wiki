@@ -2,7 +2,7 @@
 
 For your convenience, we have in our repo a simple [docker-compose.yml](https://raw.githubusercontent.com/ACEmulator/ACE/master/docker-compose.yml) to make use of our docker container build.
 
-You can reference the [Raspberry Pi](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Raspberry-Pi) instructions for an example of standing up a dockerized version of ACEmulator
+Using the docker-compose.yml along with the below instructions are not sufficient on its own.  Even for non-Raspberry PI instructions, additional details necessary for any instance running in docker can be found in the [Raspberry Pi](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Raspberry-Pi) instructions for an example of standing up a dockerized version of ACEmulator.
 
 # Start ACE
 ```

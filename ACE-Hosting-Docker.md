@@ -75,7 +75,7 @@ From an attached ace-server prompt (see [To access the ACE console](#to-access-t
 
 This ensures all DB updates are flushed and the world is closed.
 
-Then you can exist the ACE console and return to the docker host and stop the container normally:
+Then you can exit the ACE console and return to the docker host and stop the container normally:
 ```
 docker compose down
 ```

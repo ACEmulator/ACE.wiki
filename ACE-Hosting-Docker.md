@@ -30,6 +30,8 @@ Your resulting directory structure should look like this:
 /Dats/client_portal.dat
 ```
 
+**Note:** It's assumed you have some form of Docker already setup.  For private hosting, you could use Docker Desktop to run locally.  [Raspberry Pi](https://github.com/ACEmulator/ACE/wiki/ACE-Hosting-Raspberry-Pi) contains additional details specifically to setting up docker on that platform.
+
 # Start ACE
 
 Use a tool of your choice to run `compose up` on docker-compose.yml:

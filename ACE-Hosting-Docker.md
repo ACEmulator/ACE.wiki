@@ -48,8 +48,9 @@ ACEmulator command prompt ready.
 
 Type "acecommands" for help.
 
-ACE >> 2025-01-11 14:32:15,467 INFO : Registering ModManager commands...
-2025-01-11 14:32:15,468 INFO : No mods to display.
+ACE >> 
+INFO : Registering ModManager commands...
+INFO : No mods to display.
 ```
 
 Note: A number of additional directories will be created automatically by docker-compose.yml's `volumes:` mapping in the same directory where docker-compose.yml resides.  These are mapped to a folder internal to the ace-server, which provides an easy mechanism to copy content from the docker host into the container, and additionally ensures this content is preserved if the container is deleted.

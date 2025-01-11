@@ -100,7 +100,7 @@ This can occur when starting the container in some tools, such as the VSCode Doc
 ```
 
 
-**Solution:** Comment out `build: .` in the `docker-compose.yaml`.  Rather then build from source, the `image:` reference is already sufficient to pull the pre-built image of the server:
+**Solution:** Comment out `build: .` in the `docker-compose.yaml`, save the file, then attempt to start the container again normally with `docker compose up -d`:
 
 ```
   ace-server:
@@ -110,4 +110,4 @@ This can occur when starting the container in some tools, such as the VSCode Doc
 
 **Explanation:**
 
-The `build: .` parameter assumes the file https://github.com/ACEmulator/ACE/blob/master/Dockerfile is present in the current directory.  Typically for server hosting you would not have a `Dockerfile` file present, as you only copy docker-compose.yaml, docker.env, and Dat files.  Typically only emulator developers building the ACE server from source code need the `build:` parameter with the `Dockerfile`.  Therefore the solution is to comment outthis parameter and rely only on the prebuilt `image:` reference.
+Rather then build from source, the `image:` reference is already sufficient to pull the pre-built image of the server.  The `build: .` parameter assumes the file https://github.com/ACEmulator/ACE/blob/master/Dockerfile is present in the current directory.  Typically for server hosting you would not have a `Dockerfile` file present, as you only copy docker-compose.yaml, docker.env, and Dat files.  Typically only emulator developers building the ACE server from source code need the `build:` parameter with the `Dockerfile`.  Therefore the solution is to comment out this parameter and rely only on the prebuilt `image:` reference.

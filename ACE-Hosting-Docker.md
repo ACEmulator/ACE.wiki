@@ -31,7 +31,7 @@ docker compose pull
 docker compose up -d
 ```
 
-# Troubleshooting:
+# Troubleshooting
 
 ## Error `failed to read dockerfile: open Dockerfile: no such file or directory`
 

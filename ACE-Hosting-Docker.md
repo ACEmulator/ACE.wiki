@@ -9,7 +9,7 @@ Using the docker-compose.yml along with the below instructions are not sufficien
 Download the following files.  For Github hosted code files, you can use the first link in a browser to access the interactive code browser and then click the Download button.  If using a command line such as `wget`, use the `raw.githubusercontent.com` link to directly retrieve the file.
 
 - docker-compose.yml
-  - This file references two pre-built images, mysql:8.0 and acemulator/ace:latest
+  - This file references two pre-built images, mysql:8.0 and acemulator/ace:latest which will respectively by the DB and game server host containers.
   - File download: https://github.com/ACEmulator/ACE/blob/master/docker-compose.yml
   - Raw file: https://raw.githubusercontent.com/ACEmulator/ACE/refs/heads/master/docker-compose.yml
 - docker.env

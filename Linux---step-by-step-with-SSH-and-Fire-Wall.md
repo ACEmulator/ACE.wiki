@@ -1,7 +1,7 @@
 Setup for letting others access your Linux-based ACE Server. 
 This will work with most distros, Ubuntu 20.04 with a desktop environment was used for the instructions below.
 
-(2025-06: Tested and updated this instruction set on Debian 24 - DroopyJ)
+(2025-06: Tested and updated this instruction set on Debian 12.11.0 - DroopyJ)
 
 **SSH setup**:
 

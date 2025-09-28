@@ -147,7 +147,6 @@
         chess_ai_start_time: the number of seconds for the chess ai to start. defaults to -1 (disabled) (default is -1)
         encounter_delay: the number of seconds a generator profile for regions is delayed from returning to free slots (default is 1800)
         encounter_regen_interval: the number of seconds a generator for regions at which spawns its next set of objects (default is 600)
-        equipmentsetid_drop_rate: Modifier for EquipmentSetID drop rate, 1 being normal (default is 1)
         fast_missile_modifier: The speed multiplier applied to fast missiles. Defaults to retail value of 1.2 (default is 1.2)
         ignore_magic_armor_pvp_scalar: Scales the effectiveness of IgnoreMagicArmor (ie. hollow weapons) in pvp battles. 1.0 = full effectiveness / ignore all enchantments on armor (default), 0.5 = half effectiveness / use half enchantments from armor, 0.0 = no effectiveness / use full enchantments from armor (default is 1)
         ignore_magic_resist_pvp_scalar: Scales the effectiveness of IgnoreMagicResist (ie. hollow weapons) in pvp battles. 1.0 = full effectiveness / ignore all resistances from life enchantments (default), 0.5 = half effectiveness / use half resistances from life enchantments, 0.0 = no effectiveness / use full resistances from life enchantments (default is 1)

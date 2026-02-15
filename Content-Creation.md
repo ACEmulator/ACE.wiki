@@ -16,7 +16,7 @@
 * [Weenie Properties](https://docs.google.com/spreadsheets/d/1zubQEJaFsaMMNgyHF0DaPv0-VK80-uxK4Peuz3kUdGM/edit#gid=891433852)
 
 ## Community Content Resources
-  * [Lifestoned (LSD)](http://lifestoned.org/)
+  * [Lifestoned (LSD)](https://lifestoned.net/)
   * [Status of LSD Content](https://docs.google.com/spreadsheets/d/18GXhnoO33eTEst5z17daaeSSp9fyFEt2HijZhovnpIY/edit#gid=1546374405)
 
 ## Videos

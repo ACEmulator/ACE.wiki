@@ -87,4 +87,16 @@ String    Property          Description
 ```
 _**String Property Notes:**_
 
-Property **34-GeneratorEvent**  For generators with GeneratorTimeType 3 (Event), this string is a unique key for the world to track when an event is started and stopped, usually via emotes on NPCs in reaction to various things occurring. 
+Property **34-GeneratorEvent**  For generators with GeneratorTimeType 3 (Event), this string is a unique key for the world to track when an event is started and stopped, usually via emotes on NPCs in reaction to various things occurring.
+
+### Respawn
+
+**RegenerationInterval** - how often the generator checks to see if something needs respawned (in seconds)<br>
+**Delay** - the minimum amount of time for something to respawn (in seconds)
+
+Minimum amount of time for something to respawn: **Delay**<br>
+Maximum amount of time for something to respawn: **Delay + RegenerationInterval**
+
+If **Delay** is 3 minutes, and **RegenerationInterval** is 15 minutes, something will respawn in the next 3 - 18 minutes
+
+Note: other factors such as GeneratorProfiles may affect this

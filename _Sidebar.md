@@ -32,4 +32,5 @@
 [Modding](https://github.com/ACEmulator/ACE/wiki/Modding)
 * [Getting Started](https://github.com/aquafir/ACE.BaseMod/wiki/Getting-Started)
 * [Samples](https://docs.google.com/spreadsheets/d/16XrOSBW195BlrUnsb0Ax4jTRkj25WG0rXxOIz3cWrU8/edit#gid=1927663984)
+* [[Community Mods|Community-Mods]]
 * [Harmony FAQ](https://github.com/aquafir/ACE.BaseMod/wiki/Harmony)
